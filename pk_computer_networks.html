@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PK - Computer Networks — IBPS RRB SO IT Scale 2</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>(function(){try{var t=localStorage.getItem('site_theme')||localStorage.getItem('fa_theme')||localStorage.getItem('ck_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="study-tools.css">
+<link rel="stylesheet" href="quiz-tools.css">
+<link rel="stylesheet" href="ai-chat.css">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --green-bg: #dcfce7;
+    --green-text: #166534;
+    --green-border: #86efac;
+    --red-bg: #fee2e2;
+    --red-text: #991b1b;
+    --red-border: #fca5a5;
+    --yellow-bg: #fef9c3;
+    --yellow-text: #854d0e;
+    --yellow-border: #fde047;
+    --trap-bg: #fff7ed;
+    --trap-border: #fb923c;
+    --trap-text: #9a3412;
+    --code-bg: #f1f5f9;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #273449;
+    --accent: #2dd4bf;
+    --accent-soft: #042f2e;
+    --green-bg: #052e16;
+    --green-text: #86efac;
+    --green-border: #166534;
+    --red-bg: #450a0a;
+    --red-text: #fca5a5;
+    --red-border: #991b1b;
+    --yellow-bg: #422006;
+    --yellow-text: #fde047;
+    --yellow-border: #854d0e;
+    --trap-bg: #2c1608;
+    --trap-border: #ea580c;
+    --trap-text: #fdba74;
+    --code-bg: #1e293b;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    font-size: 15px;
+    overflow-x: clip;
+  }
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 8px 16px;
+  }
+  .nav-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex: 1;
+    padding: 2px 0;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .theme-btn {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main { max-width: 980px; margin: 0 auto; padding: 20px 16px 60px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  .kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 4px;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 22px; }
+  header.hero p.lede { margin: 0; color: var(--muted); font-size: 14px; }
+  .search-box {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 14px;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .stat {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+  }
+  .stat .val { font-size: 18px; font-weight: 700; display: block; color: var(--accent); }
+  .stat .lbl { font-size: 12px; color: var(--muted); }
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+  section.card h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  section.card h3 { margin: 14px 0 6px; font-size: 15px; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .badge-exam { background: var(--green-bg); color: var(--green-text); border-color: var(--green-border); }
+  .badge-prac { background: var(--yellow-bg); color: var(--yellow-text); border-color: var(--yellow-border); }
+  .start-box {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 11px 14px;
+    margin: 10px 0 14px;
+    font-size: 14px;
+  }
+  .start-box > strong:first-child { color: var(--accent); display: block; margin-bottom: 3px; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .trap-box {
+    background: var(--trap-bg);
+    border-left: 4px solid var(--trap-border);
+    border-radius: 6px;
+    padding: 11px 14px;
+    margin: 14px 0;
+    font-size: 13.8px;
+  }
+  .trap-box strong.trap-title { color: var(--trap-text); display: block; margin-bottom: 4px; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 10px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 480px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  ul, ol { margin: 6px 0 10px; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  code {
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  .worked-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 13px;
+    margin: 8px 0 12px;
+    font-size: 13.5px;
+  }
+  .worked-box strong.wb-title {
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12.8px;
+  }
+  details {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+    margin-bottom: 8px;
+    background: var(--surface-2);
+  }
+  summary { cursor: pointer; font-weight: 600; font-size: 13.8px; line-height: 1.45; }
+  details[open] summary { margin-bottom: 7px; color: var(--accent); }
+  .q-meta {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--accent);
+    margin-right: 6px;
+  }
+  .q-ans {
+    font-size: 13.5px;
+    line-height: 1.5;
+    padding-top: 6px;
+    border-top: 1px dashed var(--border);
+  }
+  .hidden-card { display: none; }
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 12px;
+    margin: 12px 0;
+  }
+  .info-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .info-card h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 5px;
+  }
+  .info-card ul {
+    margin: 0;
+    padding-left: 16px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .info-card li { margin-bottom: 5px; }
+  .info-card li:last-child { margin-bottom: 0; }
+  .fact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+    gap: 6px 8px;
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 12px;
+  }
+  .fact-grid.compact {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  }
+  .fact-grid > li {
+    margin: 0;
+    padding: 6px 9px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .fact-grid > li > strong:first-child {
+    display: block;
+    color: var(--accent);
+    font-size: 12.8px;
+    margin-bottom: 1px;
+  }
+</style>
+</head>
+<body data-sidebar-pad="flush">
+<nav class="sticky-nav" aria-label="Chapter Navigation">
+  <div class="nav-inner">
+    <div class="chips">
+      <a class="chip" href="#ch1">1. OSI, PDUs &amp; IP</a>
+      <a class="chip" href="#ch2">2. Physical &amp; Math</a>
+      <a class="chip" href="#ch3">3. Data Link &amp; MAC</a>
+      <a class="chip" href="#ch4">4. Network &amp; Routing</a>
+      <a class="chip" href="#ch5">5. Transport &amp; TCP</a>
+      <a class="chip" href="#ch6">6. Security, TLS &amp; Crypto</a>
+      <a class="chip" href="#ch7">7. Ports, DNS, VLAN &amp; CLI</a>
+      <a class="chip" href="#ch8">8. 40 Qs &amp; Quick-Fire</a>
+      <a class="chip" href="#glossary">Glossary</a>
+      <a class="chip" href="#tracker">Mock Tracker</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">Theme</button>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <p class="kicker">Professional Knowledge · IBPS RRB / IBPS SO IT Officer (Scale 2)</p>
+    <h1>PK - Computer Networks</h1>
+    <p class="lede">Full standalone Computer Networks guide: OSI/TCP-IP &amp; PDUs, Nyquist/Shannon/delay numericals, framing/CRC/Hamming/ARQ/ALOHA/CSMA, IPv4/IPv6 headers &amp; OSPF/RIP/BGP routing, TCP windows &amp; Tahoe/Reno, TLS/IPsec/Firewalls/RSA/Diffie-Hellman, ports/DNS/VLANs/CLI tools, plus 40 practice MCQs and a 58-row Quick-Fire sheet.</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="val">7 Chapters</span><span class="lbl">Core + Supporting</span></div>
+      <div class="stat"><span class="val">40 MCQs</span><span class="lbl">Numericals [N] + Traps</span></div>
+      <div class="stat"><span class="val">58 Facts</span><span class="lbl">Quick-Fire Sheet</span></div>
+      <div class="stat"><span class="val">AI + Tools</span><span class="lbl">Select Text → Ask AI</span></div>
+    </div>
+    <input class="search-box" id="quickSearch" type="search" placeholder="Filter networking topics (e.g. Nyquist, Shannon, BDP, Hamming, Selective Repeat, ALOHA, DF bit, OSPF, Reno, IPsec, RSA, FE80, tcpdump)...">
+  </header>
+
+  <!-- CH 1 -->
+  <section class="card" id="ch1">
+    <h2>Ch 1: Foundations — OSI vs TCP/IP, PDUs, Devices, Classful IP &amp; IPv6 <span class="badge badge-exam">High-Yield</span></h2>
+    <div class="start-box">
+      <strong>Scope &amp; Exam Question Shapes</strong>
+      Everything networking-related — physical-layer math, data-link protocols, routing, IP/TCP mechanics, application/CLI tools, and security — is covered here. <em>(Subnetting and CIDR mask/host counting stay in the Weak Areas Review guide.)</em>
+      Exam questions cluster into: <strong>Numerical/formula</strong> (Nyquist, Shannon, delays, BDP, ARQ, ALOHA, Hamming, MTU, TTL, TCP windows, RSA/DH) • <strong>Sequence/process</strong> (TCP handshake, DNS order, congestion phases) • <strong>Definition matching</strong> (CRC, IGMP, ICMP, NIDS, Trunk) • <strong>Ports &amp; status codes</strong> (SMTP 25, RDP 3389, HTTP 500) • <strong>PDU/layer mapping</strong> • <strong>CLI tools</strong> (<code>tcpdump</code>, <code>nmap</code>, <code>traceroute -n</code>, <code>netsh</code>).
+    </div>
+
+    <h3>OSI Model vs TCP/IP Model &amp; Protocol Data Units (PDUs)</h3>
+    <p>Each layer adds its own header (<strong>encapsulation</strong>) down the stack, and the receiver strips headers moving up.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>OSI Layer</th><th>TCP/IP Equivalent</th><th>PDU Name</th><th>Main Job &amp; Example Protocols / Devices</th></tr></thead>
+        <tbody>
+          <tr><td><strong>7. Application</strong></td><td>Application</td><td><strong>Data</strong></td><td>User network services: <code>HTTP, SMTP, POP3, IMAP, DNS, FTP, SSH</code>.</td></tr>
+          <tr><td><strong>6. Presentation</strong></td><td>Application</td><td><strong>Data</strong></td><td>Format translation, encryption, compression: <code>TLS/SSL</code> (conceptually), <code>JPEG, ASCII</code>.</td></tr>
+          <tr><td><strong>5. Session</strong></td><td>Application</td><td><strong>Data</strong></td><td>Dialogs, session establishment: <code>NetBIOS, RPC</code>.</td></tr>
+          <tr><td><strong>4. Transport</strong></td><td>Transport</td><td><strong>Segment</strong> (TCP) / Datagram (UDP)</td><td>End-to-end delivery, ports, flow/congestion control: <code>TCP, UDP</code>.</td></tr>
+          <tr><td><strong>3. Network</strong></td><td>Internet</td><td><strong>Packet</strong></td><td>Logical addressing &amp; routing: <code>IP, ICMP, IGMP, ARP</code> (boundary), <code>OSPF, BGP</code>, <strong>Router</strong>.</td></tr>
+          <tr><td><strong>2. Data Link</strong></td><td>Network Access</td><td><strong>Frame</strong></td><td>Frames, MAC addresses, single-link error check: <code>Ethernet, PPP, HDLC</code>, <strong>Switch / Bridge</strong>.</td></tr>
+          <tr><td><strong>1. Physical</strong></td><td>Network Access</td><td><strong>Bit</strong></td><td>Bits on the physical medium: cables, signals, <strong>Hub / Repeater</strong>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);"><strong>Direct Answer:</strong> Transport &amp; Network Layer PDUs in OSI → <strong>Segment (Transport), Packet (Network)</strong>.</p>
+    <div class="trap-box">
+      <strong class="trap-title">PDU Ordering Trap</strong>
+      Anchor the strict top-to-bottom sequence: <strong>Data → Segment → Packet → Frame → Bit</strong>. While "datagram" is used informally in IP/UDP contexts, the standard OSI exam pairing puts <strong>Packet</strong> at Network and <strong>Segment</strong> at Transport.
+    </div>
+
+    <h3>Devices &amp; Their Operating Layers</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Device</th><th>OSI Layer</th><th>What It Does</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Repeater / Hub</strong></td><td>1 (Physical)</td><td>Regenerates electrical/optical signals; hub copies every frame to all ports (<strong>one collision domain</strong>, knows zero addresses).</td></tr>
+          <tr><td><strong>Bridge / Switch</strong></td><td>2 (Data Link)</td><td>Forwards frames using <strong>MAC address</strong>; each switch port is its <strong>own collision domain</strong>. Does <em>not</em> route.</td></tr>
+          <tr><td><strong>Router</strong></td><td>3 (Network)</td><td>Forwards packets between networks using <strong>IP address</strong>; separates <strong>broadcast domains</strong>.</td></tr>
+          <tr><td><strong>Gateway</strong></td><td>4–7</td><td>Translates between different protocol stacks or network architectures.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Classful IPv4 Network Counts &amp; IPv6 Essentials</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4>Classful IPv4 — Total Networks per Class</h4>
+        <ul>
+          <li><strong>Class A</strong> (First octet <code>1–126</code> usable, 8 net bits, prefix <code>0</code>): <strong><code>2<sup>7</sup> = 128</code></strong> networks (<code>126</code> usable; <code>0</code> &amp; <code>127</code> reserved).</li>
+          <li><strong>Class B</strong> (First octet <code>128–191</code>, 16 net bits, prefix <code>10</code>): <strong><code>2<sup>14</sup> = 16,384</code></strong> networks.</li>
+          <li><strong>Class C</strong> (First octet <code>192–223</code>, 24 net bits, prefix <code>110</code>): <strong><code>2<sup>21</sup> = 2,097,152</code></strong> networks.</li>
+          <li><em>Trap:</em> Total networks within a class is a property of classful addressing, distinct from creating subnets inside one assigned block.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>IPv6 Special Address Prefixes</h4>
+        <ul>
+          <li><strong><code>FE80::/10</code> — Link-Local:</strong> Valid only within local segment; never routed!</li>
+          <li><strong><code>::1</code> — Loopback:</strong> IPv6 equivalent of IPv4 <code>127.0.0.1</code>.</li>
+          <li><strong><code>FF00::/8</code> (e.g. <code>FF02::1</code>) — Multicast:</strong> Group delivery (IPv6 has no broadcast!).</li>
+          <li><strong><code>2000::/3</code> (e.g. <code>2001:...</code>) — Global Unicast:</strong> Publicly routable internet addresses.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CH 2 -->
+  <section class="card" id="ch2">
+    <h2>Ch 2: Physical Layer — Transmission Math, Line Coding, Switching &amp; Media <span class="badge badge-prac">Numericals</span></h2>
+    <div class="start-box">
+      <strong>Start Here — Key Definitions</strong>
+      <strong>Bandwidth:</strong> frequency range of a channel (Hz; loosely used for bps) • <strong>Bit Rate:</strong> bits/sec (bps) • <strong>Baud / Signal Rate:</strong> signal changes/sec (<code>Bit rate = Baud × bits/signal element</code>) • <strong>Latency:</strong> <code>Transmission + Propagation + Queuing + Processing</code>.
+    </div>
+
+    <h3>Delay Formulas, RTT &amp; Bandwidth-Delay Product (BDP)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Quantity</th><th>Formula</th><th>Units &amp; Key Exam Rule</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Transmission Delay (<code>t<sub>trans</sub></code>)</strong></td><td><code>L / R</code></td><td><code>L</code> = packet length (bits), <code>R</code> = link rate (bps). Time to push all bits onto link.</td></tr>
+          <tr><td><strong>Propagation Delay (<code>t<sub>prop</sub></code>)</strong></td><td><code>d / s</code></td><td><code>d</code> = distance (m), <code>s</code> ≈ <code>2×10<sup>8</sup> m/s</code> (copper/fiber) or <code>3×10<sup>8</sup> m/s</code> (air/vacuum).</td></tr>
+          <tr><td><strong>RTT (no queueing)</strong></td><td><code>2 × t<sub>prop</sub></code> (+ trans)</td><td>Time for packet to reach destination and ACK to return.</td></tr>
+          <tr><td><strong>Bandwidth-Delay Product (BDP)</strong></td><td><code>Bandwidth (bps) × RTT (s)</code></td><td>Bits "in flight" on pipe; <strong>divide by 8</strong> to convert bits → Bytes for TCP window sizing!</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="worked-box">
+      <strong class="wb-title">Worked Numericals — Delays &amp; BDP</strong>
+      1) <strong>Transmission:</strong> 500-byte packet on 1 Mbps link → <code>L = 500 × 8 = 4000 bits</code>; <code>t<sub>trans</sub> = 4000 / 10<sup>6</sup> = <strong>4 ms</strong></code>.<br>
+      2) <strong>Propagation &amp; RTT:</strong> 3000 km link, speed <code>3 × 10<sup>8</sup> m/s</code> → <code>d = 3 × 10<sup>6</sup> m</code>; <code>t<sub>prop</sub> = <strong>10 ms</strong></code>; <code>RTT ≈ 2 × 10 ms = <strong>20 ms</strong></code>.<br>
+      3) <strong>BDP:</strong> 10 Mbps link, RTT = 100 ms → <code>10 × 10<sup>6</sup> × 0.1 = 10<sup>6</sup> bits = <strong>125 KB</strong></code> (<code>÷ 8</code>).
+    </div>
+    <div class="trap-box">
+      <strong class="trap-title">Transmission vs Propagation Delay Trap</strong>
+      Doubling packet size <strong>doubles transmission delay</strong>, while <strong>propagation delay stays unchanged</strong> (depends only on distance <code>d</code> and medium speed <code>s</code>!).
+    </div>
+
+    <h3>Nyquist vs Shannon–Hartley Channel Capacity</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4>Nyquist Theorem (Noiseless Channel)</h4>
+        <ul>
+          <li><strong>Formula:</strong> <strong><code>C = 2 × B × log<sub>2</sub>(L)</code> bps</strong> (<code>B</code> = bandwidth in Hz, <code>L</code> = discrete signal levels; binary <code>L=2 → C=2B</code>).</li>
+          <li><strong>Sampling Theorem:</strong> Sample signal at <strong>≥ 2 × highest frequency</strong> to reconstruct accurately.</li>
+          <li><strong>Worked:</strong> <code>B = 4 kHz, L = 8</code> → <code>2 × 4000 × log<sub>2</sub>(8) = 8000 × 3 = <strong>24 kbps</strong></code>.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>Shannon–Hartley Capacity (Noisy Channel)</h4>
+        <ul>
+          <li><strong>Formula:</strong> <strong><code>C = B × log<sub>2</sub>(1 + SNR)</code> bps</strong> (theoretical max regardless of signal levels!).</li>
+          <li><strong>dB Conversion Trap:</strong> SNR must be <strong>linear</strong>, NOT dB! Convert via <code>SNR = 10<sup>(SNR_dB / 10)</sup></code>.</li>
+          <li><strong>Worked 1:</strong> <code>B = 3 kHz, SNR = 255</code> → <code>3000 × log<sub>2</sub>(256) = 3000 × 8 = <strong>24 kbps</strong></code>.</li>
+          <li><strong>Worked 2:</strong> <code>B = 3 kHz, SNR = 30 dB</code> → <code>SNR = 10<sup>3</sup> = 1000</code> → <code>3000 × log<sub>2</sub>(1001) ≈ <strong>29.9 kbps</strong></code>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Line Coding, Switching Techniques, Multiplexing, Media &amp; Modes</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Line Coding Scheme</th><th>Bit Encoding Rule</th><th>Key Exam Notes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>NRZ-L</strong></td><td><code>0 = low</code>, <code>1 = high</code> voltage (or reverse)</td><td>Simple; long runs of identical bits lose clock synchronization.</td></tr>
+          <tr><td><strong>NRZ-I</strong></td><td>Transition at bit start = <code>1</code>; no transition = <code>0</code></td><td>Long runs of <code>0</code>s still lose clock sync.</td></tr>
+          <tr><td><strong>Manchester</strong></td><td>Mid-bit transition on every bit (IEEE 802.3: <code>1 = low→high</code>, <code>0 = high→low</code>)</td><td><strong>Self-clocking</strong>; uses <strong>2×</strong> bandwidth (50% efficiency). Classic Ethernet!</td></tr>
+          <tr><td><strong>Differential Manchester</strong></td><td>Mid-bit always present (clock); transition at bit <em>start</em> = <code>0</code>, none = <code>1</code></td><td>Self-clocking; used in <strong>Token Ring</strong>.</td></tr>
+          <tr><td><strong>Bipolar AMI</strong></td><td><code>0 = zero</code> voltage; <code>1 = alternating +/−</code> voltage</td><td>Eliminates DC component.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Switching Technique</th><th>Mechanism</th><th>Key Property &amp; Examples</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Circuit Switching</strong></td><td>Dedicated end-to-end path <strong>reserved before</strong> transmission (setup phase)</td><td>Guaranteed capacity, setup delay, wastes idle capacity — <strong>PSTN Telephone</strong>.</td></tr>
+          <tr><td><strong>Packet (Datagram)</strong></td><td>Each packet routed independently (store-and-forward)</td><td>No dedicated path, efficient sharing, possible reordering — <strong>Internet (IP)</strong>.</td></tr>
+          <tr><td><strong>Packet (Virtual Circuit)</strong></td><td>Path established once; packets follow VC identifier</td><td>Ordered delivery, needs setup — <strong>ATM, Frame Relay, MPLS</strong>.</td></tr>
+          <tr><td><strong>Message Switching</strong></td><td>Entire message stored &amp; forwarded hop-by-hop</td><td>Large buffers, no packet size cap — early telegraph networks.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="fact-grid compact">
+      <li><strong>Multiplexing</strong><strong>FDM</strong> (frequency bands) • <strong>TDM</strong> (time slots) • <strong>WDM</strong> (optical wavelengths = FDM on fiber).</li>
+      <li><strong>Ethernet Media &amp; Cables</strong><strong>100Base-TX</strong> (UTP copper, <strong>100 m max</strong>, IEEE 802.3) • <strong>RJ45</strong> (twisted pair) • <strong>BNC</strong> (coax). <em>(HDMI/DVI/PS/2 are distractors!)</em></li>
+      <li><strong>Fibre &amp; Wireless</strong><strong>Fibre:</strong> EMI-immune, single/multimode, longest distance. <strong>Wireless:</strong> interference-prone, uses <code>CSMA/CA</code>.</li>
+      <li><strong>Transmission Modes</strong><strong>Simplex</strong> (1-way: keyboard) • <strong>Half-duplex</strong> (both, 1 at a time: walkie-talkie) • <strong>Full-duplex</strong> (simultaneous: modern switch ports).</li>
+    </ul>
+  </section>
+
+  <!-- CH 3 -->
+  <section class="card" id="ch3">
+    <h2>Ch 3: Data Link &amp; MAC — Framing, CRC, Hamming, ARQ, ALOHA, CSMA &amp; Ethernet <span class="badge badge-exam">High-Yield</span></h2>
+    <div class="start-box">
+      <strong>Start Here</strong>
+      Data Link delivers frames across a single link via <strong>Framing</strong>, <strong>Error Detection/Correction</strong>, <strong>ARQ Flow Control</strong>, and <strong>MAC</strong>. Memorize HDLC vs PPP flags, CRC burst limit, Hamming <code>2<sup>r</sup> ≥ m + r + 1</code>, Selective Repeat vs Go-Back-N windows, and CSMA/CD vs CSMA/CA!
+    </div>
+
+    <h3>1. Framing Methods (Byte vs Bit Oriented)</h3>
+    <ul class="fact-grid">
+      <li><strong>Byte-Count Method</strong>Header declares frame byte length; fragile — one corrupted count desynchronizes all following frames.</li>
+      <li><strong>Byte Stuffing (PPP, BSC)</strong><strong>Byte-oriented</strong>. <strong>PPP</strong> uses flag <strong><code>0x7E</code></strong> and escape <strong><code>0x7D</code></strong> (escaped byte XORed with <code>0x20</code>).</li>
+      <li><strong>Bit Stuffing (HDLC)</strong><strong>Bit-oriented</strong>. Flag = <strong><code>01111110</code></strong> (six 1s). Insert a <strong><code>0</code> after every 5 consecutive 1s</strong> in data!</li>
+      <li><strong>Bit-Stuffing Example</strong>Payload <code>01111110</code> → after five 1s insert <code>0</code> → transmitted as <strong><code>0111110110</code></strong>. <em>(SMTP/FTP/HTTP are L7 distractors!)</em></li>
+    </ul>
+
+    <h3>2. Error Detection (Parity, Checksum, CRC) &amp; Hamming ECC</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Method</th><th>Mechanism</th><th>Capabilities &amp; Exam Trap</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Parity Bit</strong></td><td>1 extra bit makes count of 1s even (even parity) or odd</td><td>Detects any single-bit (odd) error; misses even number of errors.</td></tr>
+          <tr><td><strong>Checksum</strong></td><td>1's complement sum of data words; receiver re-sums</td><td>Used in IP/TCP/UDP headers; weaker than CRC.</td></tr>
+          <tr><td><strong>CRC (Cyclic Redundancy Check)</strong></td><td>Append <code>r</code> zeros; mod-2 (XOR) divide by generator <code>G</code> (degree <code>r</code>); append remainder; receiver gets 0 if valid</td><td>Detects all single-bit errors, all <strong>burst errors ≤ r bits</strong>, and odd errors if <code>G</code> has factor <code>(x+1)</code>. <strong>Trap:</strong> CRC <strong>detects only — does NOT correct</strong> (nor encrypt/compress)!</td></tr>
+          <tr><td><strong>Hamming Code (Forward Error Correction)</strong></td><td>Min distance <code>d</code>: detects <strong><code>d − 1</code></strong>, corrects <strong><code>⌊(d − 1)/2⌋</code></strong> errors. Redundant bits <code>r</code> at powers of 2 satisfy <strong><code>2<sup>r</sup> ≥ m + r + 1</code></strong></td><td><code>d = 2</code> detects 1 error only (cannot correct!). <code>d = 3</code> corrects 1 error! <code>m=4 → r=3</code> (Hamming 7,4); <code>m=8 → r=4</code>. <strong>Worked (7,4)</strong> data <code>1011</code> (pos 3,5,6,7): p1(1,3,5,7)=<strong>0</strong>, p2(2,3,6,7)=<strong>1</strong>, p3(4,5,6,7)=<strong>0</strong> → <strong><code>0110011</code></strong>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>3. Flow Control &amp; ARQ Protocols</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>ARQ Protocol</th><th>Sender / Rx Window</th><th>Max Window (<code>m</code>-bit seq#)</th><th>Efficiency (<code>a = t<sub>prop</sub>/t<sub>trans</sub></code>)</th><th>Behavior on Error</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Stop-and-Wait</strong></td><td>1 / 1</td><td>1</td><td><strong><code>1 / (1 + 2a)</code></strong></td><td>Resends single frame on timeout.</td></tr>
+          <tr><td><strong>Go-Back-N (GBN)</strong></td><td>N / 1</td><td><strong><code>2<sup>m</sup> − 1</code></strong></td><td><strong><code>min(1, N / (1 + 2a))</code></strong></td><td>Cumulative ACK (next expected); discards out-of-order frames &amp; resends bad frame + all after it.</td></tr>
+          <tr><td><strong>Selective Repeat (SR)</strong></td><td>N / N</td><td><strong><code>2<sup>m−1</sup></code></strong></td><td><strong><code>min(1, N / (1 + 2a))</code></strong></td><td>Individual ACKs; receiver buffers out-of-order frames; resends <strong>ONLY</strong> bad frame!</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="worked-box">
+      <strong class="wb-title">Worked ARQ Numericals (<code>t<sub>trans</sub> = 1 ms</code>, <code>t<sub>prop</sub> = 4 ms</code> → <code>a = 4</code>, <code>1 + 2a = 9</code>, 10 Mbps link)</strong>
+      • <strong>Stop-and-Wait:</strong> <code>U = 1 / 9 = <strong>11.1%</strong></code> → Effective throughput = <code>11.1% × 10 Mbps ≈ <strong>1.11 Mbps</strong></code>.<br>
+      • <strong>Go-Back-N (<code>m = 3</code> bits):</strong> Max <code>N = 2<sup>3</sup> − 1 = <strong>7</strong></code> → <code>U = 7 / 9 ≈ <strong>77.8%</strong></code>.<br>
+      • <strong>Selective Repeat (<code>m = 3</code> bits):</strong> Max <code>N = 2<sup>2</sup> = <strong>4</strong></code> (half space prevents wrap-around ambiguity!) → <code>U = 4 / 9 ≈ <strong>44.4%</strong></code>.
+    </div>
+
+    <h3>4. MAC Protocols, ALOHA, CSMA/CD vs CSMA/CA &amp; Ethernet II Frame</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4>MAC Classification &amp; ALOHA</h4>
+        <ul>
+          <li><strong>Channel Partitioning:</strong> TDMA, FDMA, CDMA.</li>
+          <li><strong>Taking Turns:</strong> Polling, Token Passing (Token Ring, FDDI), Reservation.</li>
+          <li><strong>Pure ALOHA:</strong> Send anytime; vulnerable period = <strong>2 × frame time</strong>; <code>S = G·e<sup>−2G</sup></code> → max <strong><code>1/(2e) ≈ 18.4%</code></strong> (at <code>G=0.5</code>).</li>
+          <li><strong>Slotted ALOHA:</strong> Slot boundaries only; vulnerable period = <strong>1 frame time</strong>; <code>S = G·e<sup>−G</sup></code> → max <strong><code>1/e ≈ 36.8%</code></strong> (at <code>G=1</code>, double Pure!).</li>
+          <li><strong>CSMA Variants:</strong> <code>1-persistent</code> (send immediately when idle) • <code>Non-persistent</code> (random wait if busy) • <code>p-persistent</code> (send w/ prob <code>p</code> on slotted idle).</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>CSMA/CD (Wired) vs CSMA/CA (Wireless)</h4>
+        <ul>
+          <li><strong>CSMA/CD (802.3 Wired Ethernet):</strong> Listen before &amp; while talking; sends <strong>jam signal</strong> + <strong>binary exponential backoff</strong> on collision. Requires <strong><code>L<sub>min</sub> = 2 × t<sub>prop</sub> × R</code></strong> (round-trip time!).<br><em>Worked:</em> <code>10 Mbps × 51.2 µs RTT = <strong>512 bits = 64 bytes</strong></code>.</li>
+          <li><strong>CSMA/CA (802.11 Wi-Fi):</strong> Radios cannot reliably detect collisions while sending (half-duplex) and suffer from <strong>hidden-station problem</strong> → uses DIFS + random backoff + <strong>ACK</strong> + optional <strong>RTS/CTS</strong> handshake!</li>
+        </ul>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Ethernet II Frame Field</th><th>Size</th><th>Important Exam Rule</th></tr></thead>
+        <tbody>
+          <tr><td>Preamble (7 B) + SFD (1 B)</td><td>8 bytes</td><td>Synchronisation — <strong>NOT counted</strong> in 64/1518-byte Ethernet frame limits!</td></tr>
+          <tr><td>Dst MAC (6 B) + Src MAC (6 B) + EtherType (2 B)</td><td>14 bytes</td><td><code>0x0800 = IPv4</code>. Total header + FCS = 18 bytes.</td></tr>
+          <tr><td>Data Payload + FCS (CRC-32, 4 B)</td><td>46–1500 B + 4 B</td><td><strong>Min Frame = 64 B</strong> (pad short payload to 46 B) • <strong>Max Frame = 1518 B</strong> (<strong>1522 B</strong> with 4-byte <code>802.1Q</code> VLAN tag). <em>1500 B is MTU (payload), NOT frame max!</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);"><strong>Other Link Protocols:</strong> <strong>HDLC</strong> (bit-oriented, <code>I/S/U</code> frames) • <strong>PPP</strong> (byte-oriented, point-to-point broadband, uses <strong>LCP</strong> for link setup &amp; <strong>NCP</strong> for network config) • <strong>SLIP</strong> (obsolete, no error check/address).</p>
+  </section>
+
+  <!-- CH 4 -->
+  <section class="card" id="ch4">
+    <h2>Ch 4: Network Layer — IPv4/IPv6 Headers, Fragmentation, TTL, ICMP/IGMP &amp; Routing <span class="badge badge-exam">High-Yield</span></h2>
+    <div class="start-box">
+      <strong>Start Here</strong>
+      IP is connectionless <strong>datagram</strong> packet switching (each packet routed independently) vs Virtual Circuit. Know every IPv4 fragmentation field, <code>DF=1</code> Path MTU behavior, TTL decrement rule, and <strong>Distance Vector (RIP) vs Link State (OSPF) vs Path Vector (BGP)</strong>!
+    </div>
+
+    <h3>IPv4 Header (20 Bytes Min) vs IPv6 Header (Fixed 40 Bytes)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>IPv4 Field</th><th>Size</th><th>Purpose &amp; Exam Trap</th></tr></thead>
+        <tbody>
+          <tr><td>Version / IHL</td><td>4b / 4b</td><td>Version = 4; IHL = header length in 32-bit words (<code>5 = 20 bytes</code>).</td></tr>
+          <tr><td><strong>TOS / DSCP</strong></td><td>8 bits</td><td><strong>Quality of Service (QoS)</strong> priority — <strong>NOT</strong> used for fragmentation!</td></tr>
+          <tr><td>Total Length</td><td>16 bits</td><td>Entire datagram size (header + payload).</td></tr>
+          <tr><td><strong>Identification / Flags / Offset</strong></td><td>16b / 3b / 13b</td><td><strong>Fragmentation fields:</strong> same ID across fragments; Flags: <code>0 | DF | MF</code>; Offset in units of <strong>8 bytes</strong> (e.g. byte <code>1480 → 1480/8 = <strong>185</strong></code>).</td></tr>
+          <tr><td>TTL / Protocol / Header Checksum</td><td>8b / 8b / 16b</td><td>TTL decrements at each router; Checksum checks header only (recomputed per router). <strong>Protocol:</strong> <code>1=ICMP, 2=IGMP, 6=TCP, 17=UDP, 50=ESP, 51=AH, 89=OSPF</code>.</td></tr>
+          <tr><td>Source / Destination IP</td><td>32b / 32b</td><td>Logical IPv4 addresses.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>IPv6 Base Header (Fixed 40B):</strong> Version (4b, <code>6</code>) | Traffic Class (8b) | Flow Label (20b) | Payload Length (16b) | Next Header (8b — replaces Protocol, chains extensions) | <strong>Hop Limit</strong> (8b — replaces TTL) | Src/Dst (128b each).</li>
+      <li><strong>IPv4 vs IPv6 Differences:</strong> IPv6 has <strong>no header checksum</strong>, <strong>no fragmentation fields in base header</strong> (routers never fragment — only source host does!), <strong>no broadcast</strong> (uses multicast/anycast), and built-in IPsec specification.</li>
+    </ul>
+
+    <h3>MTU Fragmentation, TTL &amp; ICMP / IGMP</h3>
+    <div class="worked-box">
+      <strong class="wb-title">Worked Numericals — Fragmentation, DF Bit &amp; TTL</strong>
+      • <strong>Fragmentation:</strong> MTU = 1500 bits, packet = 2000 bits (no headers) → Fragment 1 = <code>1500 bits</code>, Fragment 2 = <code>500 bits</code> (<strong>2 fragments</strong>).<br>
+      • <strong>DF = 1 (Don't Fragment):</strong> If packet &gt; outgoing MTU, router <strong>drops</strong> packet and sends <strong>ICMP Type 3 Code 4 ("Fragmentation Needed")</strong> back to source (powers <strong>Path MTU Discovery</strong>).<br>
+      • <strong>TTL Numerical:</strong> Start <code>TTL = 10</code>, passes through <strong>3 routers</strong> → Remaining <code>TTL = 10 − 3 = <strong>7</strong></code>. <em>(Destination host does NOT decrement TTL — count routers only!)</em>
+    </div>
+    <ul class="fact-grid compact">
+      <li><strong>ICMP (IP Proto 1)</strong>Diagnostics/errors only: <strong>Type 8 / 0</strong> = Echo Req/Reply (<code>ping</code>); <strong>Type 3 Code 4</strong> = Frag Needed; <strong>Type 5</strong> = Redirect; <strong>Type 11</strong> = Time Exceeded (<code>traceroute</code>).</li>
+      <li><strong>IGMP (IP Proto 2)</strong>Hosts join/leave <strong>IPv4 multicast groups</strong> with local router (NOT inter-network routing!). IPv6 uses <strong>MLD</strong>.</li>
+      <li><strong>Control Plane Layers</strong><code>IP, ICMP, IGMP, OSPF, IS-IS</code> = Layer 3; <code>ARP</code> = Layer 2.5 boundary; <code>RIP</code> runs over <code>UDP 520</code>; <code>BGP</code> runs over <code>TCP 179</code>.</li>
+    </ul>
+
+    <h3>Routing Algorithms Comparison (Distance Vector vs Link State vs Path Vector)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>Distance Vector (Bellman-Ford)</th><th>Link State (Dijkstra)</th><th>Path Vector (Policy)</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Protocol Example &amp; Scope</strong></td><td><strong>RIP</strong> (IGP; <code>UDP 520</code>, updates every 30s)</td><td><strong>OSPF</strong> (IP 89, areas), IS-IS (IGP)</td><td><strong>BGP</strong> (EGP; <code>TCP 179</code>; Internet backbone)</td></tr>
+          <tr><td><strong>Topology Knowledge</strong></td><td>Only neighbours' distance tables (<code>Dx(y) = min{c(x,v) + Dv(y)}</code>)</td><td><strong>Full topology map</strong> via flooded LSAs</td><td>Full <strong>AS Path</strong> (list of Autonomous Systems)</td></tr>
+          <tr><td><strong>Metric &amp; Limits</strong></td><td><strong>Hop count</strong>; max usable = <strong>15</strong>; <strong>16 = infinity (unreachable)</strong></td><td>Cost/bandwidth (non-negative weights req.)</td><td>Business policy + shortest AS-path</td></tr>
+          <tr><td><strong>Convergence &amp; Loop Fix</strong></td><td>Slow; <strong>Count-to-infinity risk</strong> → fixed by <strong>Split Horizon</strong>, <strong>Poison Reverse</strong>, <strong>Hold-down timers</strong>, <strong>Triggered updates</strong></td><td>Fast convergence, higher CPU/RAM</td><td>Rejects any route containing own AS# → prevents inter-AS loops</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="trap-box">
+      <strong class="trap-title">Routing Mix-up Traps</strong>
+      <strong>OSPF</strong> = Link State = <strong>Dijkstra</strong> (non-negative weights). <strong>RIP</strong> = Distance Vector = <strong>Bellman-Ford</strong> (detects negative cycles, slower). <strong>BGP</strong> = Path Vector = <strong>EGP</strong> (NOT IGP!).
+    </div>
+  </section>
+
+  <!-- CH 5 -->
+  <section class="card" id="ch5">
+    <h2>Ch 5: Transport Layer — TCP vs UDP, Byte Sequence Numbers, Handshake &amp; Congestion Control <span class="badge badge-exam">High-Yield</span></h2>
+    <div class="start-box">
+      <strong>Start Here</strong>
+      TCP provides reliable, in-order, connection-oriented byte streams; UDP is lean, fast, and connectionless. Master <strong>byte-counted sequence/ACK numbers</strong>, <strong><code>rwnd</code> vs <code>cwnd</code></strong>, and <strong>TCP Tahoe vs TCP Reno</strong>!
+    </div>
+
+    <h3>TCP vs UDP &amp; TCP Header</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>TCP</th><th>UDP</th></tr></thead>
+        <tbody>
+          <tr><td>Connection &amp; Delivery</td><td>Connection-oriented (3-way handshake); Reliable, ACK + Retransmit, In-order</td><td>Connectionless; Best-effort (no reliability, no ordering)</td></tr>
+          <tr><td>Flow &amp; Congestion Control</td><td>Yes (<code>rwnd</code> flow control + <code>cwnd</code> congestion control)</td><td>No</td></tr>
+          <tr><td>Header Size</td><td><strong>20 bytes minimum</strong></td><td><strong>8 bytes</strong> (Src port, Dst port, Length, Checksum)</td></tr>
+          <tr><td>Typical Uses</td><td><code>HTTP/HTTPS, SMTP, FTP, SSH, BGP</code></td><td><code>DNS queries, DHCP, VoIP, streaming, gaming, RIP</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);"><strong>TCP Header Fields:</strong> Src Port (16) • Dst Port (16) • <strong>Sequence # (32)</strong> • <strong>Ack # (32)</strong> • Data Offset (4) • Reserved (3) • Flags (<code>URG, ACK, PSH, RST, SYN, FIN</code>) • <strong>Window Size (16) = <code>rwnd</code></strong> • Checksum (16) • Urgent Ptr (16) • Options.</p>
+
+    <h3>Byte-Oriented Sequence Numbers &amp; Connection Lifecycle</h3>
+    <ul>
+      <li><strong>Sequence &amp; ACK Rule:</strong> TCP counts <strong>bytes</strong> (NOT segments!). Sequence # = 1st byte in segment; ACK # = <strong>next expected byte</strong>. <strong><code>SYN</code> and <code>FIN</code> each consume 1 sequence number</strong> even with 0 payload!</li>
+      <li><strong>Worked Example:</strong> Segment starts at <code>5000</code> with <code>1000 bytes</code> (bytes <code>5000–5999</code>) → Receiver sends <strong><code>ACK = 6000</code></strong> (next segment starts at <code>6000</code>).</li>
+      <li><strong>3-Way Handshake (Establishment):</strong> <code>1. SYN</code> (client ISN) → <code>2. SYN-ACK</code> (server ISN, <code>ACK = client ISN + 1</code>) → <code>3. ACK</code>. <em>(NOT 2-way!)</em></li>
+      <li><strong>4-Way Termination:</strong> Each side sends <code>FIN</code> + receives <code>ACK</code>. Active closer enters <strong><code>TIME_WAIT</code> (≈ 2 × MSL)</strong> so delayed segments don't collide with new connections.</li>
+    </ul>
+
+    <h3>Flow Control vs Congestion Control (Tahoe vs Reno)</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4><code>rwnd</code> vs <code>cwnd</code> &amp; AIMD Phases</h4>
+        <ul>
+          <li><strong><code>rwnd</code> (Receive Window):</strong> Advertised by <strong>Receiver</strong> in ACKs; protects receiver buffer (<strong>Flow Control</strong>).</li>
+          <li><strong><code>cwnd</code> (Congestion Window):</strong> Computed by <strong>Sender</strong>; protects network links (<strong>Congestion Control</strong>).</li>
+          <li><strong>Effective Sender Window:</strong> <strong><code>min(rwnd, cwnd)</code></strong>.</li>
+          <li><strong>Slow Start:</strong> Starts at <code>1 MSS</code>, <strong>doubles every RTT</strong> (<code>1 → 2 → 4 → 8 MSS</code> after 3 RTTs) until <code>ssthresh</code>.</li>
+          <li><strong>Congestion Avoidance (AIMD):</strong> Grows linearly <strong><code>+1 MSS / RTT</code></strong>; halves on loss.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>TCP Tahoe vs TCP Reno</h4>
+        <ul>
+          <li><strong>On Timeout (Both Tahoe &amp; Reno):</strong> <code>ssthresh = cwnd / 2</code>, <strong><code>cwnd = 1 MSS</code></strong> → Slow Start! <em>(Worked: <code>cwnd=16</code> on timeout → <code>ssthresh=8, cwnd=1</code>).</em></li>
+          <li><strong>On 3 Duplicate ACKs:</strong>
+            <br>• <strong>TCP Tahoe:</strong> <code>cwnd = 1</code> (drops to Slow Start; fast retransmit only).
+            <br>• <strong>TCP Reno:</strong> <strong>Fast Retransmit + Fast Recovery</strong> → <code>ssthresh = cwnd / 2</code>, <strong><code>cwnd = ssthresh</code></strong> (halves, does <em>NOT</em> drop to 1!).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CH 6 -->
+  <section class="card" id="ch6">
+    <h2>Ch 6: Security — TLS, IPsec, Firewalls, IDS &amp; Cryptography (RSA / Diffie-Hellman) <span class="badge badge-exam">High-Yield</span></h2>
+    <div class="start-box">
+      <strong>Start Here</strong>
+      Know which layer each security control lives at: <strong>IPsec</strong> at Layer 3 (AH vs ESP), <strong>TLS</strong> between TCP &amp; Application (port 443), <strong>Firewalls</strong> from Layer 3 packet filters to Layer 7 proxies, plus exact <strong>RSA / Diffie-Hellman</strong> math and <strong>Digital Signature</strong> key rules!
+    </div>
+
+    <h3>TLS/SSL (Transport Security) &amp; IPsec (Network Security)</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4>TLS (Port 443 for HTTPS)</h4>
+        <ul>
+          <li>Successor to obsolete SSL (<strong>TLS 1.3</strong> is current). Sits between TCP &amp; Application; provides <strong>Confidentiality, Integrity, Server Authentication</strong>.</li>
+          <li><strong>Handshake:</strong> 1. Client Hello → 2. Server Hello + <strong>CA-signed Certificate</strong> → 3. Asymmetric key exchange (RSA/ECDHE) → 4. <strong>Symmetric session keys</strong> encrypt bulk data!</li>
+          <li><em>Trap:</em> Public-key crypto handles handshake ONLY; symmetric cipher encrypts bulk session data!</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>IPsec (Network Layer VPN Security)</h4>
+        <ul>
+          <li><strong>AH (Protocol 51):</strong> Authenticates &amp; checks integrity (incl. IP header) — <strong>NO encryption!</strong></li>
+          <li><strong>ESP (Protocol 50):</strong> Provides <strong>Encryption (confidentiality)</strong> + optional auth.</li>
+          <li><strong>IKE (UDP 500):</strong> Key negotiation &amp; Security Associations.</li>
+          <li><strong>Transport Mode</strong> (protects payload only → <strong>host-to-host</strong>) vs <strong>Tunnel Mode</strong> (wraps whole packet + new IP header → <strong>gateway-to-gateway / site-to-site VPN</strong>).</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Firewalls (5 Types) &amp; Intrusion Detection Systems (IDS)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Firewall Type</th><th>OSI Layer</th><th>State Tracking</th><th>Mechanism &amp; Trade-off</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Packet Filter</strong></td><td>3 / 4</td><td><strong>No</strong> (Stateless)</td><td>Checks src/dst IP, port, protocol via ACLs. Fastest; cannot tell if packet belongs to active session!</td></tr>
+          <tr><td><strong>Stateful Inspection</strong></td><td>3–4</td><td><strong>Yes</strong></td><td>Keeps connection state table; allows valid return traffic. Standard balance today.</td></tr>
+          <tr><td><strong>Circuit-Level Gateway</strong></td><td>5 / 4</td><td>Yes (session)</td><td>Verifies TCP handshake/session validity, hides internal IPs, doesn't inspect payload.</td></tr>
+          <tr><td><strong>Application-Level Gateway (Proxy)</strong></td><td><strong>7 (App)</strong></td><td>Yes</td><td>Terminates connection &amp; inspects application payload as intermediary. Deepest check; slowest.</td></tr>
+          <tr><td><strong>Next-Gen Firewall (NGFW)</strong></td><td>3–7</td><td>Yes</td><td>Adds app ID, IPS, and user-identity awareness.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="fact-grid compact">
+      <li><strong>NIDS vs HIDS</strong><strong>NIDS</strong> monitors <strong>live network traffic</strong>; <strong>HIDS</strong> monitors a single host's files, logs &amp; syscalls. <em>(IDS alerts; IPS blocks!)</em></li>
+      <li><strong>Signature vs Anomaly IDS</strong><strong>Signature</strong> catches known attacks; <strong>Anomaly</strong> flags baseline deviations (catches zero-days, more false positives).</li>
+      <li><strong>Network Attacks</strong><strong>MitM</strong> (TLS defends) • <strong>Session Hijacking</strong> (steal cookie/SID) • <strong>ARP Poisoning</strong> (fake local ARP) • <strong>DNS Spoofing</strong> • <strong>Smurf DDoS</strong> (spoofed ICMP broadcast!).</li>
+    </ul>
+
+    <h3>Cryptography, RSA, Diffie-Hellman &amp; Digital Signatures</h3>
+    <ul>
+      <li><strong>Symmetric (DES 56-bit broken; AES 128/192/256-bit keys, 128-bit block; 3DES obsolete):</strong> 1 shared secret key, ~1000× faster → bulk encryption.</li>
+      <li><strong>Asymmetric (RSA, ECC, Diffie-Hellman):</strong> Public/private key pair → key exchange &amp; signatures. <strong>MD5 &amp; SHA-1 are broken</strong>; use <strong>SHA-256 / SHA-3</strong>.</li>
+      <li><strong>Digital Signature Rule:</strong> Sender hashes message &amp; encrypts hash with <strong>sender's PRIVATE key</strong>; receiver verifies with <strong>sender's PUBLIC key</strong> → provides <strong>Authentication, Integrity, Non-repudiation</strong> (NOT confidentiality!).</li>
+    </ul>
+    <div class="worked-box">
+      <strong class="wb-title">Worked Numericals — RSA &amp; Diffie-Hellman</strong>
+      • <strong>RSA (Security = factoring <code>n = p×q</code>):</strong> Choose primes <code>p=3, q=11</code> → <code>n=33</code>, <code>φ=(3−1)(11−1)=20</code>, <code>e=3</code> (<code>gcd(3,20)=1</code>), <code>d=7</code> (<code>3×7=21 ≡ 1 mod 20</code>). Encrypt <code>m=2</code>: <code>c = 2<sup>3</sup> mod 33 = <strong>8</strong></code>; Decrypt: <code>8<sup>7</sup> mod 33 = <strong>2</strong></code>.<br>
+      • <strong>Diffie-Hellman (Key agreement ONLY — does NOT encrypt; Discrete Log):</strong> Public <code>p=23, g=5</code>. Alice <code>a=6 → A = 5<sup>6</sup> mod 23 = 8</code>; Bob <code>b=15 → B = 5<sup>15</sup> mod 23 = 19</code>. Shared secret: <code>19<sup>6</sup> mod 23 = 8<sup>15</sup> mod 23 = <strong>2</strong></code>.
+    </div>
+  </section>
+
+  <!-- CH 7 -->
+  <section class="card" id="ch7">
+    <h2>Ch 7: Application Protocols, Ports, HTTP, Email, DNS, ARP/DHCP, VLANs &amp; CLI Tools</h2>
+    <div class="start-box">
+      <strong>Start Here</strong>
+      High-frequency factual &amp; operational recall: standard TCP/UDP port numbers, HTTP status code ranges, SMTP vs POP3 vs IMAP, DNS resolution hierarchy, Access vs Trunk VLAN ports, and Linux/Windows CLI network diagnostics (<code>tcpdump</code> vs <code>nmap</code> vs <code>traceroute -n</code> vs <code>netsh</code>).
+    </div>
+
+    <h3>Standard Ports, HTTP Family &amp; Status Codes</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Protocol</th><th>Port</th><th>Purpose</th><th>Protocol</th><th>Port</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><strong>HTTP / HTTPS</strong></td><td><code>80</code> / <code>443</code></td><td>Web (plain / TLS)</td><td><strong>DHCP</strong></td><td><code>67</code> (srv) / <code>68</code> (cli)</td><td>Dynamic IP assignment</td></tr>
+          <tr><td><strong>FTP</strong></td><td><code>20</code> (data) / <code>21</code> (ctrl)</td><td>File transfer (NOT HTTP family!)</td><td><strong>POP3 / IMAP</strong></td><td><code>110</code> / <code>143</code></td><td>Download email / Sync on server</td></tr>
+          <tr><td><strong>SSH / Telnet</strong></td><td><code>22</code> / <code>23</code></td><td>Secure / Unencrypted remote login</td><td><strong>RDP</strong></td><td><code>3389</code></td><td>Windows Remote Desktop</td></tr>
+          <tr><td><strong>SMTP</strong></td><td><code>25</code> (plain; 465 SSL)</td><td>Sending email (MUA→MTA &amp; MTA→MTA)</td><td><strong>RIP / BGP / IKE</strong></td><td><code>520</code> UDP / <code>179</code> TCP / <code>500</code> UDP</td><td>Distance-vec / Inter-AS / IPsec keys</td></tr>
+          <tr><td><strong>DNS</strong></td><td><code>53</code></td><td>Domain name resolution</td><td><strong>HTTP Family</strong></td><td>—</td><td>HTTP, HTTPS, <strong>WebDAV</strong> (excludes FTP)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);"><strong>HTTP Status Codes:</strong> <code>1xx</code> Informational • <code>2xx</code> Success (<strong>200 OK</strong>) • <code>3xx</code> Redirect (<strong>301 Moved Permanently</strong>) • <code>4xx</code> Client Error (<strong>403 Forbidden, 404 Not Found</strong>) • <code>5xx</code> Server Error (<strong>500 Internal Server Error</strong>).</p>
+
+    <h3>Email, DNS Resolution &amp; ARP/DHCP Comparison</h3>
+    <div class="info-grid">
+      <div class="info-card">
+        <h4>Email Protocols &amp; DNS Order</h4>
+        <ul>
+          <li><strong>SMTP (Push):</strong> Sends mail (client→server &amp; server→server via <strong>MTA</strong>; client app = <strong>MUA</strong>).</li>
+          <li><strong>POP3 (Pull):</strong> Downloads &amp; typically deletes from server. <strong>IMAP (Pull):</strong> Keeps &amp; syncs across devices.</li>
+          <li><strong>DNS Resolution Hierarchy:</strong> <strong>Root server → TLD server (<code>.com/.in</code>) → Authoritative server → IP address</strong>.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h4>Resolution &amp; VLAN Switching</h4>
+        <ul>
+          <li><strong>ARP:</strong> Resolves <strong>IP → MAC</strong> locally. <strong>DHCP:</strong> Assigns IP, mask, gateway, DNS. <strong>RARP:</strong> Legacy MAC → IP (obsolete).</li>
+          <li><strong>VLAN:</strong> Splits 1 switch into multiple <strong>broadcast domains</strong>. <strong>Access port</strong> = 1 VLAN (end devices); <strong>Trunk port</strong> = multiple VLANs (<code>802.1Q</code> tagged); <strong>Native VLAN</strong> = untagged on trunk.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Networking Command-Line Tools</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Command</th><th>OS</th><th>Operational Purpose &amp; Exam Distinction</th></tr></thead>
+        <tbody>
+          <tr><td><code>tcpdump</code></td><td>Linux</td><td><strong>Passively captures &amp; analyzes</strong> live packets passing an interface.</td></tr>
+          <tr><td><code>nmap</code></td><td>Cross-platform</td><td><strong>Actively scans/probes</strong> hosts, open ports &amp; OS detection (security audit).</td></tr>
+          <tr><td><code>traceroute</code> / <code>-n</code></td><td>Linux (<code>tracert</code> Win)</td><td>Traces each router hop via TTL expiry (ICMP Type 11); <strong><code>-n</code> prints numeric IPs with NO reverse DNS lookups</strong>.</td></tr>
+          <tr><td><code>ping</code></td><td>Both</td><td>Tests reachability &amp; RTT using ICMP Echo Request/Reply (Types 8 &amp; 0).</td></tr>
+          <tr><td><code>ifconfig</code> / <code>ip</code></td><td>Linux</td><td>Shows and configures network interfaces (<code>ip</code> is modern <code>iproute2</code>).</td></tr>
+          <tr><td><code>netsh</code></td><td>Windows</td><td><strong>Modifies Windows network settings</strong> (IP, interfaces, firewall).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CH 8: PRACTICE QUESTIONS + QUICK-FIRE -->
+  <section class="card" id="ch8">
+    <h2>Ch 8: 40 Practice Questions &amp; Quick-Fire Fact Sheet <span class="badge badge-prac">40 Exam Qs + 58 Quick Facts</span></h2>
+    <div class="start-box">
+      <strong>Practice Strategy</strong>
+      Attempt each question before opening the solution. Numericals are tagged <strong>[N]</strong> — always verify units (bits vs bytes, dB vs linear, one-way vs round-trip) first!
+    </div>
+
+    <h3>Practice Questions (Q1–Q40)</h3>
+    <details><summary><span class="q-meta">Q1 [N]</span> A noiseless channel has bandwidth 4 kHz and carries 8 signal levels. What is the maximum data rate by Nyquist?<br>A) 8 kbps &nbsp; B) 12 kbps &nbsp; C) 24 kbps &nbsp; D) 32 kbps</summary><div class="q-ans"><strong>Answer: C) 24 kbps.</strong> — <code>2 × 4000 × log<sub>2</sub>(8) = 8000 × 3 = 24 kbps</code>.</div></details>
+    <details><summary><span class="q-meta">Q2 [N]</span> A noisy channel has bandwidth 3 kHz and linear SNR = 255. What is its Shannon capacity?<br>A) 8 kbps &nbsp; B) 16 kbps &nbsp; C) 24 kbps &nbsp; D) 30 kbps</summary><div class="q-ans"><strong>Answer: C) 24 kbps.</strong> — <code>3000 × log<sub>2</sub>(1 + 255) = 3000 × 8 = 24 kbps</code>.</div></details>
+    <details><summary><span class="q-meta">Q3 [N]</span> A 500-byte packet is sent over a 1 Mbps link. What is the transmission delay?<br>A) 0.4 ms &nbsp; B) 4 ms &nbsp; C) 40 ms &nbsp; D) 400 ms</summary><div class="q-ans"><strong>Answer: B) 4 ms.</strong> — <code>(500 × 8) bits / 10<sup>6</sup> bps = 4 ms</code>.</div></details>
+    <details><summary><span class="q-meta">Q4 [N]</span> A link is 3000 km long and signals travel at 3 × 10⁸ m/s. What is the one-way propagation delay?<br>A) 1 ms &nbsp; B) 10 ms &nbsp; C) 100 ms &nbsp; D) 0.1 ms</summary><div class="q-ans"><strong>Answer: B) 10 ms.</strong> — <code>3×10<sup>6</sup> m / 3×10<sup>8</sup> m/s = 10 ms</code>.</div></details>
+    <details><summary><span class="q-meta">Q5 [N]</span> A link is 10 Mbps with an RTT of 100 ms. What is the bandwidth-delay product?<br>A) 50 KB &nbsp; B) 125 KB &nbsp; C) 250 KB &nbsp; D) 1 MB</summary><div class="q-ans"><strong>Answer: B) 125 KB.</strong> — <code>10<sup>7</sup> × 0.1 s = 10<sup>6</sup> bits = 125 KB</code> (divide by 8).</div></details>
+    <details><summary><span class="q-meta">Q6</span> Which property defines Manchester encoding?<br>A) It uses no clock signal &nbsp; B) It has a transition in the middle of every bit interval, making it self-clocking &nbsp; C) It uses 4 signal levels &nbsp; D) It is used only for wireless links</summary><div class="q-ans"><strong>Answer: B) Mid-bit transition; self-clocking.</strong></div></details>
+    <details><summary><span class="q-meta">Q7</span> Which switching technique reserves a dedicated end-to-end path before transmission?<br>A) Packet switching &nbsp; B) Message switching &nbsp; C) Circuit switching &nbsp; D) Datagram switching</summary><div class="q-ans"><strong>Answer: C) Circuit switching.</strong></div></details>
+    <details><summary><span class="q-meta">Q8</span> In HDLC bit stuffing, after how many consecutive 1s is a 0 inserted?<br>A) 3 &nbsp; B) 4 &nbsp; C) 5 &nbsp; D) 6</summary><div class="q-ans"><strong>Answer: C) 5.</strong> — Insert <code>0</code> after five consecutive <code>1</code>s.</div></details>
+    <details><summary><span class="q-meta">Q9</span> In PPP byte stuffing, what is the escape byte?<br>A) 0x7E &nbsp; B) 0x7D &nbsp; C) 0x20 &nbsp; D) 0xFF</summary><div class="q-ans"><strong>Answer: B) 0x7D.</strong> — Escape = <code>0x7D</code> (flag = <code>0x7E</code>).</div></details>
+    <details><summary><span class="q-meta">Q10</span> A CRC uses a generator polynomial of degree 4. What is the longest burst error it is guaranteed to detect?<br>A) 2 bits &nbsp; B) 4 bits &nbsp; C) 5 bits &nbsp; D) 8 bits</summary><div class="q-ans"><strong>Answer: B) 4 bits.</strong> — CRC detects all burst errors up to length <code>r = 4</code>.</div></details>
+    <details><summary><span class="q-meta">Q11</span> A code has minimum Hamming distance 3. How many errors can it correct?<br>A) 0 &nbsp; B) 1 &nbsp; C) 2 &nbsp; D) 3</summary><div class="q-ans"><strong>Answer: B) 1.</strong> — <code>⌊(3 − 1) / 2⌋ = 1</code>.</div></details>
+    <details><summary><span class="q-meta">Q12 [N]</span> How many redundant bits are needed for 8 data bits using a Hamming code?<br>A) 3 &nbsp; B) 4 &nbsp; C) 5 &nbsp; D) 8</summary><div class="q-ans"><strong>Answer: B) 4.</strong> — <code>2<sup>4</sup> = 16 ≥ 8 + 4 + 1 = 13</code>.</div></details>
+    <details><summary><span class="q-meta">Q13 [N]</span> Stop-and-Wait ARQ on a link where a = 4. What is the efficiency?<br>A) 9.1% &nbsp; B) 11.1% &nbsp; C) 20% &nbsp; D) 50%</summary><div class="q-ans"><strong>Answer: B) 11.1%.</strong> — <code>1 / (1 + 2×4) = 1/9 = 11.1%</code>.</div></details>
+    <details><summary><span class="q-meta">Q14</span> With a 3-bit sequence number, what is the maximum sender window for Go-Back-N?<br>A) 4 &nbsp; B) 7 &nbsp; C) 8 &nbsp; D) 3</summary><div class="q-ans"><strong>Answer: B) 7.</strong> — <code>2<sup>3</sup> − 1 = 7</code>.</div></details>
+    <details><summary><span class="q-meta">Q15</span> With a 3-bit sequence number, what is the maximum sender window for Selective Repeat?<br>A) 4 &nbsp; B) 7 &nbsp; C) 8 &nbsp; D) 3</summary><div class="q-ans"><strong>Answer: A) 4.</strong> — <code>2<sup>3−1</sup> = 2<sup>2</sup> = 4</code>.</div></details>
+    <details><summary><span class="q-meta">Q16</span> What is the maximum throughput of slotted ALOHA?<br>A) 18.4% &nbsp; B) 36.8% &nbsp; C) 50% &nbsp; D) 100%</summary><div class="q-ans"><strong>Answer: B) 36.8%.</strong> — <code>1 / e ≈ 36.8%</code>.</div></details>
+    <details><summary><span class="q-meta">Q17 [N]</span> A CSMA/CD network runs at 100 Mbps with a round-trip time of 5.12 µs. What is the minimum frame size?<br>A) 32 bytes &nbsp; B) 64 bytes &nbsp; C) 512 bytes &nbsp; D) 1518 bytes</summary><div class="q-ans"><strong>Answer: B) 64 bytes.</strong> — <code>5.12 µs × 100 Mbps = 512 bits = 64 bytes</code>.</div></details>
+    <details><summary><span class="q-meta">Q18</span> What is the maximum size of an Ethernet II frame, excluding preamble and SFD, without a VLAN tag?<br>A) 1500 bytes &nbsp; B) 1518 bytes &nbsp; C) 1522 bytes &nbsp; D) 1526 bytes</summary><div class="q-ans"><strong>Answer: B) 1518 bytes.</strong> — 64 to 1518 bytes (excludes preamble &amp; SFD).</div></details>
+    <details><summary><span class="q-meta">Q19</span> Why does WiFi use CSMA/CA instead of CSMA/CD?<br>A) It is faster on wired links &nbsp; B) Radio stations cannot reliably detect collisions while transmitting, so collisions are avoided &nbsp; C) It supports more users per channel than CSMA/CD &nbsp; D) It removes the need for backoff</summary><div class="q-ans"><strong>Answer: B) Radios cannot reliably detect collisions while transmitting.</strong></div></details>
+    <details><summary><span class="q-meta">Q20</span> Which routing algorithm does OSPF use?<br>A) Bellman-Ford &nbsp; B) Dijkstra &nbsp; C) Floyd-Warshall &nbsp; D) Prim</summary><div class="q-ans"><strong>Answer: B) Dijkstra.</strong> — OSPF = link state = Dijkstra.</div></details>
+    <details><summary><span class="q-meta">Q21</span> Which routing protocol uses AS-path information to prevent loops between autonomous systems?<br>A) RIP &nbsp; B) OSPF &nbsp; C) BGP &nbsp; D) IGMP</summary><div class="q-ans"><strong>Answer: C) BGP.</strong> — Path vector with AS-path loop prevention.</div></details>
+    <details><summary><span class="q-meta">Q22</span> In RIP, what hop count means a destination is unreachable?<br>A) 15 &nbsp; B) 16 &nbsp; C) 30 &nbsp; D) 255</summary><div class="q-ans"><strong>Answer: B) 16.</strong> — 16 represents infinity / unreachable in RIP.</div></details>
+    <details><summary><span class="q-meta">Q23</span> Which technique stops a router advertising a route back to the neighbour it learned it from?<br>A) Split horizon &nbsp; B) Poison reverse &nbsp; C) Hold-down &nbsp; D) Triggered update</summary><div class="q-ans"><strong>Answer: A) Split horizon.</strong> — Poison reverse advertises infinity instead.</div></details>
+    <details><summary><span class="q-meta">Q24</span> Which ICMP message type does the ping command use?<br>A) Type 3 &nbsp; B) Type 5 &nbsp; C) Type 8 &nbsp; D) Type 11</summary><div class="q-ans"><strong>Answer: C) Type 8.</strong> — Echo request = ICMP Type 8 (reply = Type 0).</div></details>
+    <details><summary><span class="q-meta">Q25</span> Traceroute works by sending packets with TTL 1, 2, 3, … Which ICMP message comes back from each intermediate router?<br>A) Echo reply &nbsp; B) Destination unreachable &nbsp; C) Time exceeded &nbsp; D) Redirect</summary><div class="q-ans"><strong>Answer: C) Time exceeded (Type 11)</strong> when TTL hits 0.</div></details>
+    <details><summary><span class="q-meta">Q26</span> What does IGMP do?<br>A) Routes packets between autonomous systems &nbsp; B) Manages host membership in IPv4 multicast groups on a local segment &nbsp; C) Translates IP to MAC addresses &nbsp; D) Encrypts multicast traffic</summary><div class="q-ans"><strong>Answer: B) Manages host membership in IPv4 multicast groups on a local segment.</strong></div></details>
+    <details><summary><span class="q-meta">Q27 [N]</span> A TCP segment has sequence number 2000 and carries 800 bytes of data. What acknowledgement number does the receiver send?<br>A) 2001 &nbsp; B) 2800 &nbsp; C) 2008 &nbsp; D) 1200</summary><div class="q-ans"><strong>Answer: B) 2800.</strong> — Byte-based: <code>2000 + 800 = 2800</code> (next expected byte).</div></details>
+    <details><summary><span class="q-meta">Q28</span> Which TCP window is advertised by the receiver to prevent overflowing its own buffer?<br>A) cwnd &nbsp; B) rwnd &nbsp; C) ssthresh &nbsp; D) MSS</summary><div class="q-ans"><strong>Answer: B) rwnd.</strong> — Receive window = flow control.</div></details>
+    <details><summary><span class="q-meta">Q29 [N]</span> cwnd starts at 1 MSS in slow start with no losses. What is cwnd after 3 RTTs?<br>A) 4 MSS &nbsp; B) 6 MSS &nbsp; C) 8 MSS &nbsp; D) 16 MSS</summary><div class="q-ans"><strong>Answer: C) 8 MSS.</strong> — Doubling each RTT: <code>1 → 2 → 4 → 8 MSS</code>.</div></details>
+    <details><summary><span class="q-meta">Q30 [N]</span> A TCP Tahoe sender has cwnd = 16 MSS when a timeout occurs. What is the new ssthresh?<br>A) 1 MSS &nbsp; B) 4 MSS &nbsp; C) 8 MSS &nbsp; D) 16 MSS</summary><div class="q-ans"><strong>Answer: C) 8 MSS.</strong> — <code>ssthresh = cwnd / 2 = 8 MSS</code> (and <code>cwnd</code> resets to 1).</div></details>
+    <details><summary><span class="q-meta">Q31</span> Which IPsec protocol provides authentication and integrity but <strong>not</strong> encryption?<br>A) ESP &nbsp; B) AH &nbsp; C) IKE &nbsp; D) TLS</summary><div class="q-ans"><strong>Answer: B) AH.</strong> — AH authenticates only; ESP encrypts.</div></details>
+    <details><summary><span class="q-meta">Q32</span> Which IPsec mode is normally used between two gateways to build a site-to-site VPN?<br>A) Transport mode &nbsp; B) Tunnel mode &nbsp; C) Shared mode &nbsp; D) Bridge mode</summary><div class="q-ans"><strong>Answer: B) Tunnel mode.</strong> — Gateway-to-gateway VPNs use tunnel mode.</div></details>
+    <details><summary><span class="q-meta">Q33</span> Which firewall type tracks the state of TCP connections in a state table?<br>A) Packet filter &nbsp; B) Stateful inspection &nbsp; C) Circuit-level gateway (only) &nbsp; D) Static NAT</summary><div class="q-ans"><strong>Answer: B) Stateful inspection.</strong></div></details>
+    <details><summary><span class="q-meta">Q34</span> Which firewall operates at the application layer and acts as an intermediary between client and server?<br>A) Packet filter &nbsp; B) Stateful inspection &nbsp; C) Application-level gateway &nbsp; D) Router ACL</summary><div class="q-ans"><strong>Answer: C) Application-level gateway (proxy firewall).</strong></div></details>
+    <details><summary><span class="q-meta">Q35 [N]</span> RSA with p = 3, q = 11, e = 3. What is the private exponent d?<br>A) 3 &nbsp; B) 7 &nbsp; C) 11 &nbsp; D) 20</summary><div class="q-ans"><strong>Answer: B) 7.</strong> — <code>φ = 20</code>; <code>3 × 7 = 21 ≡ 1 (mod 20)</code>.</div></details>
+    <details><summary><span class="q-meta">Q36 [N]</span> Using the RSA parameters from Q35 (n = 33, e = 3, d = 7), what is the ciphertext for message m = 2?<br>A) 2 &nbsp; B) 4 &nbsp; C) 8 &nbsp; D) 9</summary><div class="q-ans"><strong>Answer: C) 8.</strong> — <code>2<sup>3</sup> mod 33 = 8</code>.</div></details>
+    <details><summary><span class="q-meta">Q37</span> What is Diffie-Hellman primarily used for?<br>A) Encrypting bulk data &nbsp; B) Agreeing on a shared secret over an insecure channel &nbsp; C) Computing hash digests &nbsp; D) Detecting intrusions</summary><div class="q-ans"><strong>Answer: B) Key agreement over an insecure channel.</strong></div></details>
+    <details><summary><span class="q-meta">Q38</span> When creating a digital signature, which key does the sender use?<br>A) The receiver's public key &nbsp; B) The sender's private key &nbsp; C) The sender's public key &nbsp; D) A shared symmetric key</summary><div class="q-ans"><strong>Answer: B) The sender's private key.</strong> (Verify with sender's public key).</div></details>
+    <details><summary><span class="q-meta">Q39</span> Which protocol provides confidentiality and server authentication for HTTPS on port 443?<br>A) SSH &nbsp; B) TLS &nbsp; C) IGMP &nbsp; D) ARP</summary><div class="q-ans"><strong>Answer: B) TLS</strong> over TCP port 443.</div></details>
+    <details><summary><span class="q-meta">Q40</span> Which TCP header field carries the number of bytes the receiver can currently accept?<br>A) Sequence number &nbsp; B) Acknowledgement number &nbsp; C) Window size &nbsp; D) Urgent pointer</summary><div class="q-ans"><strong>Answer: C) Window size (<code>rwnd</code>).</strong></div></details>
+
+    <h3>Quick-Fire Fact Sheet (58 Rapid-Recall Pairs)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Topic / Question</th><th>Direct Answer</th><th>Topic / Question</th><th>Direct Answer</th></tr></thead>
+        <tbody>
+          <tr><td>PDU: Transport / Network / Link</td><td>Segment / Packet / Frame</td><td>IPv6 base header</td><td>Fixed 40 bytes, no checksum</td></tr>
+          <tr><td>Transmission delay formula</td><td><code>L / R</code></td><td>TCP min header / UDP header</td><td>20 / 8 bytes</td></tr>
+          <tr><td>Propagation delay formula</td><td><code>d / s</code></td><td>TCP seq numbers count</td><td>Bytes (SYN/FIN = 1 each)</td></tr>
+          <tr><td>BDP (Bandwidth-Delay Product)</td><td>Bandwidth × RTT (÷ 8 for bytes)</td><td>ACK number means</td><td>Next expected byte</td></tr>
+          <tr><td>Nyquist (noiseless)</td><td><code>2B log<sub>2</sub>(L)</code></td><td>TCP establishment</td><td><code>SYN → SYN-ACK → ACK</code></td></tr>
+          <tr><td>Shannon (noisy)</td><td><code>B log<sub>2</sub>(1 + SNR)</code>, linear SNR</td><td><code>rwnd</code> vs <code>cwnd</code></td><td>Receiver buffer vs Network</td></tr>
+          <tr><td>Manchester property</td><td>Mid-bit transition; self-clocking</td><td>Slow start / Cong. avoidance</td><td>Doubles/RTT vs +1 MSS/RTT (AIMD)</td></tr>
+          <tr><td>Circuit switching</td><td>Dedicated path reserved</td><td>Tahoe timeout vs Reno 3-dup</td><td><code>cwnd=1</code> vs Fast recovery (<code>cwnd=ssthresh</code>)</td></tr>
+          <tr><td>HDLC flag / bit stuffing</td><td><code>01111110</code>; insert <code>0</code> after five 1s</td><td>TLS port for HTTPS</td><td><code>443</code> (HTTP = 80)</td></tr>
+          <tr><td>PPP flag / escape</td><td><code>0x7E / 0x7D</code></td><td>AH vs ESP</td><td>AH = auth only; ESP = encryption (+ auth)</td></tr>
+          <tr><td>CRC purpose</td><td>Detect errors (NOT correct)</td><td>IPsec Transport vs Tunnel</td><td>Host-to-host vs Gateway-to-gateway</td></tr>
+          <tr><td>Hamming distance <code>d</code></td><td>Detects <code>d−1</code>, corrects <code>⌊(d−1)/2⌋</code></td><td>Packet filter limitation</td><td>Stateless (no connection state)</td></tr>
+          <tr><td>Stop-and-Wait efficiency</td><td><code>1 / (1 + 2a)</code></td><td>Proxy firewall layer</td><td>Application (Layer 7)</td></tr>
+          <tr><td>GBN / SR max window</td><td><code>2<sup>m</sup>−1</code> / <code>2<sup>m−1</sup></code></td><td>AES key / block size</td><td>128/192/256-bit key, 128-bit block</td></tr>
+          <tr><td>Pure vs Slotted ALOHA max</td><td><code>18.4% / 36.8%</code></td><td>RSA security basis</td><td>Factoring <code>n = p × q</code></td></tr>
+          <tr><td>CSMA/CD min frame</td><td><code>2 × t<sub>prop</sub> × R</code> (64B Ethernet)</td><td>Diffie-Hellman purpose</td><td>Key agreement (no encryption)</td></tr>
+          <tr><td>CSMA/CA used in</td><td>Wireless (IEEE 802.11 Wi-Fi)</td><td>Digital signature key</td><td>Sign w/ sender private; verify w/ public</td></tr>
+          <tr><td>Ethernet min / max frame</td><td>64 / 1518 bytes (excl. preamble/SFD)</td><td>Digital signature provides</td><td>Auth, integrity, non-repudiation</td></tr>
+          <tr><td>OSPF algorithm</td><td>Dijkstra (link state)</td><td>Ethernet connectors / 100Base-TX</td><td>RJ45 (UTP, 100m), BNC (coax)</td></tr>
+          <tr><td>RIP metric &amp; infinity</td><td>Hop count; 16 = unreachable</td><td>Access vs Trunk port</td><td>One VLAN vs Multiple VLANs (802.1Q)</td></tr>
+          <tr><td>BGP loop prevention</td><td>AS-path check</td><td>Live traffic IDS</td><td>NIDS (vs HIDS host-based)</td></tr>
+          <tr><td>Count-to-infinity fixes</td><td>Split horizon, poison rev, hold-down, trig.</td><td><code>tcpdump / nmap</code></td><td>Capture passively / Scan actively</td></tr>
+          <tr><td>ICMP echo (ping) / Time Exc.</td><td>Type 8 / 0 &amp; Type 11 (traceroute)</td><td><code>traceroute -n</code> / <code>netsh</code></td><td>Numeric (no DNS) / Win net config</td></tr>
+          <tr><td>IGMP purpose</td><td>Local IPv4 multicast membership</td><td>Class C networks count</td><td><code>2<sup>21</sup> = 2,097,152</code></td></tr>
+          <tr><td>IPv4 TOS vs Frag fields</td><td>QoS vs ID, DF, MF, Offset (×8B)</td><td>DF=1 + packet &gt; MTU</td><td>Drop; ICMP Fragmentation Needed</td></tr>
+          <tr><td>TTL / Hop Limit</td><td>Decrement 1 per router (anti-loop)</td><td>Trap pairs to drill</td><td>Nyquist/Shannon • CD/CA • Reno/Tahoe • AH/ESP</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- GLOSSARY -->
+  <section class="card" id="glossary">
+    <h2>Glossary &amp; High-Yield Computer Networks Abbreviations</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Term / Code</th><th>Full Form / Meaning</th><th>Term / Code</th><th>Full Form / Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><strong>AH / ESP / IKE</strong></td><td>Authentication Header / Encapsulating Security Payload / Internet Key Exchange</td><td><strong>AIMD / BDP</strong></td><td>Additive Increase Multiplicative Decrease / Bandwidth-Delay Product</td></tr>
+          <tr><td><strong>ARP / RARP</strong></td><td>Address Resolution Protocol / Reverse Address Resolution Protocol</td><td><strong>BGP / OSPF / RIP</strong></td><td>Border Gateway Protocol / Open Shortest Path First / Routing Information Protocol</td></tr>
+          <tr><td><strong>CRC / FEC</strong></td><td>Cyclic Redundancy Check / Forward Error Correction</td><td><strong>CSMA/CD / CSMA/CA</strong></td><td>Carrier Sense Multiple Access w/ Collision Detection / Collision Avoidance</td></tr>
+          <tr><td><strong>DHCP / DNS</strong></td><td>Dynamic Host Configuration Protocol / Domain Name System</td><td><strong>DSCP / TOS</strong></td><td>Differentiated Services Code Point / Type of Service</td></tr>
+          <tr><td><strong>EGP / IGP</strong></td><td>Exterior Gateway Protocol / Interior Gateway Protocol</td><td><strong>FCS / SFD</strong></td><td>Frame Check Sequence / Start Frame Delimiter</td></tr>
+          <tr><td><strong>FDM / TDM / WDM</strong></td><td>Frequency / Time / Wavelength Division Multiplexing</td><td><strong>HDLC / PPP / SLIP</strong></td><td>High-Level Data Link Control / Point-to-Point Protocol / Serial Line IP</td></tr>
+          <tr><td><strong>ICMP / IGMP</strong></td><td>Internet Control Message Protocol / Internet Group Management Protocol</td><td><strong>IMAP / POP3 / SMTP</strong></td><td>Internet Message Access Protocol / Post Office Protocol v3 / Simple Mail Transfer</td></tr>
+          <tr><td><strong>LCP / NCP</strong></td><td>Link Control Protocol / Network Control Protocol (PPP)</td><td><strong>MUA / MTA</strong></td><td>Mail User Agent / Mail Transfer Agent</td></tr>
+          <tr><td><strong>MTU / MSS / RTT</strong></td><td>Maximum Transmission Unit / Maximum Segment Size / Round-Trip Time</td><td><strong>NIDS / HIDS</strong></td><td>Network / Host Intrusion Detection System</td></tr>
+          <tr><td><strong>PDU / VLAN</strong></td><td>Protocol Data Unit / Virtual Local Area Network</td><td><strong>rwnd / cwnd</strong></td><td>Receive Window (flow control) / Congestion Window</td></tr>
+          <tr><td><strong>TLS / SSL / SSH</strong></td><td>Transport Layer Security / Secure Sockets Layer / Secure Shell</td><td><strong>TTL / VPN</strong></td><td>Time To Live / Virtual Private Network</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MOCK TRACKER -->
+  <section class="card" id="tracker">
+    <h2>Mock Test Mistake Tracker</h2>
+    <p style="color:var(--muted);font-size:14px;">No mock tests logged yet. Take an AI Mock Test on any Computer Networks chapter to drill numericals &amp; traps here.</p>
+  </section>
+</main>
+
+<script src="study-tools.js" defer></script>
+<script src="quiz-tools.js" defer></script>
+<script src="ai-chat.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>
