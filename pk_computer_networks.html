@@ -457,23 +457,32 @@
       Doubling packet size <strong>doubles transmission delay</strong>, while <strong>propagation delay stays unchanged</strong> (depends only on distance <code>d</code> and medium speed <code>s</code>!).
     </div>
 
-    <h3>Nyquist vs Shannon–Hartley Channel Capacity</h3>
+    <h3>Nyquist vs Shannon–Hartley Channel Capacity (From Scratch)</h3>
+    <div class="worked-box">
+      <strong class="wb-title">Big Picture First — What Are You Actually Computing?</strong>
+      A physical wire or radio channel cannot send abstract <code>0</code>s and <code>1</code>s directly — it sends <strong>voltage/light/radio pulses</strong> (symbols). Two fundamental limits govern how many bits/sec (<strong>Capacity <code>C</code></strong>) can pass through a channel of frequency width <strong><code>B</code> Hz</strong>:
+      <ul style="margin:6px 0 0;padding-left:18px;">
+        <li><strong>1) Pulse Speed Limit (Bandwidth <code>B</code>):</strong> If you flip voltage too fast, pulses smear into each other. Harry Nyquist proved a channel of bandwidth <code>B</code> Hz can cleanly carry at most <strong><code>2 × B</code> distinct signal pulses per second</strong> (bauds).</li>
+        <li><strong>2) Bits Packed Per Pulse (Signal Levels <code>L</code>):</strong> With <code>2</code> voltage levels (say <code>0V=0, 5V=1</code>), each pulse carries <code>1 bit</code>. With <strong><code>4</code> levels</strong> (<code>0V=00, 1V=01, 2V=10, 3V=11</code>), each pulse carries <code>log<sub>2</sub>(4) = 2 bits</code>. With <strong><code>L</code> levels</strong>, each pulse carries <strong><code>log<sub>2</sub>(L)</code> bits</strong>! Multiply <code>(2B pulses/sec) × (log<sub>2</sub>(L) bits/pulse)</code> = <strong>Nyquist Limit</strong>.</li>
+        <li><strong>3) Why Can't <code>L</code> Be Infinite? (Noise &amp; SNR):</strong> In real cables/air, random electrical <strong>Noise</strong> jitters the voltage. If you pack too many levels tightly (say <code>0.01V</code> apart), noise blurs adjacent levels into errors! <strong>SNR (Signal-to-Noise Ratio)</strong> = <code>Signal Power / Noise Power</code> measures how much stronger the signal is than the noise floor. Claude Shannon proved nature's hard ceiling for any noisy channel is <strong><code>C = B × log<sub>2</sub>(1 + SNR)</code></strong> — no encoding trick can beat it.</li>
+      </ul>
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4>Nyquist Theorem (Noiseless Channel)</h4>
         <ul>
-          <li><strong>Formula:</strong> <strong><code>C = 2 × B × log<sub>2</sub>(L)</code> bps</strong> (<code>B</code> = bandwidth in Hz, <code>L</code> = discrete signal levels; binary <code>L=2 → C=2B</code>).</li>
-          <li><strong>Sampling Theorem:</strong> Sample signal at <strong>≥ 2 × highest frequency</strong> to reconstruct accurately.</li>
-          <li><strong>Worked:</strong> <code>B = 4 kHz, L = 8</code> → <code>2 × 4000 × log<sub>2</sub>(8) = 8000 × 3 = <strong>24 kbps</strong></code>.</li>
+          <li><strong>Bit-Rate Formula:</strong> <strong><code>C = 2 × B × log<sub>2</sub>(L)</code> bps</strong> (<code>B</code> = bandwidth in Hz, <code>L</code> = discrete voltage/signal levels; for binary <code>L=2</code>, <code>log<sub>2</sub>(2)=1 → C=2B</code>).</li>
+          <li><strong>Why Sampling Uses <code>2 × f<sub>max</sub></code>:</strong> Converting an analog wave (e.g., <code>4 kHz</code> voice) into digital requires snapshots at <strong>≥ 2 × highest frequency</strong> (<code>8,000 samples/sec</code> for phone audio) so high-frequency peaks aren't missed (aliasing).</li>
+          <li><strong>Worked:</strong> <code>B = 4 kHz (4000 Hz)</code>, <code>L = 8</code> levels → <code>2 × 4000 = 8000</code> pulses/sec; each pulse encodes <code>log<sub>2</sub>(8) = 3</code> bits → <code>8000 × 3 = <strong>24 kbps</strong></code>.</li>
         </ul>
       </div>
       <div class="info-card">
-        <h4>Shannon–Hartley Capacity (Noisy Channel)</h4>
+        <h4>Shannon–Hartley Capacity (Real Noisy Channel)</h4>
         <ul>
-          <li><strong>Formula:</strong> <strong><code>C = B × log<sub>2</sub>(1 + SNR)</code> bps</strong> (theoretical max regardless of signal levels!).</li>
-          <li><strong>dB Conversion Trap:</strong> SNR must be <strong>linear</strong>, NOT dB! Convert via <code>SNR = 10<sup>(SNR_dB / 10)</sup></code>.</li>
-          <li><strong>Worked 1:</strong> <code>B = 3 kHz, SNR = 255</code> → <code>3000 × log<sub>2</sub>(256) = 3000 × 8 = <strong>24 kbps</strong></code>.</li>
-          <li><strong>Worked 2:</strong> <code>B = 3 kHz, SNR = 30 dB</code> → <code>SNR = 10<sup>3</sup> = 1000</code> → <code>3000 × log<sub>2</sub>(1001) ≈ <strong>29.9 kbps</strong></code>.</li>
+          <li><strong>Formula:</strong> <strong><code>C = B × log<sub>2</sub>(1 + SNR)</code> bps</strong> — sets the <strong>hard physical speed limit</strong> regardless of how many levels <code>L</code> you try to use.</li>
+          <li><strong>Decibel (dB) → Linear Trap:</strong> Exams often give SNR in <code>dB</code> (<code>SNR<sub>dB</sub> = 10 × log<sub>10</sub>(SNR)</code>). Convert to plain ratio first: <strong><code>SNR = 10<sup>(SNR_dB / 10)</sup></code></strong> (never plug <code>30</code> directly for <code>30 dB</code>!).</li>
+          <li><strong>Worked 1:</strong> <code>B = 3 kHz, SNR = 255</code> (linear) → <code>3000 × log<sub>2</sub>(1 + 255) = 3000 × 8 = <strong>24 kbps</strong></code>.</li>
+          <li><strong>Worked 2:</strong> <code>B = 3 kHz, SNR = 30 dB</code> → <code>SNR = 10<sup>30/10</sup> = 1000</code> → <code>3000 × log<sub>2</sub>(1001) ≈ 3000 × 9.97 ≈ <strong>29.9 kbps</strong></code>.</li>
         </ul>
       </div>
     </div>
