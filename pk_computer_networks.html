@@ -369,6 +369,9 @@
     </div>
 
     <h3>OSI Model vs TCP/IP Model &amp; Protocol Data Units (PDUs)</h3>
+    <div class="worked-box">
+      <strong>Big Picture &mdash; Why Layers &amp; Encapsulation Exist:</strong> Sending data across the internet is like mailing a letter inside nested envelopes. Your browser creates the <strong>Data</strong> (letter), Transport adds a <strong>port/reliability label</strong> (making a Segment), Network adds <strong>source/destination IP addresses</strong> (Packet), Data Link adds <strong>hop-by-hop MAC addresses</strong> for the current cable or Wi-Fi link (Frame), and Physical turns it into <strong>electrical/light/radio bits</strong>. Splitting networking into 7 OSI (or 4 TCP/IP) layers lets you upgrade Wi-Fi to Fiber without rewriting your web browser.
+    </div>
     <p>Each layer adds its own header (<strong>encapsulation</strong>) down the stack, and the receiver strips headers moving up.</p>
     <div class="table-wrap">
       <table>
@@ -391,6 +394,9 @@
     </div>
 
     <h3>Devices &amp; Their Operating Layers</h3>
+    <div class="worked-box">
+      <strong>Mental Model &mdash; Collision Domain vs Broadcast Domain:</strong> Think of a <strong>Collision Domain</strong> as a shared walkie-talkie channel: if two devices talk at the same time, their signals collide and corrupt. A <strong>Hub</strong> echoes everything everywhere (1 giant collision domain). A <strong>Switch</strong> gives each port its own private wire (separating collision domains), but still forwards "shout to everyone" broadcasts (like ARP) to all ports. Only a <strong>Router</strong> (or VLAN) stops broadcasts at the boundary, creating separate broadcast domains.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Device</th><th>OSI Layer</th><th>What It Does</th></tr></thead>
@@ -404,6 +410,9 @@
     </div>
 
     <h3>Classful IPv4 Network Counts &amp; IPv6 Essentials</h3>
+    <div class="worked-box">
+      <strong>Why Classful Bits &amp; IPv6 Addresses Look This Way:</strong> An IPv4 address is 32 bits split into a <strong>Network ID</strong> (which street) and a <strong>Host ID</strong> (which house). In legacy Classful addressing, the very first bits were fixed as a class tag (<code>0</code> for A, <code>10</code> for B, <code>110</code> for C), which leaves only <code>7</code>, <code>14</code>, or <code>21</code> free bits to count networks (e.g., <code>2<sup>7</sup> - 2 = 126</code> because all-0s and <code>127.x.x.x</code> loopback are reserved). <strong>IPv6</strong> expands addresses to 128 bits to solve IPv4 exhaustion: <code>FE80::/10</code> (Link-Local) works automatically on a single LAN without a router, while <code>2000::/3</code> (Global Unicast) is your public internet address.
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4>Classful IPv4 — Total Networks per Class</h4>
@@ -435,6 +444,9 @@
     </div>
 
     <h3>Delay Formulas, RTT &amp; Bandwidth-Delay Product (BDP)</h3>
+    <div class="worked-box">
+      <strong>Hose vs Pipe Analogy &mdash; Transmission vs Propagation Delay:</strong> Imagine filling a garden hose and sending water to the far end. <strong>Transmission Delay (L/B)</strong> is how long it takes to <em>push all the bits of a packet onto the wire</em> (widening the nozzle/bandwidth <code>B</code> makes this faster). <strong>Propagation Delay (d/v)</strong> is how long the <em>first bit takes to physically travel</em> from sender to receiver at ~2&times;10<sup>8</sup> m/s (only shortening distance <code>d</code> reduces this &mdash; higher bandwidth does NOT make light travel faster!). <strong>BDP</strong> is simply how many bits are "in flight inside the pipe" at once before the first bit even arrives.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Quantity</th><th>Formula</th><th>Units &amp; Key Exam Rule</th></tr></thead>
@@ -488,6 +500,9 @@
     </div>
 
     <h3>Line Coding, Switching Techniques, Multiplexing, Media &amp; Modes</h3>
+    <div class="worked-box">
+      <strong>Why Not Just Send +5V for 1 and 0V for 0?</strong> If you send a thousand <code>1</code>s in a row as a flat +5V line, the receiver's clock can drift out of sync (is that 999 or 1000 bits?) and the wire builds up DC charge. <strong>Line coding</strong> (like <strong>Manchester</strong>, which forces a voltage flip in the middle of every single bit) embeds the clock right inside the signal. Meanwhile, <strong>Switching</strong> decides whether to reserve a dedicated phone-like path upfront (<strong>Circuit</strong>) or chop data into independent addressed chunks (<strong>Packet</strong>), and <strong>Multiplexing</strong> lets many users share one physical cable by splitting frequency, wavelength, or time slots.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Line Coding Scheme</th><th>Bit Encoding Rule</th><th>Key Exam Notes</th></tr></thead>
@@ -528,6 +543,9 @@
     </div>
 
     <h3>1. Framing Methods (Byte vs Bit Oriented)</h3>
+    <div class="worked-box">
+      <strong>Why Framing &amp; Stuffing Exist:</strong> The Physical layer only delivers a continuous stream of raw <code>0</code>s and <code>1</code>s with no gaps. The Data Link layer must mark where one frame ends and the next begins using a special <strong>Flag</strong> pattern (like <code>01111110</code>). The catch: what if the user's actual photo or file happens to contain those exact bits? The receiver would prematurely cut the frame in half! <strong>Byte/Bit stuffing</strong> temporarily inserts an extra escape byte or <code>0</code> bit at the sender (and strips it at the receiver) so payload data never mimics a frame boundary.
+    </div>
     <ul class="fact-grid">
       <li><strong>Byte-Count Method</strong>Header declares frame byte length; fragile — one corrupted count desynchronizes all following frames.</li>
       <li><strong>Byte Stuffing (PPP, BSC)</strong><strong>Byte-oriented</strong>. <strong>PPP</strong> uses flag <strong><code>0x7E</code></strong> and escape <strong><code>0x7D</code></strong> (escaped byte XORed with <code>0x20</code>).</li>
@@ -536,6 +554,9 @@
     </ul>
 
     <h3>2. Error Detection (Parity, Checksum, CRC) &amp; Hamming ECC</h3>
+    <div class="worked-box">
+      <strong>Detection vs Correction Intuition:</strong> Noise flips bits during transit. Adding <strong>Parity</strong> or a <strong>Checksum</strong> lets the receiver notice something went wrong, but not <em>which</em> bit flipped. <strong>CRC</strong> treats the whole message as a giant binary number and divides it by a standard generator polynomial using carry-less <strong>XOR (mod-2)</strong> division &mdash; the remainder acts like a sensitive fingerprint catching burst errors. <strong>Hamming ECC</strong> goes one step further: it places parity bits at powers of 2 (1, 2, 4, 8...) so each bit is checked by a unique combination of parity checks; adding up the failed check positions directly points to the exact flipped bit to fix it without retransmission.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Method</th><th>Mechanism</th><th>Capabilities &amp; Exam Trap</th></tr></thead>
@@ -549,6 +570,9 @@
     </div>
 
     <h3>3. Flow Control &amp; ARQ Protocols</h3>
+    <div class="worked-box">
+      <strong>Why Sliding Window Beats Stop-and-Wait (and Why 2<sup>m-1</sup> Matters):</strong> Waiting for an ACK after every single frame (<strong>Stop-and-Wait</strong>) leaves a fast fiber pipe mostly empty. <strong>Pipelining (Sliding Window)</strong> lets the sender keep <code>W</code> frames in flight at once. In <strong>Go-Back-N</strong>, if frame #2 is lost, the receiver discards #3, #4, #5 and forces all of them to be resent; in <strong>Selective Repeat</strong>, the receiver buffers #3, #4, #5 and asks only for #2 &mdash; but because sequence numbers wrap around modulo <code>2<sup>m</sup></code>, the window must stay &le; <code>2<sup>m-1</sup></code> (half the sequence space) so an old delayed frame #0 isn't mistaken for the new wrapped-around #0!
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>ARQ Protocol</th><th>Sender / Rx Window</th><th>Max Window (<code>m</code>-bit seq#)</th><th>Efficiency (<code>a = t<sub>prop</sub>/t<sub>trans</sub></code>)</th><th>Behavior on Error</th></tr></thead>
@@ -567,6 +591,9 @@
     </div>
 
     <h3>4. MAC Protocols, ALOHA, CSMA/CD vs CSMA/CA &amp; Ethernet II Frame</h3>
+    <div class="worked-box">
+      <strong>Classroom / Radio vs Wired Tap Analogy:</strong> When multiple devices share one medium, who gets to speak? <strong>ALOHA</strong> is just talking whenever you have something to say (high collision rate: 18.4% pure, 36.8% slotted). <strong>CSMA</strong> adds politeness ("listen before talking"). On a <strong>wired Ethernet (CSMA/CD)</strong>, you can also hear a collision while transmitting, stop immediately, and wait a random backoff. On <strong>Wi-Fi (CSMA/CA)</strong>, radio antennas can't reliably hear over their own loud transmission and walls create hidden nodes, so Wi-Fi tries to <em>avoid</em> collisions upfront using wait timers (DIFS) and optional RTS/CTS reservations.
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4>MAC Classification &amp; ALOHA</h4>
@@ -628,6 +655,9 @@
 
     <h3>MTU Fragmentation, TTL &amp; ICMP / IGMP</h3>
     <div class="worked-box">
+      <strong>Why Fragmentation Uses Multiples of 8 Bytes:</strong> Different networks have different maximum packet sizes (<strong>MTU</strong>, e.g., Ethernet = 1500B). If a large IP packet hits a smaller-MTU link, a router chops its <em>payload</em> (never the 20B IP header!) into smaller fragments. Because IP's Fragment Offset field is only 13 bits wide, it counts in <strong>8-byte blocks</strong> (so every non-final fragment's payload must be divisible by 8). The receiver uses the shared Identification number, <code>MF</code> ("More Fragments coming") flag, and Offset to reassemble the original packet.
+    </div>
+    <div class="worked-box">
       <strong class="wb-title">Worked Numericals — Fragmentation, DF Bit &amp; TTL</strong>
       • <strong>Fragmentation:</strong> MTU = 1500 bits, packet = 2000 bits (no headers) → Fragment 1 = <code>1500 bits</code>, Fragment 2 = <code>500 bits</code> (<strong>2 fragments</strong>).<br>
       • <strong>DF = 1 (Don't Fragment):</strong> If packet &gt; outgoing MTU, router <strong>drops</strong> packet and sends <strong>ICMP Type 3 Code 4 ("Fragmentation Needed")</strong> back to source (powers <strong>Path MTU Discovery</strong>).<br>
@@ -640,6 +670,9 @@
     </ul>
 
     <h3>Routing Algorithms Comparison (Distance Vector vs Link State vs Path Vector)</h3>
+    <div class="worked-box">
+      <strong>Rumour vs GPS Map vs Border Rules:</strong> How do routers learn where to send packets? <strong>Distance Vector (RIP)</strong> works by neighbour rumour &mdash; "my neighbour says it's 3 hops to X, so it's 4 hops from me" (simple, but bad news travels slowly, causing <em>count-to-infinity</em> loops). <strong>Link State (OSPF)</strong> gives every router the exact same full network map via flooding, so each runs <strong>Dijkstra</strong> independently like a GPS. <strong>Path Vector (BGP)</strong> runs between independent ISPs/ASes and records the entire AS path list to enforce business policies and prevent inter-ISP loops instantly.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Feature</th><th>Distance Vector (Bellman-Ford)</th><th>Link State (Dijkstra)</th><th>Path Vector (Policy)</th></tr></thead>
@@ -680,6 +713,9 @@
     <p style="font-size:13.5px;color:var(--muted);"><strong>TCP Header Fields:</strong> Src Port (16) • Dst Port (16) • <strong>Sequence # (32)</strong> • <strong>Ack # (32)</strong> • Data Offset (4) • Reserved (3) • Flags (<code>URG, ACK, PSH, RST, SYN, FIN</code>) • <strong>Window Size (16) = <code>rwnd</code></strong> • Checksum (16) • Urgent Ptr (16) • Options.</p>
 
     <h3>Byte-Oriented Sequence Numbers &amp; Connection Lifecycle</h3>
+    <div class="worked-box">
+      <strong>Why TCP Counts Bytes (Not Packets) &amp; Needs 3 Steps to Connect:</strong> TCP treats data as a continuous stream of bytes rather than fixed packets, so if a segment is lost and retransmitted, TCP can even merge queued bytes into a different-sized segment cleanly. Every byte gets a number starting from a random <strong>ISN</strong> (Initial Sequence Number), and an <code>ACK</code> simply states "the <em>next byte</em> I expect." Opening a connection takes <strong>3 handshakes</strong> (SYN &rarr; SYN-ACK &rarr; ACK) because both sides must agree on each other's starting sequence number; a 2-way handshake can't confirm the client actually received the server's ISN.
+    </div>
     <ul>
       <li><strong>Sequence &amp; ACK Rule:</strong> TCP counts <strong>bytes</strong> (NOT segments!). Sequence # = 1st byte in segment; ACK # = <strong>next expected byte</strong>. <strong><code>SYN</code> and <code>FIN</code> each consume 1 sequence number</strong> even with 0 payload!</li>
       <li><strong>Worked Example:</strong> Segment starts at <code>5000</code> with <code>1000 bytes</code> (bytes <code>5000–5999</code>) → Receiver sends <strong><code>ACK = 6000</code></strong> (next segment starts at <code>6000</code>).</li>
@@ -688,6 +724,9 @@
     </ul>
 
     <h3>Flow Control vs Congestion Control (Tahoe vs Reno)</h3>
+    <div class="worked-box">
+      <strong>Don't Drown the Receiver vs Don't Jam the Highway:</strong> Two independent limits govern how fast TCP sends: <strong>Flow Control (<code>rwnd</code>)</strong> protects the <em>receiver</em> ("my app buffer only has 4 KB free right now, slow down!"), while <strong>Congestion Control (<code>cwnd</code>)</strong> protects the <em>network routers</em> in between ("packets are dropping on the highway!"). TCP always sends at <code>min(rwnd, cwnd)</code>. To probe unknown highway capacity safely, <strong>Slow Start</strong> doubles <code>cwnd</code> each RTT until <code>ssthresh</code>, then <strong>Congestion Avoidance (AIMD)</strong> creeps up linearly (+1 MSS/RTT) and cuts back sharply on loss.
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4><code>rwnd</code> vs <code>cwnd</code> &amp; AIMD Phases</h4>
@@ -720,6 +759,9 @@
     </div>
 
     <h3>TLS/SSL (Transport Security) &amp; IPsec (Network Security)</h3>
+    <div class="worked-box">
+      <strong>Why HTTPS Uses Both Asymmetric &amp; Symmetric Crypto:</strong> Public-key math (RSA / ECDHE) lets two strangers agree on a secret over an eavesdropped wire without ever meeting, but it is thousands of times slower than symmetric encryption (AES). So <strong>TLS</strong> uses a <strong>hybrid approach</strong>: slow asymmetric crypto only during the initial handshake to authenticate the server (via CA certificates) and agree on a fresh session key, then fast symmetric AES for all actual web data! <strong>IPsec</strong> does the same idea at Layer 3 (IP) to protect entire VPN tunnels transparently.
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4>TLS (Port 443 for HTTPS)</h4>
@@ -760,6 +802,9 @@
     </ul>
 
     <h3>Cryptography, RSA, Diffie-Hellman &amp; Digital Signatures</h3>
+    <div class="worked-box">
+      <strong>One-Way Clock Math &amp; Why Digital Signatures Flip the Keys:</strong> Modular arithmetic (<code>mod n</code>) works like a giant clock: multiplying two primes <code>p &times; q</code> or raising <code>g<sup>a</sup> mod p</code> is effortless, but reversing it without the secret is practically impossible. Notice the crucial key-direction difference: for <strong>Confidentiality</strong>, you encrypt with the receiver's <strong>Public Key</strong> (so only the receiver's Private Key can read it). For a <strong>Digital Signature</strong>, you sign the <em>hash</em> with your own <strong>Private Key</strong> &mdash; anyone with your Public Key can verify it, proving <em>you</em> sent it and nobody altered it!
+    </div>
     <ul>
       <li><strong>Symmetric (DES 56-bit broken; AES 128/192/256-bit keys, 128-bit block; 3DES obsolete):</strong> 1 shared secret key, ~1000× faster → bulk encryption.</li>
       <li><strong>Asymmetric (RSA, ECC, Diffie-Hellman):</strong> Public/private key pair → key exchange &amp; signatures. <strong>MD5 &amp; SHA-1 are broken</strong>; use <strong>SHA-256 / SHA-3</strong>.</li>
@@ -781,6 +826,9 @@
     </div>
 
     <h3>Standard Ports, HTTP Family &amp; Status Codes</h3>
+    <div class="worked-box">
+      <strong>IP = Building Address, Port = Apartment Number:</strong> An IP address gets a packet to the right computer, while a 16-bit <strong>Port number (0&ndash;65535)</strong> tells the OS which running program (Web server on 80/443, SSH on 22, DNS on 53) should receive it.
+    </div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Protocol</th><th>Port</th><th>Purpose</th><th>Protocol</th><th>Port</th><th>Purpose</th></tr></thead>
@@ -796,6 +844,9 @@
     <p style="font-size:13.5px;color:var(--muted);"><strong>HTTP Status Codes:</strong> <code>1xx</code> Informational • <code>2xx</code> Success (<strong>200 OK</strong>) • <code>3xx</code> Redirect (<strong>301 Moved Permanently</strong>) • <code>4xx</code> Client Error (<strong>403 Forbidden, 404 Not Found</strong>) • <code>5xx</code> Server Error (<strong>500 Internal Server Error</strong>).</p>
 
     <h3>Email, DNS Resolution &amp; ARP/DHCP Comparison</h3>
+    <div class="worked-box">
+      <strong>Who Does What (Plain-English Roles):</strong> <strong>DNS</strong> is the internet's distributed phonebook &mdash; instead of one overloaded server holding billions of websites, queries step down a tree (Root &rarr; <code>.com</code> TLD &rarr; Authoritative). <strong>DHCP</strong> hands a newly joined device its IP configuration, while <strong>ARP</strong> asks the local LAN "who owns IP X? tell me your MAC hardware address!" In Email, your app (<strong>MUA</strong>) hands outgoing mail to a mail server (<strong>MTA</strong>) via <strong>SMTP</strong>, and you later read your inbox using <strong>POP3</strong> (download &amp; remove) or <strong>IMAP</strong> (keep synced).
+    </div>
     <div class="info-grid">
       <div class="info-card">
         <h4>Email Protocols &amp; DNS Order</h4>
