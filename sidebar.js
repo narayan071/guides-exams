@@ -16,6 +16,11 @@
       subtitle: 'IBPS RRB Scale 2 (IT) · Master Guide',
     },
     {
+      href: 'fa_july_dec_2026_oneshot.html',
+      title: 'FA One-Shot (Jul–Dec 2026)',
+      subtitle: 'IBPS RRB Scale 2 & 3 · Clubbed Current + Static FA',
+    },
+    {
       href: 'computer_knowledge_guide.html',
       title: 'Computer Knowledge',
       subtitle: 'IBPS RRB Scale 2 (IT) · Master Guide',
