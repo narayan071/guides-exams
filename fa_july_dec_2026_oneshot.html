@@ -67,7 +67,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
     background: var(--bg);
     color: var(--text);
-    line-height: 1.55;
+    line-height: 1.65;
     font-size: 15px;
     overflow-x: clip;
   }
@@ -169,7 +169,7 @@
     align-items: center;
     gap: 8px;
   }
-  section.card h3 { margin: 14px 0 6px; font-size: 15px; }
+  section.card h3 { margin: 18px 0 8px; font-size: 15.5px; color: var(--accent); }
   .badge {
     display: inline-block;
     padding: 2px 8px;
@@ -204,8 +204,8 @@
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
   th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
   tr:last-child td { border-bottom: none; }
-  ul { margin: 6px 0 10px; padding-left: 18px; }
-  li { margin-bottom: 4px; }
+  ul.clean-list { margin: 6px 0 12px; padding-left: 18px; }
+  ul.clean-list li { margin-bottom: 9px; }
   code {
     background: var(--code-bg);
     padding: 1px 5px;
@@ -223,32 +223,6 @@
   }
   summary { cursor: pointer; font-weight: 600; font-size: 13.8px; }
   details[open] summary { margin-bottom: 6px; color: var(--accent); }
-  .info-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 12px;
-    margin: 12px 0;
-  }
-  .info-card {
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 12px 14px;
-  }
-  .info-card h4 {
-    margin: 0 0 8px;
-    font-size: 14px;
-    color: var(--accent);
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 5px;
-  }
-  .info-card ul {
-    margin: 0;
-    padding-left: 16px;
-    font-size: 13.5px;
-  }
-  .info-card li { margin-bottom: 5px; }
-  .info-card li:last-child { margin-bottom: 0; }
 </style>
 </head>
 <body data-sidebar-pad="flush">
@@ -269,203 +243,392 @@
 
 <main>
   <header class="hero">
-    <h1>FA One-Shot (July–Dec 2026) — Complete Clubbed Master Notes</h1>
-    <p>All 561 Distinct Video Slides Extracted (0.5s Scan, 87 mins) • Zero Compromises, Organized by Theme</p>
+    <h1>FA One-Shot (July–Dec 2026) — Detailed Topic-by-Topic Notes</h1>
+    <p>All 561 Distinct Video Slides (0.5s Scan, 87 mins) • Every Abbreviation Expanded + Clear One-Item-Per-Bullet Layout</p>
     <div class="stats-grid">
       <div class="stat"><span class="val">561 Slides</span><span class="lbl">0.5s Scan Coverage</span></div>
-      <div class="stat"><span class="val">7 Chapters</span><span class="lbl">Clubbed by Theme</span></div>
+      <div class="stat"><span class="val">7 Chapters</span><span class="lbl">Clear &amp; Un-Clubbed</span></div>
       <div class="stat"><span class="val">Repo 6.00%</span><span class="lbl">64th MPC (Dec 2026)</span></div>
       <div class="stat"><span class="val">118 MCQs</span><span class="lbl">Complete Recall Bank</span></div>
     </div>
-    <input class="search-box" id="quickSearch" type="search" placeholder="Instant filter (e.g. Dilip Asbe, JBIC, JPY 80, GARUDA, Favara, IDPIC, VISHWAS, PosTransfer, IFI, Coastal)...">
+    <input class="search-box" id="quickSearch" type="search" placeholder="Instant filter (e.g. Dilip Asbe, JBIC, GARUDA, Favara, IDPIC, VISHWAS, PosTransfer, Coastal)...">
   </header>
 
   <!-- CH 1 -->
   <section class="card" id="ch1">
-    <h2>Ch 1: RBI MPC (62nd, 63rd, 64th), All GDP Forecasts &amp; Macro Surveys <span class="badge badge-exam">High-Yield</span></h2>
+    <h2>Ch 1: RBI Monetary Policy Committee (MPC), GDP Forecasts &amp; Macro Surveys <span class="badge badge-exam">High-Yield</span></h2>
     <div class="start-box">
-      <strong>Clubbed Macro Snapshot</strong>
-      All 3 MPC meetings from the video (Aug, Oct, Dec 2026), external sector flows, RBI surveys, and every FY27/CY26 GDP forecast are consolidated here.
+      <strong>How to Read This Chapter</strong>
+      Each Monetary Policy Committee (MPC) meeting, Gross Domestic Product (GDP) forecast, and Reserve Bank of India (RBI) survey is listed separately with full forms in brackets.
     </div>
 
-    <h3>RBI MPC Progression (62nd → 63rd → 64th Meeting)</h3>
+    <h3>1.1 RBI Monetary Policy Committee (MPC) Meetings (Aug, Oct, Dec 2026)</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Parameter</th><th>64th MPC (Dec 2–4, 2026) — Latest</th><th>63rd MPC (Oct 5–7, 2026)</th><th>62nd MPC (Aug 3–5, 2026)</th></tr></thead>
+        <thead><tr><th>Parameter</th><th>64th MPC (2–4 Dec 2026) — Latest</th><th>63rd MPC (5–7 Oct 2026)</th><th>62nd MPC (3–5 Aug 2026)</th></tr></thead>
         <tbody>
-          <tr><td><strong>Repo Rate &amp; Stance</strong></td><td><strong>6.00%</strong> (+50 bps) • <strong>Calibrated Tightening</strong></td><td><strong>5.50%</strong> (+25 bps, 1st hike since Feb 2023) • Calibrated Tightening</td><td><strong>5.25%</strong> (Unchanged) • Neutral</td></tr>
-          <tr><td><strong>SDF / MSF / Bank Rate</strong></td><td>SDF: <strong>5.75%</strong> | MSF &amp; Bank Rate: <strong>6.25%</strong></td><td>SDF: 5.25% | MSF &amp; Bank Rate: 5.75%</td><td>SDF: 5.00% | MSF &amp; Bank Rate: 5.50%</td></tr>
-          <tr><td><strong>FY27 Real GDP &amp; CPI</strong></td><td>GDP: <strong>7.5%</strong> | CPI: <strong>5.3%</strong> (Core 4.3%)</td><td>GDP: 7.1% (+40 bps) | CPI: 4% ± 2%</td><td>GDP: 6.7% | CPI: 5.0%</td></tr>
-          <tr><td><strong>Key Extra Decisions</strong></td><td>Next MPC: <strong>Feb 3–5, 2027</strong>. RBI plans <strong>plastic currency notes</strong> by next FY.</td><td><strong>SA-CCR threshold: ₹25,000 Cr</strong> (eff. 1 Apr 2027).</td><td>Draft guidelines for <strong>on-tap licensing of UCBs</strong>.</td></tr>
+          <tr><td><strong>Policy Repo Rate &amp; Stance</strong></td><td><strong>6.00%</strong> (hiked +50 bps from 5.50%) • Stance: <strong>Calibrated Tightening</strong></td><td><strong>5.50%</strong> (+25 bps, 1st hike since Feb 2023) • Calibrated Tightening</td><td><strong>5.25%</strong> (unchanged) • Neutral</td></tr>
+          <tr><td><strong>SDF (Standing Deposit Facility)</strong></td><td><strong>5.75%</strong></td><td>5.25%</td><td>5.00%</td></tr>
+          <tr><td><strong>MSF (Marginal Standing Facility) &amp; Bank Rate</strong></td><td><strong>6.25%</strong></td><td>5.75%</td><td>5.50%</td></tr>
+          <tr><td><strong>FY27 (2026–27) Real GDP &amp; CPI Inflation</strong></td><td>GDP: <strong>7.5%</strong> (up from 7.1%) | CPI (Consumer Price Index): <strong>5.3%</strong> (Core 4.3%)</td><td>GDP: 7.1% (+40 bps) | CPI target band: 4% ± 2%</td><td>GDP: 6.7% | CPI: 5.0%</td></tr>
+          <tr><td><strong>Other Key Announcements</strong></td><td>Next MPC meeting: <strong>3–5 Feb 2027</strong>. RBI plans to introduce <strong>plastic currency notes</strong> by next Financial Year (FY).</td><td>Standardised Approach for Counterparty Credit Risk (<strong>SA-CCR</strong>) threshold set at <strong>₹25,000 crore</strong> (effective 1 April 2027).</td><td>Draft guidelines released for <strong>on-tap licensing</strong> of Urban Co-operative Banks (UCBs).</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>All FY27 &amp; CY26 GDP Growth Forecasts (Clubbed Comparison)</h3>
+    <h3>1.2 FY27 (2026–27) &amp; CY26 GDP Growth Forecasts</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Agency / Report</th><th>FY27 (or CY26) Forecast</th><th>Key Details &amp; Revisions</th></tr></thead>
+        <thead><tr><th>Agency / Report</th><th>GDP Forecast</th><th>Explanation &amp; Period</th></tr></thead>
         <tbody>
-          <tr><td><strong>RBI (64th MPC, Dec 2026)</strong></td><td><strong>7.5%</strong></td><td>Q3 FY27: 7.5% | Q4 FY27: 7.1% | Q1 FY28: 7.2%.</td></tr>
-          <tr><td><strong>NSO Actuals, MoF &amp; ICRA</strong></td><td>Q1 FY27 (NSO): <strong>7.8%</strong> | Q2 FY27 (MoF Nowcasting): <strong>7.35%</strong> | Q2 FY27 (ICRA 17 Nov): <strong>7.5%</strong></td><td>ICRA Q1 FY27 (Jul 2026) was <strong>6.4%–6.6%</strong>; FY26 full year = <strong>7.7%</strong> (FSR).</td></tr>
-          <tr><td><strong>SBI Research (Ecowrap)</strong></td><td>FY27: <strong>7.3%</strong> | Q2 FY27 (11 Nov): <strong>7.8%</strong></td><td>Aug 2026 Q1 FY27 was ~7%.</td></tr>
-          <tr><td><strong>World Bank (Oct 2026 IDU)</strong></td><td><strong>7.1%</strong></td><td>Raised from 6.6% (Apr 2026); South Asia = 6.9%.</td></tr>
-          <tr><td><strong>OECD (Sept 2026 Interim)</strong></td><td><strong>7.1%</strong></td><td>Up +80 bps from 6.3% (June 2026).</td></tr>
-          <tr><td><strong>Moody's &amp; S&amp;P Global</strong></td><td><strong>7.0%</strong> (both)</td><td>Moody's Global Macro Outlook 2027–28 (also 7.0% FY28); S&amp;P APAC Q4 2026.</td></tr>
-          <tr><td><strong>ADB (Sept 2026 Outlook)</strong></td><td><strong>7.0%</strong></td><td>Up +40 bps from 6.6% (Jul 2026); FY28 = <strong>7.1%</strong>; FY27 CPI = <strong>5.0%</strong>.</td></tr>
-          <tr><td><strong>Fitch Ratings (Sept 2026)</strong></td><td><strong>6.9%</strong></td><td>Up +50 bps from 6.4%.</td></tr>
-          <tr><td><strong>India Ratings (Ind-Ra)</strong></td><td><strong>6.7%</strong> (Aug 2026, +10 bps)</td><td>Revised further in Nov 2026.</td></tr>
-          <tr><td><strong>RBI 101st SPF (Aug 2026)</strong></td><td><strong>6.6%</strong></td><td>Up from 6.5% (100th SPF); FY28 = 7.0%; Q1 FY27 = 6.8%.</td></tr>
-          <tr><td><strong>IMF WEO (Jul &amp; Oct 2026)</strong></td><td><strong>6.4%</strong> (Jul) → <strong>7.0%</strong> (Oct 2026, +60 bps)</td><td>FY28 raised 6.7% → <strong>7.0%</strong>; Jul theme: <em>"Global Economy in Crosscurrents of War &amp; Tech"</em>.</td></tr>
-          <tr><td><strong>Goldman Sachs (CY2026)</strong></td><td><strong>6.8% (CY26)</strong></td><td>Up from 6.5% (USA-Iran Deal macro outlook); Global CY27 = 2.8%.</td></tr>
+          <tr><td><strong>RBI (64th MPC, Dec 2026)</strong></td><td><strong>7.5%</strong> (FY27)</td><td>Quarterly path: Q3 FY27 = 7.5%, Q4 FY27 = 7.1%, Q1 FY28 = 7.2%.</td></tr>
+          <tr><td><strong>NSO (National Statistical Office) Actuals</strong></td><td><strong>7.8%</strong> (Q1 FY27)</td><td>April–June 2026 actual Real GDP growth. Full-year FY26 growth was <strong>7.7%</strong> (per RBI Financial Stability Report).</td></tr>
+          <tr><td><strong>Ministry of Finance (MoF) Nowcasting Model</strong></td><td><strong>7.35%</strong> (Q2 FY27)</td><td>Estimated for July–September 2026 (45 basis points below Q1 FY27's 7.8%).</td></tr>
+          <tr><td><strong>ICRA Limited (Rating Agency)</strong></td><td><strong>7.5%</strong> (Q2 FY27, 17 Nov)</td><td>Earlier Q1 FY27 projection (July 2026) was <strong>6.4%–6.6%</strong>.</td></tr>
+          <tr><td><strong>SBI Research (Ecowrap Report)</strong></td><td><strong>7.3%</strong> (FY27) • <strong>7.8%</strong> (Q2 FY27, 11 Nov)</td><td>August 2026 Ecowrap Q1 FY27 estimate was ~7%.</td></tr>
+          <tr><td><strong>World Bank — India Development Update (Oct 2026)</strong></td><td><strong>7.1%</strong> (FY27)</td><td>Raised from 6.6% (April 2026); South Asia region projected at 6.9% in 2026.</td></tr>
+          <tr><td><strong>OECD (Organisation for Economic Co-operation and Development)</strong></td><td><strong>7.1%</strong> (FY27)</td><td>September 2026 Interim Economic Outlook (up +80 bps from 6.3% in June 2026).</td></tr>
+          <tr><td><strong>Moody's Ratings (Global Macro Outlook 2027–28)</strong></td><td><strong>7.0%</strong> (FY27 &amp; FY28)</td><td>Raised from 6.0% to 7.0% in September 2026 and reaffirmed in November 2026.</td></tr>
+          <tr><td><strong>S&amp;P Global Ratings (Asia-Pacific Q4 2026 Outlook)</strong></td><td><strong>7.0%</strong> (FY27)</td><td>Raised by 40 bps from 6.6%.</td></tr>
+          <tr><td><strong>IMF (International Monetary Fund) — World Economic Outlook</strong></td><td><strong>7.0%</strong> (Oct 2026, FY27)</td><td>Raised by +60 bps from July 2026's <strong>6.4%</strong>; FY28 raised from 6.7% to <strong>7.0%</strong>.</td></tr>
+          <tr><td><strong>ADB (Asian Development Bank, Sept 2026)</strong></td><td><strong>7.0%</strong> (FY27)</td><td>Raised +40 bps from 6.6% (July 2026). FY28 GDP = <strong>7.1%</strong>; FY27 CPI = <strong>5.0%</strong>.</td></tr>
+          <tr><td><strong>Fitch Ratings (Sept 2026)</strong></td><td><strong>6.9%</strong> (FY27)</td><td>Raised +50 bps from 6.4%.</td></tr>
+          <tr><td><strong>India Ratings and Research (Ind-Ra)</strong></td><td><strong>6.7%</strong> (Aug 2026, +10 bps)</td><td>Revised further in November 2026.</td></tr>
+          <tr><td><strong>RBI 101st Survey of Professional Forecasters (SPF)</strong></td><td><strong>6.6%</strong> (FY27)</td><td>August 2026 survey (up from 6.5% in 100th SPF); FY28 = 7.0%; Q1 FY27 = 6.8%.</td></tr>
+          <tr><td><strong>Goldman Sachs Research</strong></td><td><strong>6.8%</strong> (Calendar Year 2026)</td><td>Raised from 6.5% in report on USA–Iran Deal. Global Calendar Year 2027 (CY27) growth = 2.8%.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>External Sector, FDI/FPI, Surveys &amp; Sovereign Upgrades</h3>
-    <ul>
-      <li><strong>Dec 2026 External Metrics:</strong> Net FDI (H1 FY27) = <strong>$9.5B</strong> (up from $8.1B); FPI (Nov 2026) = <strong>+$17.8B net inflow</strong>; Merchandise Trade Deficit (Oct 2026) narrowed to <strong>$39.9B</strong>; Forex Reserves = <strong>10 months import cover</strong> (<strong>$672.6B</strong> as on 19 Jun 2026, FSR).</li>
-      <li><strong>UNCTAD World Investment Report 2026:</strong> India ranked <strong>11th</strong> globally in 2025 FDI inflows (<strong>$38.89B</strong>, +44% YoY; Top: USA $277B, Singapore $151B, HK $116B). India FDI outflows: $24.26B (2024) → <strong>$35.66B</strong> (2025, +47%).</li>
-      <li><strong>Outward &amp; Net FDI &amp; Trade:</strong> <strong>Net FDI (Jul 2026):</strong> 5-year high of <strong>$7.35B</strong> (+64% YoY; gross $14.58B; Apr–Jul $13.4B, +38%). <strong>Outward FDI (Jun 2026):</strong> fell 47.9% YoY to <strong>$3B</strong> (vs $5.74B Jun 2025). MoC&amp;I Q1 FY27 Total Exports = <strong>$232.73B</strong> (Merchandise $129.32B, Services $103.41B; Imports $270.15B; Deficit $37.42B).</li>
-      <li><strong>RBI Software &amp; ITES Exports (2025–26):</strong> Grew +8.2% YoY to <strong>$221.4B</strong> (USA <strong>54.1%</strong>, Europe 31.8%, UK 15.4%).</li>
-      <li><strong>RBI Surveys:</strong> <strong>ITBS</strong> (International Trade in Banking Services — overseas fees/commissions for BoP); <strong>IESH</strong> (Inflation Expectations, 19 cities); <strong>RCCS</strong> (Rural Consumer Confidence, 31 States/UTs); <strong>UCCS</strong> (Urban Consumer Confidence, 19 cities); <strong>FSR</strong> (resilience/stability of financial system).</li>
-      <li><strong>JCRA, WB Poverty &amp; PPI:</strong> <strong>JCRA</strong> upgraded India after 35 years from <strong>BBB+ to A-</strong> (Stable). <strong>World Bank Poverty Brief (Oct 2026):</strong> extreme poverty ($3.00/day) fell from <strong>27.1% (2011) to 2.6% (2023)</strong> ($4.20/day: 57.7% → 16.1%). <strong>Producer Price Index (PPI)</strong> to replace WPI as GDP deflator.</li>
+    <h3>1.3 External Sector, Trade, RBI Surveys &amp; Sovereign Ratings</h3>
+    <ul class="clean-list">
+      <li><strong>Net FDI (Foreign Direct Investment) — Dec 2026 MPC &amp; July 2026 High:</strong> In H1 FY27, Net FDI inflows reached <strong>USD 9.5 billion</strong> (up from USD 8.1 billion a year ago). In July 2026 alone, Net FDI hit a 5-year high of <strong>USD 7.35 billion</strong> (+64% YoY; gross FDI inflows = USD 14.58 billion).</li>
+      <li><strong>FPI (Foreign Portfolio Investment) &amp; Trade Deficit (Dec 2026 MPC):</strong> FPI flows reversed with net inflows of <strong>USD 17.8 billion</strong> in November 2026. Merchandise trade deficit narrowed to <strong>USD 39.9 billion</strong> in October 2026.</li>
+      <li><strong>Foreign Exchange (Forex) Reserves:</strong> Stood at <strong>USD 672.6 billion</strong> as on 19 June 2026 (Financial Stability Report), providing an adequate import cover of <strong>10 months</strong> (Dec 2026 MPC).</li>
+      <li><strong>UNCTAD (United Nations Conference on Trade and Development) World Investment Report 2026:</strong> India ranked <strong>11th</strong> globally in 2025 FDI inflows with <strong>USD 38.89 billion</strong> (+44% YoY; Top 3: USA USD 277B, Singapore USD 151B, Hong Kong SAR USD 116B). India's FDI outflows rose 47% to <strong>USD 35.66 billion</strong> in 2025.</li>
+      <li><strong>Outward FDI (June 2026):</strong> According to RBI provisional data, India's outward FDI declined 47.9% YoY to <strong>USD 3 billion</strong> (vs USD 5.74 billion in June 2025).</li>
+      <li><strong>Q1 FY27 Exports (Ministry of Commerce &amp; Industry):</strong> Total exports during April–June 2026 were <strong>USD 232.73 billion</strong> (Merchandise = USD 129.32B, Services = USD 103.41B). Total imports = USD 270.15B; Trade deficit = USD 37.42B.</li>
+      <li><strong>RBI Survey on Computer Software &amp; ITES (Information Technology Enabled Services) Exports (2025–26):</strong> India's software services exports grew 8.2% YoY to <strong>USD 221.4 billion</strong>. Top destinations: <strong>USA (54.1%)</strong>, Europe (31.8%), and UK alone (15.4%).</li>
+      <li><strong>RBI ITBS (International Trade in Banking Services) Survey:</strong> Collects data on fees, commissions, and service income earned by overseas branches/subsidiaries of Indian banks and foreign banks operating in India (used for Balance of Payments Services Account).</li>
+      <li><strong>RBI Consumer &amp; Inflation Surveys:</strong> <strong>IESH (Inflation Expectations Survey of Households)</strong> covers 19 cities for 3-month and 1-year ahead inflation expectations; <strong>RCCS (Rural Consumer Confidence Survey)</strong> covers 31 States/UTs; <strong>UCCS (Urban Consumer Confidence Survey)</strong> covers 19 cities.</li>
+      <li><strong>RBI Financial Stability Report (FSR):</strong> Assesses the overall resilience and stability of India's financial system (June 2026 edition noted 7.7% FY26 growth).</li>
+      <li><strong>JCRA (Japan Credit Rating Agency) Sovereign Upgrade (Sept 2026):</strong> Upgraded India's long-term issuer rating after <strong>35 years</strong> from <strong>BBB+ to A-</strong> with a Stable Outlook.</li>
+      <li><strong>World Bank India Poverty &amp; Equity Brief (Oct 2026):</strong> Extreme poverty (measured at USD 3.00/day, 2021 Purchasing Power Parity) dropped from <strong>27.1% in 2011 to 2.6% in 2023</strong>. Lower-middle-income poverty (USD 4.20/day) fell from 57.7% to <strong>16.1%</strong>.</li>
+      <li><strong>GDP Deflator Replacement:</strong> The <strong>Producer Price Index (PPI)</strong> will replace the <strong>Wholesale Price Index (WPI)</strong> as India's GDP deflator wherever applicable.</li>
     </ul>
   </section>
 
   <!-- CH 2 -->
   <section class="card" id="ch2">
     <h2>Ch 2: RBI Master Directions, Bank Deals, Stakes &amp; Legal Reforms <span class="badge badge-upd">Jun–Dec 2026</span></h2>
-    <div class="info-grid">
-      <div class="info-card">
-        <h4>New RBI Directions, Ratios &amp; Statutes</h4>
+
+    <h3>2.1 New RBI Master Directions, Capital Norms &amp; Laws</h3>
+    <ul class="clean-list">
+      <li><strong>RBI (Credit Derivatives) Directions, 2026 (effective 25 June 2026):</strong> Issued under <strong>Section 45W of the RBI Act, 1934</strong> to deepen the corporate bond market. Introduces <strong>Total Return Swaps (TRS)</strong> and <strong>Credit Index Derivatives</strong>, allows both Resident and Non-Resident participants, and creates a Credit Derivatives Determinations Committee under <strong>FIMMDA (Fixed Income Money Market and Derivatives Association of India)</strong>, India's Self-Regulatory Body for debt, money, and derivatives markets.</li>
+      <li><strong>NBFC-UL (Non-Banking Financial Company – Upper Layer) Asset Threshold (June 2026):</strong> Under RBI's Second Amendment Directions, 2026, any NBFC with an asset size of <strong>₹1 lakh crore or more</strong> is automatically placed in the Upper Layer (reviewed every 3 years; eligible government-owned NBFCs are also included).</li>
+      <li><strong>CIC (Core Investment Company) Criteria:</strong> A CIC is an NBFC with total assets of ₹100 crore or more that must hold at least <strong>90%</strong> of net assets in group companies and at least <strong>60%</strong> of net assets in equity shares of group companies (RBI granted CIC registration to <em>Indiabulls Limited</em>).</li>
+      <li><strong>NBFC Licence Cancellation Power:</strong> RBI can cancel the Certificate of Registration (CoR) of an NBFC under <strong>Section 45-IA(6) of the RBI Act, 1934</strong>.</li>
+      <li><strong>Basel III Pillar III Disclosure Postponed:</strong> RBI postponed the Market Discipline public disclosure framework by 6 months to <strong>1 April 2027</strong> (applies to Commercial Banks, Small Finance Banks, and Payments Banks; quarterly disclosures from 30 June 2027, half-yearly from 30 Sept 2027, annual from 31 March 2028).</li>
+      <li><strong>Revised Leverage Ratio Framework (effective 1 April 2027):</strong> Under RBI's Eleventh Amendment Directions, 2026, minimum Leverage Ratio (<code>Tier 1 Capital / Total Exposure × 100</code>) is set at <strong>4.0% for Domestic Systemically Important Banks (D-SIBs)</strong> and <strong>3.5%</strong> for other banks.</li>
+      <li><strong>CRR (Cash Reserve Ratio) Daily Maintenance (effective 16 Oct 2026):</strong> RBI raised the minimum daily CRR maintenance requirement for scheduled banks from 90% to <strong>99%</strong> of the prescribed CRR.</li>
+      <li><strong>FCNR(B) (Foreign Currency Non-Resident – Bank) Forex Swap Facility:</strong> RBI relaxed norms so banks can access the special USD–INR FCNR(B) swap facility on any day for inflows exceeding <strong>USD 100 million</strong>.</li>
+      <li><strong>REITs (Real Estate Investment Trusts) &amp; InvITs (Infrastructure Investment Trusts) Valuation (22 Sept 2026):</strong> RBI standardised valuation rules — quoted units follow quoted-security norms, while unquoted units must be valued at the <strong>Net Asset Value (NAV)</strong> disclosed by the trust (fallback value of ₹1 if NAV disclosures are missed).</li>
+      <li><strong>Non-Bank PSO (Payment System Operator) Cyber Resilience Directions (5 Nov 2026):</strong> Issued under Section 10(2) read with Section 18 of the Payment and Settlement Systems (PSS) Act, 2007. Unusual incidents (cyberattacks, critical outages, internal frauds, settlement delays) must be reported to RBI within <strong>6 hours</strong> of detection (immediate for Large/Medium PSOs; effective 1 April 2028 for Small PSOs).</li>
+      <li><strong>RBI (Domestic Money Transfer — DMT) Directions, 2026 (11 Nov 2026):</strong> A walk-in customer without a bank account can remit up to <strong>₹50,000</strong> via <strong>NEFT (National Electronic Funds Transfer)</strong> at a bank branch. Through Business Correspondents (BCs) and ATMs, cash pay-in is capped at <strong>₹5,000/transaction</strong> (<strong>₹25,000/month</strong> per remitter), and cash pay-out is capped at <strong>₹10,000/transaction</strong> (<strong>₹25,000/month</strong> per beneficiary).</li>
+      <li><strong>Bankers' Books Evidence Act, 2026 (in force 1 Oct 2026):</strong> Replaces the 1891 Act with a technology-neutral framework recognising physical, electronic, digital, virtual, and cloud-based banking records (including disaster recovery backups).</li>
+      <li><strong>Taxation and Other Laws (Amendment) Act, 2026 (Aug 2026):</strong> Exempts the <strong>BIS (Bank for International Settlements)</strong> and eligible Foreign Institutional Investors (FIIs) from income tax on specified interest and capital gains from Government Securities, and amends the PSS Act, 2007.</li>
+      <li><strong>Polymer Banknotes Field Trials:</strong> Government approved RBI field trials of <strong>₹10 and ₹20</strong> polymer (plastic) banknotes — 1 billion notes each, total value <strong>₹3,000 crore</strong>.</li>
+      <li><strong>IBC (Insolvency and Bankruptcy Code, 2016) Section 4 Threshold:</strong> Minimum default amount to initiate corporate insolvency resolution before NCLT (National Company Law Tribunal) is <strong>₹1 crore</strong>.</li>
+    </ul>
+
+    <h3>2.2 Bank Mergers, Acquisitions, Stakes, UCBs &amp; Penalties</h3>
+    <ul class="clean-list">
+      <li><strong>IDBI Bank 60.72% Strategic Sale (14 Oct 2026):</strong> The Cabinet Committee on Economic Affairs (CCEA) approved <strong>10955230 Canada Inc.</strong> as strategic buyer for <strong>₹52,878.08 crore</strong> (winning bid ₹81/share vs ₹75.99 benchmark). LIC sells 30.24% (retaining 19%) and Govt retains 15%.</li>
+      <li><strong>Kotak Mahindra Bank Acquires Deutsche Bank India Portfolio (July 2026):</strong> Acquiring Deutsche Bank India's retail, private banking, and wealth management business for <strong>₹281.7 crore</strong> (includes ~₹29,000 crore loans, ₹16,000 crore deposits, ₹10,500 crore Assets Under Management, ~1.5 lakh customers; expected completion by September 2027).</li>
+      <li><strong>Emirates NBD &amp; RBL Bank Amalgamation (effective 1 Dec 2026):</strong> Approved by RBI under <strong>Section 44A(4) of the Banking Regulation Act, 1949</strong>; Emirates NBD's 3 Indian branches (Mumbai, Chennai, Gurugram) now operate as RBL Bank branches.</li>
+      <li><strong>Coastal Local Area Bank (LAB) Scheduled Status (Sept 2026):</strong> Vijayawada-based Coastal LAB (India's 1st LAB) was included in the <strong>Second Schedule of the RBI Act, 1934</strong>, granting Scheduled Bank status while retaining its LAB classification.</li>
+      <li><strong>Kakinada Cooperative Town Bank Tier-III Status:</strong> Crossed <strong>₹2,000 crore</strong> in total deposits with Zero Net Non-Performing Assets (NPA), becoming Andhra Pradesh's 2nd-largest Urban Co-operative Bank (UCB). <em>UCB Deposit Tiers:</em> Tier-I (&lt;₹100 Cr), Tier-II (₹100–1,000 Cr), Tier-III (₹1,000–10,000 Cr).</li>
+      <li><strong>Areion Group Acquires Aviom India Housing Finance (July 2026):</strong> RBI approved Areion Group's <strong>₹936 crore</strong> acquisition under Corporate Insolvency Resolution Process (CIRP), granting fit-and-proper approval to promoter Manish Lalwani.</li>
+      <li><strong>Bank Partnerships &amp; Equity Stakes:</strong>
         <ul>
-          <li><strong>Credit Derivatives Directions, 2026 (eff. 25 Jun 2026):</strong> Under <strong>Sec 45W RBI Act</strong>; introduces <strong>Total Return Swaps (TRS)</strong> &amp; <strong>Credit Index Derivatives</strong>; Resident + Non-Resident participants; <strong>Credit Derivatives Determinations Committee</strong> under <strong>FIMMDA</strong> (debt/money/derivatives SRO).</li>
-          <li><strong>NBFC-UL &amp; CIC &amp; CoR:</strong> 2nd Amendment Directions 2026: NBFCs with <strong>₹1 lakh crore+</strong> assets placed directly in <strong>Upper Layer (NBFC-UL)</strong> (3-yr review). <strong>CIC (Core Investment Co.):</strong> assets ≥ ₹100 Cr, min <strong>90%</strong> net assets in group companies &amp; <strong>60%</strong> in group equity (RBI granted CIC reg to <em>Indiabulls Ltd</em>). CoR cancellation = <strong>Sec 45-IA(6) RBI Act</strong>.</li>
-          <li><strong>Basel III Pillar III &amp; Leverage Ratio:</strong> Pillar III public disclosure postponed 6 months to <strong>1 April 2027</strong> (CBs, SFBs, PBs). Revised <strong>Leverage Ratio</strong> (eff. <strong>1 Apr 2027</strong>): min <strong>4.0% for D-SIBs</strong>, <strong>3.5%</strong> for others (<code>Tier 1 / Total Exposure × 100</code>).</li>
-          <li><strong>CRR Daily Min &amp; FCNR(B) Swap:</strong> Daily CRR min raised 90% → <strong>99%</strong> (eff. 16 Oct 2026). RBI allowed daily FCNR(B) swap access for inflows &gt; <strong>$100M</strong>.</li>
-          <li><strong>REITs/InvITs (22 Sept 2026):</strong> Unquoted units valued at trust-disclosed <strong>NAV</strong> (fallback ₹1).</li>
-          <li><strong>Non-Bank PSO Cyber Resilience (5 Nov 2026):</strong> Sec 10(2) r/w Sec 18 PSS Act; report unusual incidents within <strong>6 hours</strong> (Small PSOs eff. 1 Apr 2028).</li>
-          <li><strong>Domestic Money Transfer (11 Nov 2026):</strong> Walk-in NEFT max <strong>₹50,000</strong>; BC/ATM cash pay-in max <strong>₹5,000/txn &amp; ₹25,000/mo</strong>; cash pay-out max <strong>₹10,000/txn &amp; ₹25,000/mo</strong>.</li>
-          <li><strong>Bankers' Books Evidence Act, 2026 (eff. 1 Oct 2026):</strong> Replaces 1891 Act; tech-neutral (cloud/DR records). <strong>Taxation &amp; Other Laws (Amendment) Act, 2026:</strong> Exempts <strong>BIS &amp; FIIs</strong> from tax on G-Sec interest/capital gains; amends PSS Act.</li>
-          <li><strong>Polymer Banknotes Trials:</strong> <strong>₹10 &amp; ₹20</strong> notes (1 billion each, total <strong>₹3,000 Cr</strong>). <strong>IBC Sec 4:</strong> Corporate default min = <strong>₹1 Cr</strong>.</li>
+          <li><strong>Bank of Baroda (BoB) + Mizuho Bank (Japan):</strong> Strategic MoU (Memorandum of Understanding) for Mergers &amp; Acquisitions (M&amp;A) financing.</li>
+          <li><strong>PNB (Punjab National Bank) + Deutsche Bank AG (25 Nov 2026):</strong> MoU for acquisition financing in India.</li>
+          <li><strong>PNB + Andhra Pradesh Govt:</strong> MoU to set up India's first bank-led Quantum Finance Hub at Amaravati Quantum Valley.</li>
+          <li><strong>C-DAC (Centre for Development of Advanced Computing) + Bank of India (22 Oct 2026):</strong> MoU to build a Quantum Ecosystem for Financial Innovation.</li>
+          <li><strong>SBI (State Bank of India):</strong> Acquired a <strong>10%</strong> stake in RMBS (Residential Mortgage-Backed Securitisation) Development Company Limited (RDCL) from <strong>NHB (National Housing Bank)</strong>.</li>
+          <li><strong>SBI Mutual Fund:</strong> RBI approved acquiring up to <strong>9.99%</strong> aggregate holding in <strong>South Indian Bank</strong> (23 Nov 2026).</li>
+          <li><strong>LIC (Life Insurance Corporation of India):</strong> RBI approved acquiring up to <strong>9.99%</strong> holding in <strong>HDFC Bank</strong> (19 Aug 2026).</li>
+          <li><strong>New NBFC Approvals:</strong> <strong>Delhivery Financial Services</strong> received a Type-II NBFC-ND (Non-Deposit Taking) licence; <strong>NovaFusion Capital</strong> (Astranova Mobility) received RBI NBFC approval.</li>
         </ul>
-      </div>
-      <div class="info-card">
-        <h4>Bank Mergers, Deals, Stakes, UCBs &amp; Penalties</h4>
-        <ul>
-          <li><strong>IDBI Bank 60.72% Sale (14 Oct 2026):</strong> CCEA approved <strong>10955230 Canada Inc.</strong> as strategic buyer for <strong>₹52,878.08 Cr</strong> (₹81/share vs ₹75.99 benchmark; LIC sells 30.24%; Govt retains 15%, LIC 19%).</li>
-          <li><strong>Kotak–Deutsche Bank India (Jul 2026):</strong> Retail/private/wealth acquisition for <strong>₹281.7 Cr</strong> (₹29K Cr loans, ₹16K Cr deposits, ₹10.5K Cr AUM, 1.5L customers; target Sept 2027).</li>
-          <li><strong>Emirates NBD + RBL Bank (eff. 1 Dec 2026):</strong> Amalgamated under <strong>Sec 44A(4) BR Act, 1949</strong> (3 branches: Mumbai, Chennai, Gurugram).</li>
-          <li><strong>Coastal LAB &amp; Kakinada UCB:</strong> <strong>Coastal LAB</strong> (Vijayawada) added to <strong>2nd Schedule</strong> (Sept 2026). <strong>Kakinada Coop Town Bank</strong> crossed <strong>₹2,000 Cr</strong> deposits (Zero Net NPA, 2nd largest UCB in AP) → <strong>Tier-III UCB</strong> (Tiers: I &lt;₹100 Cr, II ₹100–1,000 Cr, III ₹1,000–10,000 Cr).</li>
-          <li><strong>Bank MoUs &amp; Stakes:</strong> <strong>BoB + Mizuho Bank</strong> (M&amp;A finance); <strong>PNB + Deutsche Bank AG</strong> (25 Nov 2026, acquisition finance); <strong>PNB + AP Govt</strong> (Amaravati Quantum Finance Hub); <strong>C-DAC + Bank of India</strong> (22 Oct 2026, quantum finance); <strong>SBI</strong> 10% in <strong>RDCL</strong> (from NHB); <strong>SBI MF</strong> up to 9.99% in <strong>South Indian Bank</strong>; <strong>LIC</strong> up to 9.99% in <strong>HDFC Bank</strong>; <strong>Areion Group</strong> acquired <strong>Aviom India HF</strong> (₹936 Cr under CIRP); <strong>Delhivery Financial Services</strong> got Type-II NBFC-ND; <strong>NovaFusion Capital</strong> (Astranova) got NBFC.</li>
-          <li><strong>PSB Profits &amp; Penalties:</strong> PSBs H1 FY27 net profit = <strong>₹1,09,540 Cr</strong> (+16.9% YoY). RBI penalties: <strong>₹66.7L</strong> (BoB ₹63.6L + GIC HF ₹3.1L) &amp; <strong>₹59.20L</strong> on <strong>IndusInd Bank</strong> (Aug 2026, Sec 47A(1)(c)).</li>
-        </ul>
-      </div>
-    </div>
+      </li>
+      <li><strong>Public Sector Banks (PSBs) Record Profit &amp; RBI Penalties:</strong> PSBs recorded their highest-ever H1 FY27 aggregate net profit of <strong>₹1,09,540 crore</strong> (+16.9% YoY). RBI imposed monetary penalties of <strong>₹66.7 lakh</strong> in July 2026 (Bank of Baroda ₹63.6L + GIC Housing Finance ₹3.1L) and <strong>₹59.20 lakh</strong> on <strong>IndusInd Bank</strong> in August 2026 (under Section 47A(1)(c) of BR Act for paying interest on current accounts and synthetic securitisation).</li>
+    </ul>
   </section>
 
   <!-- CH 3 -->
   <section class="card" id="ch3">
     <h2>Ch 3: NPCI, UPI, Cross-Border Payments, Fintech, CBDC &amp; Cards <span class="badge badge-upd">2026 Launches</span></h2>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Platform / Product</th><th>Partners / Regulator</th><th>Key Exam Facts &amp; Numbers</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Cross-Border UPI &amp; Remittances</strong></td><td><strong>NPCI / NIPL</strong> + HSBC + JP Morgan / <strong>Favara</strong> / <strong>PosTransfer</strong> / <strong>FOMO Pay</strong></td><td><strong>HSBC + JP Morgan (Jul 2026):</strong> real-time FX (FY26: 1.48M txns / ₹330.43 Cr vs FY25: 0.75M / ₹258.53 Cr). <strong>Maldives "Favara"</strong> linked (MVR→INR). <strong>Qatar–India PosTransfer (15 Aug 2026):</strong> QAR 10–4,000 (max <strong>₹1 lakh</strong>, QAR 15 flat fee). <strong>Singapore FOMO Pay (Sept 2026):</strong> Resorts World Sentosa. UPI live in <strong>10 countries</strong> (Cambodia, Greece, Singapore, UAE, France, Mauritius, Nepal, Bhutan, Qatar, Sri Lanka).</td></tr>
-          <tr><td><strong>UPI MDR &amp; No-Charge Rules</strong></td><td><strong>MoF</strong> (Sec 10A PSS Act)</td><td><strong>Zero charge (Sept 2026):</strong> UPI txns <strong>≤ ₹2,000</strong> &amp; <strong>RuPay Debit Cards</strong>. <strong>Revised P2M MDR (15 Oct 2026):</strong> <strong>0.40%</strong> on eligible P2M &gt;₹2,000.</td></tr>
-          <tr><td><strong>RBI FI-Index, ULI &amp; GFF 2026</strong></td><td><strong>RBI / RBIH / NPCI / PCI / FCC</strong></td><td><strong>RBI FI-Index:</strong> rose 67 → <strong>70</strong> (Mar 2026). <strong>ULI</strong> (DPI by RBI/RBIH; CEO <em>Sahil Kini</em>, Bengaluru) + <strong>ULPIN</strong> (Bhu-Aadhaar). <strong>GFF 2026 (7th ed., 8–11 Sept):</strong> RBI 2nd Fintech SRO = <strong>Unified Fintech Forum (UFF)</strong> (1st = FACE); SEBI <strong>Demat 2.0</strong>.</td></tr>
-          <tr><td><strong>WhatsApp, COU &amp; Gateways</strong></td><td><strong>NBBL / Razorpay / PayGlocal / VIYONA</strong></td><td><strong>WhatsApp</strong> native bill pay via <strong>Bharat Connect (BBPS)</strong>. <strong>VIYONA Fintech</strong> approved as <strong>COU</strong> (Bharat Connect). <strong>Razorpay:</strong> <strong>Banking Connect</strong> (with NBBL), <strong>Vulcan</strong> (AI payments model, 3T data points), <strong>RAY</strong> (WhatsApp AI with IndusInd), <strong>Multi-Currency EEFC</strong> (USD/EUR/GBP/AED/SGD with RBL). <strong>PayGlocal:</strong> Google Pay Card Payments (90+ countries).</td></tr>
-          <tr><td><strong>Apple Pay, 123Pay, TPAP, PA &amp; AD-II</strong></td><td><strong>Apple / PhonePe / jUMPP / Pluxee / RNFI / Paytm</strong></td><td><strong>Apple Pay (Sept 2026):</strong> Axis Bank Visa/MC CCs. <strong>PhonePe UPI 123Pay:</strong> feature phones SMS/2G (12 langs). <strong>jUMPP:</strong> NPCI TPAP. <strong>Pluxee India:</strong> PA-O &amp; PA-P. <strong>RNFI Money:</strong> perpetual AD-II. <strong>Paytm Europe:</strong> Luxembourg PI licence. <strong>NTSL:</strong> NPCI's 4th subsidiary (MD <em>Vishal Kanvaty</em>).</td></tr>
-          <tr><td><strong>Programmable CBDC &amp; Cyber CoEs</strong></td><td><strong>BoI / IOB / SBI / BoM</strong></td><td><strong>BoI (with Montran):</strong> User-Level Programmable CBDC. <strong>IOB:</strong> <em>IOB Digital Rupee</em> (PCBDC). <strong>SBI CyRIS (26 Oct 2026):</strong> pillars <em>THINK, INNOVATE, DEFEND</em>. <strong>BoM:</strong> <em>FinSpark'26</em> hackathon.</td></tr>
-          <tr><td><strong>Bank Tech, Accounts &amp; Silver Loans</strong></td><td><strong>IndusInd / TMB / HDFC / Axis / Paul Merchants</strong></td><td><strong>IndusInd:</strong> 5-capability <strong>GCC Banking</strong> (GIFT City) + <strong>Mastercard Move</strong> (non-trade CA, P2P, edu to US/UK/EU/CA/AU). <strong>TMB Vani:</strong> 40-lang AI telecaller (105th Day). <strong>HDFC Bank:</strong> <em>Max for Seniors</em> &amp; <em>Max for Her</em>. <strong>Axis + Citigroup:</strong> NRI FCNR loan SBLCs. <strong>Paul Merchants Finance:</strong> 1st NBFC with exclusive <strong>Silver Loan</strong> branches (₹2K–₹15L). <strong>Axis Finance:</strong> <em>Drishti</em> (in-house BRE for retail/MSME).</td></tr>
-          <tr><td><strong>Co-Branded Cards &amp; Meal Cards</strong></td><td><strong>EnKash / AU / Paytm / Scapia / IOB / SBM / YES / PNB</strong></td><td><strong>EnKash:</strong> 1st UPI Meal Card (₹1,05,600). <strong>OmniCard:</strong> 1st UPI Flexi Benefits Basket (MCC-based meal/fuel/books). <strong>AU–Zaggle:</strong> Visa/RuPay. <strong>Paytm–AU SFB:</strong> 1st Family Lounge RuPay CC (12 visits, 2% UPI / 5% Travel). <strong>Scapia–Axis:</strong> MC 10% / RuPay 5% (0 forex). <strong>IOB–novio:</strong> RuPay Select/Platinum. <strong>SBM–Paisabazaar Paisa+:</strong> ₹2K+ FD-backed. <strong>YES Essence (women):</strong> ₹30,000 min salary (age 21–60). <strong>PNB Army:</strong> <strong>PNB LUXURA Metal CC</strong> (Officers) &amp; <strong>PNB Parakram CC</strong> (JCOs/ORs, biodegradable, 3% CSD). <strong>Kissht:</strong> Sachin Tendulkar. <strong>NPCI 4 Subsidiaries:</strong> NIPL, NBBL, NBSL (BHIM), NTSL.</td></tr>
-        </tbody>
-      </table>
-    </div>
+
+    <h3>3.1 UPI Milestones &amp; Cross-Border Payment Corridors</h3>
+    <ul class="clean-list">
+      <li><strong>UPI (Unified Payments Interface) 10th Anniversary (25 Aug 2026):</strong> Built over IMPS (Immediate Payment Service) by NPCI (National Payments Corporation of India). In FY 2025–26, UPI accounted for <strong>84%</strong> of India's digital payments (24,162 crore transactions worth ₹314 lakh crore).</li>
+      <li><strong>NPCI's 4 Wholly-Owned Subsidiaries:</strong> <strong>NIPL</strong> (NPCI International Payments Limited — global UPI/RuPay expansion), <strong>NBBL</strong> (NPCI Bharat BillPay Limited — Bharat Connect/BBPS), <strong>NBSL</strong> (NPCI BHIM Services Limited — BHIM app), and <strong>NTSL</strong> (NPCI Tech Solutions Limited — launched Nov 2026 for AI/blockchain/GCC services; MD &amp; CEO <strong>Vishal Kanvaty</strong>).</li>
+      <li><strong>Cross-Border UPI FX Settlement (July 2026):</strong> NPCI partnered with <strong>HSBC India</strong> (real-time Foreign Exchange API rates) and <strong>JP Morgan Payments</strong> (multi-currency settlement). Cross-border UPI grew from 0.75M txns (₹258.53 Cr) in FY25 to <strong>1.48M txns (₹330.43 Cr)</strong> in FY26.</li>
+      <li><strong>India–Maldives "Favara" Corridor (July 2026):</strong> Maldives' instant payment system <em>Favara</em> (Maldives Monetary Authority) linked with UPI via NIPL — initiated in Maldivian Rufiyaa (MVR), credited in INR. UPI is now accepted in <strong>10 countries</strong> (Cambodia, Greece, Singapore, UAE, France, Mauritius, Nepal, Bhutan, Qatar, Sri Lanka).</li>
+      <li><strong>Qatar–India "PosTransfer" Remittance (15 Aug 2026):</strong> UPI-powered postal remittance (Qatar Post, India Post, UPU, NIPL) for QAR 10 to QAR 4,000 (max <strong>₹1 lakh/transaction</strong>, flat QAR 15 fee).</li>
+      <li><strong>Singapore FOMO Pay Partnership (Sept 2026):</strong> NIPL partnered with Singapore's FOMO Pay for UPI QR acceptance (Resorts World Sentosa is a launch partner; tourists pay INR, merchants settle in SGD).</li>
+      <li><strong>UPI Zero-Charge Rule &amp; Revised P2M MDR (Merchant Discount Rate):</strong> Under Section 10A of the PSS Act (Sept 2026), UPI transactions <strong>up to ₹2,000</strong> and <strong>RuPay Debit Cards</strong> have zero charge. Effective <strong>15 October 2026</strong>, revised P2M (Person-to-Merchant) MDR is <strong>0.40%</strong> on eligible UPI transactions above ₹2,000 (capped at ₹300 for ₹75,000+; flat ₹5 for essential sectors; 0.02% for capital markets; P2P remains free).</li>
+    </ul>
+
+    <h3>3.2 RBI FI-Index, ULI, Global Fintech Fest (GFF) 2026 &amp; Digital Banking</h3>
+    <ul class="clean-list">
+      <li><strong>RBI Financial Inclusion (FI) Index:</strong> Increased from 67 (March 2025) to <strong>70</strong> in March 2026.</li>
+      <li><strong>ULI (Unified Lending Interface) &amp; ULPIN (Unique Land Parcel Identification Number):</strong> ULI is a consent-based digital lending Digital Public Infrastructure (DPI) built by RBI and <strong>RBIH (Reserve Bank Innovation Hub</strong>, est. 2022, Bengaluru, CEO <strong>Sahil Kini</strong>). ULPIN is also called <strong>Bhu-Aadhaar</strong>.</li>
+      <li><strong>7th Global Fintech Fest (GFF) 2026 (8–11 Sept 2026, Mumbai):</strong> Organised by NPCI, PCI (Payments Council of India), and FCC (Fintech Convergence Council) under theme <em>"Potential to Impact: Agentic AI | Tokenisation | Quantum..."</em>. RBI recognised <strong>Unified Fintech Forum (UFF)</strong> as India's <strong>2nd Fintech SRO</strong> (Self-Regulatory Organisation; 1st was FACE in Aug 2024). SEBI showcased <strong>Demat 2.0</strong> (tokenised corporate bonds via Distributed Ledger Technology).</li>
+      <li><strong>WhatsApp Native Bill Payments (Sept 2026):</strong> Powered by <strong>Bharat Connect</strong> (the rebranded Bharat Bill Payment System — BBPS, operated by NBBL).</li>
+      <li><strong>VIYONA Fintech COU Approval (July 2026):</strong> Approved by Bharat Connect to operate as a <strong>Customer Operating Unit (COU)</strong>.</li>
+      <li><strong>Apple Pay India Launch (Sept 2026):</strong> Initially supports <strong>Visa and Mastercard Credit Cards issued by Axis Bank</strong> (authenticated via Face ID/Touch ID; UPI and RuPay not supported initially).</li>
+      <li><strong>PhonePe UPI 123Pay (Aug 2026):</strong> Enables UPI on feature phones without internet using SMS/2G + AI voice helpline in English and 12 Indian languages.</li>
+      <li><strong>jUMPP TPAP Approval (June 2026):</strong> AI-based fintech platform jUMPP received NPCI approval to operate as a <strong>Third-Party Application Provider (TPAP)</strong>.</li>
+      <li><strong>Razorpay Launches (2026):</strong>
+        <ul>
+          <li><strong>Banking Connect (July 2026):</strong> Mobile-first NetBanking layer built with NBBL.</li>
+          <li><strong>Vulcan (Aug 2026):</strong> India's first AI-powered payments foundation model (built with NVIDIA &amp; AWS on 3 trillion data points).</li>
+          <li><strong>Multi-Currency EEFC (Exchange Earners' Foreign Currency) Account (Aug 2026):</strong> With RBL Bank, supporting <strong>USD, EUR, GBP, AED, and SGD</strong> without forced INR conversion.</li>
+          <li><strong>RAY (Sept 2026):</strong> Always-on conversational AI Account Manager on WhatsApp with IndusInd Bank.</li>
+        </ul>
+      </li>
+      <li><strong>PayGlocal, Paytm, Pluxee &amp; RNFI Money:</strong> <strong>PayGlocal</strong> launched Google Pay Card Payments across 90+ countries. <strong>Paytm Europe Payments S.A.</strong> won a Payment Institution (PI) licence in <strong>Luxembourg</strong>. <strong>Pluxee India</strong> (3 Aug 2026) received RBI Payment Aggregator authorisation for both online (<strong>PA-O</strong>) and physical POS (<strong>PA-P</strong>). <strong>RNFI Money</strong> (21 Sept 2026) received perpetual <strong>Authorised Dealer Category-II (AD-II)</strong> approval for cross-border trade remittances.</li>
+      <li><strong>Programmable CBDC (Central Bank Digital Currency — e₹):</strong> <strong>Bank of India (BoI)</strong> launched a User-Level Programmable CBDC with Auto-Issuance (developed by Montran India at GFF 2026). <strong>Indian Overseas Bank (IOB)</strong> launched the <em>IOB Digital Rupee</em> app supporting Programmable CBDC (PCBDC) for targeted government grants.</li>
+      <li><strong>Bank Tech, Cyber Centres &amp; Niche Products:</strong>
+        <ul>
+          <li><strong>SBI CyRIS (26 Oct 2026, Mumbai):</strong> Cybersecurity Centre of Excellence built on 3 pillars — <strong>THINK, INNOVATE, and DEFEND</strong>.</li>
+          <li><strong>Bank of Maharashtra "FinSpark'26":</strong> National cybersecurity hackathon (theme: <em>"Securing the Future of Banking"</em>).</li>
+          <li><strong>IndusInd Bank:</strong> Launched a 5-capability <strong>GCC (Global Capability Centre) Banking</strong> vertical at GIFT City IBU, plus partnered with <strong>Mastercard Move</strong> for outbound remittances (non-trade Current Account, P2P, education) to USA, UK, Europe, Canada, and Australia.</li>
+          <li><strong>Tamilnad Mercantile Bank (TMB) "Vani":</strong> 40-language AI telecalling service launched on its 105th Foundation Day (11 Nov 2026, Thoothukudi).</li>
+          <li><strong>HDFC Bank Variants:</strong> Launched <em>Max for Seniors</em> and <em>Max for Her</em> savings accounts (enhanced cyber/accident/health perks).</li>
+          <li><strong>Axis Bank + Citigroup (Aug 2026):</strong> Partnered to finance NRIs investing in FCNR deposits (Axis issues Standby Letters of Credit — SBLCs).</li>
+          <li><strong>Axis Finance "Drishti":</strong> In-house Business Rules Engine (BRE) for Retail and MSME lending.</li>
+          <li><strong>Paul Merchants Finance (Aug 2026):</strong> First NBFC to open exclusive <strong>Silver Loan</strong> branches (₹2,000 to ₹15 lakh against silver).</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3>3.3 New Co-Branded Credit Cards, Meal Cards &amp; Campaigns</h3>
+    <ul class="clean-list">
+      <li><strong>EnKash UPI Meal Card (July 2026):</strong> India's first UPI-enabled Meal Card (benefits up to ₹1,05,600 via food/grocery QR scan).</li>
+      <li><strong>OmniCard Flexi Benefits Basket:</strong> India's first tax-saving Flexi Benefits Basket on UPI (meal, fuel, telecom, books, gadgets with Merchant Category Code — MCC controls).</li>
+      <li><strong>AU Small Finance Bank + Zaggle:</strong> Co-branded retail credit card on <strong>Visa and RuPay</strong> networks (Zagg Coins cashback).</li>
+      <li><strong>Paytm + AU Small Finance Bank (21 Oct 2026):</strong> India's first Family Lounge Access RuPay Credit Card (up to 12 family lounge visits/year, 2% UPI / 5% Paytm Travel &amp; Gold).</li>
+      <li><strong>Scapia + Axis Bank Credit Card (Sept 2026):</strong> On Mastercard (10% rewards) and RuPay (5% rewards) with zero forex mark-up.</li>
+      <li><strong>IOB + novio (Credilio):</strong> Co-branded RuPay Select &amp; Platinum Credit Card (FD-backed &amp; UPI-linkable, launched at GFF 2026).</li>
+      <li><strong>SBM Bank + Paisabazaar Paisa+ Credit Card (June 2026):</strong> FD-backed secured card (FD from ₹2,000; 1.5% online / 1% UPI &gt;₹2,000 cashback).</li>
+      <li><strong>YES Bank "YES Essence" Credit Card (Aug 2026):</strong> Women-focused card (age 21–60) requiring a minimum net monthly salary of <strong>₹30,000</strong>.</li>
+      <li><strong>PNB + Indian Army Cards (Aug 2026):</strong> <strong>PNB LUXURA Metal Credit Card</strong> (for Army Officers) and <strong>PNB Parakram Credit Card</strong> (biodegradable card for JCOs &amp; Other Ranks; 3% CSD canteen cashback).</li>
+      <li><strong>Kissht Campaign (Aug 2026):</strong> RBI-registered NBFC Kissht named <strong>Sachin Tendulkar</strong> Brand Ambassador for <em>"Loans Without Any Hiccups"</em>.</li>
+    </ul>
   </section>
 
   <!-- CH 4 -->
   <section class="card" id="ch4">
-    <h2>Ch 4: SEBI, Capital Markets, Bonds, GIFT City &amp; IRDAI / Insurance <span class="badge badge-exam">Regulatory</span></h2>
-    <div class="info-grid">
-      <div class="info-card">
-        <h4>SEBI, Exchanges, Bonds &amp; GIFT IFSC</h4>
+    <h2>Ch 4: SEBI (Securities Board), Capital Markets, GIFT City &amp; IRDAI (Insurance) <span class="badge badge-exam">Regulatory</span></h2>
+
+    <h3>4.1 SEBI Circulars, Market Infrastructure &amp; Bonds</h3>
+    <ul class="clean-list">
+      <li><strong>GARUDA Framework (July 2026):</strong> Stands for <em>Green Channel AIF (Alternative Investment Fund) Rollout Upon Document Acknowledgement</em> — speeds up AIF scheme launches through streamlined filing.</li>
+      <li><strong>SEBI Digital Accessibility Deadline:</strong> Extended audit and remediation deadline for making regulated platforms accessible to Persons with Disabilities (PwDs) to <strong>31 October 2026</strong>.</li>
+      <li><strong>Credit Risk-o-Meter (Aug 2026):</strong> Consultation paper proposing to map AAA–D debt security ratings onto a standardised <strong>6-level colour-coded</strong> risk scale.</li>
+      <li><strong>Cyber Suraksha Portal (Aug 2026):</strong> Central hub launched at SEBI's Cyber Defence Symposium for cybersecurity threat and vulnerability sharing (alongside Incident Reporting Portal).</li>
+      <li><strong>ITRI (IT Resilience Index) Framework (24 Aug 2026):</strong> 100-point system-driven index evaluating Market Infrastructure Institutions (MIIs — exchanges, clearing corps, depositories) across 9 parameters; operational alongside Early Warning System by <strong>28 February 2027</strong>.</li>
+      <li><strong>PRIM Route (Sept 2026):</strong> Stands for <em>Portfolio Managers Route for Investing in Mutual Fund Units</em> (direct MF plans, ETFs, index funds, Specialised Investment Funds — SIFs) with a minimum ticket size of <strong>₹25 lakh</strong>.</li>
+      <li><strong>Project Jagrook (Oct 2026):</strong> SEBI's nationwide investor-literacy initiative featuring the <em>"Samajh Se Investing Simple"</em> campaign (with NISM, BSE, NSE, MCX, CDSL, NSDL).</li>
+      <li><strong>REITs Classified as Equity (2026):</strong> Effective 1 January 2026 (and eligible for equity indices from 1 July 2026). <strong>Edelweiss Mutual Fund</strong> launched India's first REIT-oriented index fund tracking the <strong>Nifty REITs &amp; Realty Total Return Index (TRI)</strong>.</li>
+      <li><strong>FPI (Foreign Portfolio Investor) KYC Review Periodicity (30 Oct 2026, eff. 1 Dec 2026):</strong> Category-I Non-High-Risk = <strong>8 years</strong>; Category-II Regulated Non-High-Risk = <strong>8 years</strong> (others 2 yrs); High-Risk = <strong>2 years</strong>; SWAGAT-FI FPIs = <strong>10 years</strong>.</li>
+      <li><strong>SEBI Licences, MoUs &amp; Working Groups:</strong>
         <ul>
-          <li><strong>SEBI Frameworks (2026):</strong> <strong>GARUDA</strong> (AIF green-channel); <strong>Digital Accessibility</strong> deadline <strong>31 Oct 2026</strong>; <strong>Credit Risk-o-Meter</strong> (6 levels, AAA–D); <strong>Cyber Suraksha Portal</strong> (Aug 2026); <strong>ITRI</strong> (100-pt IT Resilience Index for MIIs, operational 28 Feb 2027); <strong>PRIM</strong> (₹25L min ticket); <strong>Project Jagrook</strong> (<em>Samajh Se Investing Simple</em>); <strong>FPI KYC</strong> (1 Dec 2026: 8y/2y/10y SWAGAT-FI); <strong>REITs</strong> = equity from 1 Jan 2026 (in indices 1 Jul 2026; <em>Edelweiss Nifty REITs &amp; Realty TRI</em>).</li>
-          <li><strong>SEBI Licences, MoUs &amp; Panels:</strong> <strong>Zerodha Corporate Advisors</strong> (Cat-I Merchant Banker); <strong>SEBI–BHASHINI</strong> (3 Nov 2026, regional langs); <strong>SEBI–ESMA</strong> (4 Sept) &amp; <strong>SEBI–BoE</strong> (28 Oct) CCP MoUs; <strong>MCX–NISM</strong> Commodity Research Centre; <strong>PMAC ICDR Sub-Group</strong> (Ashishkumar Chauhan); <strong>Debenture Trustees EWG</strong> (Chair <em>Ananta Barua</em>, Co-Chair <em>Rajnish Kumar</em>).</li>
-          <li><strong>NSE, NCDEX, GIFT City &amp; Green/Social Bonds:</strong> <strong>NSE</strong> = 5th largest listed exchange ($59.3B / ₹5,54,499 Cr) + 1st domestic <strong>Natural Gas Futures</strong> (IGX Dahej hub); <strong>NSE IX</strong> signed Oct 2026 MoU with <strong>London Stock Exchange (LSE)</strong>. <strong>NCDEX <code>RAINCHNNAI</code></strong> (NE Monsoon). <strong>GIFT City:</strong> 37th in GFCI 40 + <strong>VIFC-DN (Vietnam)</strong> MoU + <strong>Nexent Capital</strong> IB licence. <strong>NABKISAN WASH Social Bond</strong> (1 Oct 2026, NSE, <strong>₹180 Cr</strong>, 8.10%, CRISIL/CARE AAA). <strong>Sagarmala Finance Corp:</strong> India's 1st <strong>Blue Bond</strong> (₹600 Cr, 10-yr, AA+).</li>
+          <li><strong>Zerodha Corporate Advisors (1 Sept 2026):</strong> Granted <strong>Category-I Merchant Banker</strong> licence.</li>
+          <li><strong>SEBI + Digital India BHASHINI Division (3 Nov 2026):</strong> MoU to deliver SEBI services in regional Indian languages.</li>
+          <li><strong>SEBI + ESMA (European Securities and Markets Authority, 4 Sept 2026) &amp; SEBI + Bank of England (28 Oct 2026):</strong> MoUs on Central Counterparties (CCPs) / Clearing Corporations.</li>
+          <li><strong>MCX (Multi Commodity Exchange) + NISM (National Institute of Securities Markets, Aug 2026):</strong> MoU to establish a Commodity Markets Research Centre at NISM Patalganga.</li>
+          <li><strong>PMAC (Primary Market Advisory Committee) Sub-Group:</strong> Headed by NSE MD <strong>Ashishkumar Chauhan</strong> to review ICDR (Issue of Capital and Disclosure Requirements) Regulations, 2018.</li>
+          <li><strong>Debenture Trustees Expert Working Group (June 2026):</strong> Chaired by <strong>Ananta Barua</strong> (ex-WTM SEBI), co-chaired by <strong>Rajnish Kumar</strong> (ex-Chairman SBI).</li>
         </ul>
-      </div>
-      <div class="info-card">
-        <h4>IRDAI &amp; Insurance Sector Updates</h4>
+      </li>
+      <li><strong>NSE, NCDEX, GIFT City &amp; Thematic Bonds:</strong>
         <ul>
-          <li><strong>100% FDI &amp; Ownership:</strong> <strong>Aviva Plc</strong> became 1st foreign insurer with 100% ownership in India (bought 26% from <strong>Dabur Invest Corp</strong> after May 2026 100% FDI reform). <strong>ICICI Prudential Life</strong> renamed <strong>ICICI Life Insurance Ltd</strong> (22 Sept 2026).</li>
-          <li><strong>8th Standalone Health Insurer:</strong> <strong>Prudential HCL Health Insurance</strong> (70:30, R3 CoR in June 2026).</li>
-          <li><strong>Motor Insurance Overhaul:</strong> SC extended mandatory 3rd-party cover to <strong>4 yrs (cars) / 6 yrs (2Ws)</strong> + <em>"No Insurance, No Fuel"</em> pilot. <strong>IRDAI 4-Layer Motor Framework</strong> (eff. <strong>15 Dec 2026</strong>): Sec I TP (Mandatory), Sec II Occupants (Opt.), Sec III Owner-Insured PA (Mandatory), Sec IV OD (Opt.).</li>
-          <li><strong>Products, MoUs &amp; Committees:</strong> <strong>ICICI Lombard <code>VIBE</code></strong> (18–35 yrs); <strong>LIC Jeevan Raksha Plan 894</strong> (1 Sept 2026, Pure Risk, ₹5L–₹24L Sum Assured; MD <em>R. Doraiswamy</em>); <strong>SBI Life:</strong> Principal Partner <em>Para Sports 2026</em>, CAA with <em>J&amp;K Bank</em>, AI Hub with <em>IIT Bombay</em>; <strong>J&amp;K Bank + HDFC Life</strong> CAA; <strong>Axis Max Life <code>Smart RISE</code></strong> (NIFTY 50, MD <em>Sumit Madan</em>); <strong>InsuranceDekho</strong> brand ambassador (Sourav Ganguly). <strong>IRDAI RBC Groups (10 Nov):</strong> Life <em>Jamuna Choudhary</em> (13m), Non-Life <em>Parmeshwar Shelke</em> (12m). <strong>Distribution Reforms Committee (23 Nov):</strong> <em>Dr. Indu Bhushan</em> (6m).</li>
+          <li><strong>NSE (National Stock Exchange):</strong> Became the world's <strong>5th-largest</strong> listed exchange operator on 20 Nov 2026 (USD 59.3B / ₹5,54,499 Cr). Launched India's first domestic <strong>Natural Gas Futures</strong> linked to the <strong>IGX (Indian Gas Exchange) Gujarat Dahej Hub Price</strong>. NSE IX also signed a cross-border MoU with the <strong>London Stock Exchange (LSE)</strong> in October 2026.</li>
+          <li><strong>NCDEX (National Commodity &amp; Derivatives Exchange) "RAINCHNNAI" (Aug 2026):</strong> Cash-settled rainfall weather derivatives contract hedging Chennai's <strong>Northeast Monsoon</strong> (Sept–Dec, using IMD Meenambakkam &amp; Nungambakkam data).</li>
+          <li><strong>GIFT City (Gujarat International Finance Tec-City):</strong> Ranked <strong>37th</strong> globally in <strong>GFCI 40</strong> (Global Financial Centres Index, up 9 places from 46th). Signed an investment MoU with <strong>Vietnam International Financial Center–Da Nang (VIFC-DN)</strong>. <strong>Nexent Capital IFSC</strong> received an IFSCA Investment Banking licence.</li>
+          <li><strong>NABKISAN Finance WASH Social Bond (1 Oct 2026):</strong> Listed India's first Water, Sanitation and Hygiene (WASH)-exclusive Social Bond on NSE, raising <strong>₹180 crore</strong> (5-yr, 8.10% coupon, CRISIL/CARE AAA).</li>
+          <li><strong>Sagarmala Finance Corporation Ltd (SMFCL):</strong> Launched India's maiden <strong>Blue Bond</strong> (₹600 crore, 10-year, AA+ rated) for sustainable ports and maritime infrastructure.</li>
         </ul>
-      </div>
-    </div>
+      </li>
+    </ul>
+
+    <h3>4.2 IRDAI (Insurance Regulatory and Development Authority of India) &amp; Insurance</h3>
+    <ul class="clean-list">
+      <li><strong>100% FDI &amp; Aviva India (July 2026):</strong> Following India's May 2026 reform permitting 100% FDI in insurance, UK's <strong>Aviva Plc</strong> bought the remaining 26% stake from <strong>Dabur Invest Corp (DIC)</strong> to become the first foreign insurer with 100% ownership in India.</li>
+      <li><strong>ICICI Prudential Life Renamed (22 Sept 2026):</strong> Renamed <strong>ICICI Life Insurance Limited</strong> (Prudential plc reclassified from promoter to investor).</li>
+      <li><strong>8th Standalone Health Insurer (June 2026):</strong> IRDAI granted final (R3) Certificate of Registration to <strong>Prudential HCL Health Insurance Limited</strong> (70% Prudential UK : 30% HCL).</li>
+      <li><strong>Supreme Court Third-Party Motor Insurance Order (Aug 2026):</strong> Extended mandatory third-party cover to <strong>4 years</strong> for new cars and <strong>6 years</strong> for new two-wheelers, and asked IRDAI &amp; MoRTH (Ministry of Road Transport and Highways) to explore a <em>"No Insurance, No Fuel"</em> pilot.</li>
+      <li><strong>IRDAI 4-Layer Motor Insurance Framework (effective 15 Dec 2026):</strong> Section I Third-Party Liability (<strong>Mandatory</strong>), Section II Legal Liability to Occupants/Pillion (Optional), Section III Personal Accident Cover for Owner-Insured (<strong>Mandatory</strong>), Section IV Own Damage Cover (Optional).</li>
+      <li><strong>New Insurance Products &amp; Partnerships:</strong>
+        <ul>
+          <li><strong>ICICI Lombard "VIBE":</strong> Digital-first health insurance plan for ages <strong>18–35</strong>.</li>
+          <li><strong>LIC Jeevan Raksha (Plan 894, 1 Sept 2026):</strong> Pure Risk Plan with Basic Sum Assured from <strong>₹5 lakh to ₹24 lakh</strong> (CEO &amp; MD: <strong>R. Doraiswamy</strong>).</li>
+          <li><strong>Axis Max Life "Smart RISE":</strong> Retirement plan combining Guaranteed Annuity with a <strong>NIFTY 50</strong>-linked Variable Annuity (MD &amp; CEO: <strong>Sumit Madan</strong>).</li>
+          <li><strong>SBI Life Insurance:</strong> Became Principal Partner for India's <strong>Para Sports Season 2026</strong>, signed a Corporate Agency Agreement (CAA) with <strong>J&amp;K Bank</strong>, and partnered with <strong>IIT Bombay</strong> for the <em>Bharat AI &amp; Cyber Innovation Hub for Insurance</em>.</li>
+          <li><strong>J&amp;K Bank + HDFC Life (Aug 2026):</strong> Signed Corporate Agency Agreement supporting IRDAI's <em>"Insurance for All by 2047"</em>.</li>
+          <li><strong>InsuranceDekho:</strong> Appointed <strong>Sourav Ganguly</strong> as Brand Ambassador for its <em>"Khul Kar Khelo"</em> campaign.</li>
+        </ul>
+      </li>
+      <li><strong>IRDAI Working Groups &amp; Committees (Nov 2026):</strong>
+        <ul>
+          <li><strong>Risk-Based Capital (RBC) Working Groups (10 Nov 2026):</strong> Life Insurance Group headed by <strong>Jamuna Choudhary</strong> (13 members); Non-Life Group headed by <strong>Parmeshwar Shelke</strong> (12 members).</li>
+          <li><strong>Insurance Distribution Reforms Committee (23 Nov 2026):</strong> 6-member expert committee chaired by former Ayushman Bharat CEO <strong>Dr. Indu Bhushan</strong>.</li>
+        </ul>
+      </li>
+    </ul>
   </section>
 
   <!-- CH 5 -->
   <section class="card" id="ch5">
-    <h2>Ch 5: All Appointments, Awards &amp; Bank Milestones <span class="badge badge-upd">1-Glance Table</span></h2>
+    <h2>Ch 5: All Appointments, Awards &amp; Bank Milestones <span class="badge badge-upd">1-Glance Reference</span></h2>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Person</th><th>Role / Organisation</th><th>Key Term / Detail</th></tr></thead>
+        <thead><tr><th>Person</th><th>Role &amp; Organisation</th><th>Key Term / Detail</th></tr></thead>
         <tbody>
-          <tr><td><strong>Dilip Asbe</strong> (MD NPCI)</td><td>Supervisory Board, <strong>SWIFT</strong> (Jul 2026)</td><td>Global financial messaging (HQ: La Hulpe, Belgium, 1973).</td></tr>
-          <tr><td><strong>Ravi Shankar / Monisha Chakraborty / Suman Ray</strong></td><td>Executive Directors, <strong>RBI</strong></td><td>Ravi Shankar (1 Jul, DSIM); Monisha Chakraborty (3 Aug, FED &amp; FMRD); Suman Ray (1 Sept, DICGC &amp; Premises).</td></tr>
-          <tr><td><strong>Annie George Mathew, Janmejaya Sinha, Syed Akbaruddin</strong></td><td>Part-time Non-official Directors, <strong>RBI Central Board</strong></td><td>4 years (Sec 8(1)(c) RBI Act, Aug 2026).</td></tr>
-          <tr><td><strong>Satya Pal Kumar / Ravi Agrawal</strong></td><td>Director <strong>FIU-IND</strong> / Chairman <strong>CBDT</strong></td><td>Satya Pal Kumar (2005 IRS, Jul 2026); Ravi Agrawal (+6m from 1 Jul 2026).</td></tr>
-          <tr><td><strong>K. Rajaraman / Anurag Jain</strong></td><td>Chairperson <strong>IFSCA</strong> / CEO <strong>NITI Aayog</strong></td><td>Rajaraman extended till 24 Oct 2028; Anurag Jain (1989 IAS, 2 yrs).</td></tr>
-          <tr><td><strong>Rajiv Kumar / Shabnam Sinha</strong></td><td>Part-time Chair <strong>HDFC Bank</strong> / Chair <strong>Airtel PB</strong></td><td>Rajiv Kumar (3 yrs); Shabnam Sinha (3 yrs eff. 1 Oct, succeeds Sunil Mittal).</td></tr>
-          <tr><td><strong>N. S. Vishwanathan</strong></td><td>Non-Exec Chair, <strong>Axis Bank</strong></td><td>Reappointed.</td></tr>
-          <tr><td><strong>Anup Kumar Saha / Pratap Singh</strong></td><td>MD &amp; CEO <strong>Kotak Bank</strong> / <strong>Fino PB</strong></td><td>Saha (1 Jan 2027, 3 yrs); Pratap Singh (Nov 2026, 3 yrs).</td></tr>
-          <tr><td><strong>Mahesh M. Pai / Udaya Kumar Hebbar</strong></td><td>MD &amp; CEO <strong>South Indian Bank</strong> / <strong>Karnataka Bank</strong></td><td>Pai (1 Oct 2026); Hebbar (18 Nov 2026, 3 yrs).</td></tr>
-          <tr><td><strong>Carol K. Furtado / Balaji Nuthalapadi</strong></td><td>Interim MD &amp; CEO <strong>Ujjivan SFB</strong> / <strong>Equitas SFB</strong></td><td>3-month interim terms (Sept 2026 / 6 Nov 2026).</td></tr>
-          <tr><td><strong>Rahul Madan / Jayanti Prasad</strong></td><td>Chairperson, <strong>IBBI</strong></td><td>Madan (25 Nov 2026, 5 yrs); Prasad held interim charge Sept–Nov.</td></tr>
-          <tr><td><strong>Kamlesh Varshney / Prasanta Mahapatra</strong></td><td><strong>SEBI</strong> WTM (till Aug 2029) / ED (FID &amp; RRD)</td><td>Also <strong>Dinesh Pant</strong> (IRDAI Actuary) &amp; <strong>Girija Subramanian</strong> (IRDAI Dist.).</td></tr>
-          <tr><td><strong>Lavanya R Mundayur / Vishal Kanvaty</strong></td><td>CMD <strong>NIACL</strong> / MD &amp; CEO <strong>NTSL</strong></td><td>Mundayur till May 2029; Kanvaty (NPCI Tech Solutions, Nov 2026).</td></tr>
-          <tr><td><strong>Karthik Muralidharan / Rahul Jain / Baldeo Purushartha / Satyajit Mohanty</strong></td><td>Chief Economist <strong>ADB</strong> (1 Jul 2027) / Sr Advisers <strong>IMF</strong> &amp; <strong>ADB</strong> / <strong>ICAO</strong></td><td>Also <strong>Dr. Eluri Sreedhar</strong> (Honorary Advisor, BRICS CCI).</td></tr>
+          <tr><td><strong>Dilip Asbe</strong> (MD &amp; CEO, NPCI)</td><td>Supervisory Board, <strong>SWIFT</strong> (Society for Worldwide Interbank Financial Telecommunication)</td><td>Appointed July 2026 (SWIFT HQ: La Hulpe, Belgium, est. 1973).</td></tr>
+          <tr><td><strong>Ravi Shankar</strong></td><td>Executive Director (ED), <strong>RBI</strong> (effective 1 July 2026)</td><td>Oversees Department of Statistics and Information Management (DSIM).</td></tr>
+          <tr><td><strong>Monisha Chakraborty</strong></td><td>Executive Director (ED), <strong>RBI</strong> (effective 3 Aug 2026)</td><td>Oversees Foreign Exchange Dept (FED) &amp; Financial Markets Regulation Dept (FMRD).</td></tr>
+          <tr><td><strong>Suman Ray</strong></td><td>Executive Director (ED), <strong>RBI</strong> (effective 1 Sept 2026)</td><td>Oversees DICGC (Deposit Insurance &amp; Credit Guarantee Corp.) &amp; Premises Dept.</td></tr>
+          <tr><td><strong>Annie George Mathew, Janmejaya Kumar Sinha &amp; Syed Akbaruddin</strong></td><td>Part-time Non-Official Directors, <strong>RBI Central Board</strong></td><td>4-year term under Section 8(1)(c) of RBI Act, 1934 (Aug 2026).</td></tr>
+          <tr><td><strong>Satya Pal Kumar</strong></td><td>Director, <strong>FIU-IND</strong> (Financial Intelligence Unit – India)</td><td>2005-batch IRS officer, 5-year tenure (July 2026).</td></tr>
+          <tr><td><strong>Ravi Agrawal</strong></td><td>Chairman, <strong>CBDT</strong> (Central Board of Direct Taxes)</td><td>Reappointed for 6 months from 1 July 2026.</td></tr>
+          <tr><td><strong>K. Rajaraman</strong></td><td>Chairperson, <strong>IFSCA</strong> (International Financial Services Centres Authority)</td><td>Tenure extended by 27 months until 24 October 2028.</td></tr>
+          <tr><td><strong>Anurag Jain</strong></td><td>CEO, <strong>NITI Aayog</strong> (National Institution for Transforming India)</td><td>1989-batch IAS (MP), 2-year tenure (July 2026).</td></tr>
+          <tr><td><strong>Rajiv Kumar</strong> (ex-CEC)</td><td>Part-time Chairman, <strong>HDFC Bank</strong></td><td>3-year term (succeeds Keki Mistry / Atanu Chakraborty).</td></tr>
+          <tr><td><strong>Shabnam Sinha</strong></td><td>Chairperson, <strong>Airtel Payments Bank</strong> (effective 1 Oct 2026)</td><td>3-year term; succeeds Sunil Bharti Mittal.</td></tr>
+          <tr><td><strong>N. S. Vishwanathan</strong></td><td>Non-Executive Part-Time Chairman, <strong>Axis Bank</strong></td><td>Reappointed.</td></tr>
+          <tr><td><strong>Anup Kumar Saha</strong></td><td>MD &amp; CEO, <strong>Kotak Mahindra Bank</strong> (effective 1 Jan 2027)</td><td>3-year term; succeeds Ashok Vaswani.</td></tr>
+          <tr><td><strong>Pratap Singh</strong></td><td>MD &amp; CEO, <strong>Fino Payments Bank</strong> (Nov 2026)</td><td>3-year term; succeeds Rishi Gupta.</td></tr>
+          <tr><td><strong>Mahesh Muralidhar Pai</strong></td><td>MD &amp; CEO, <strong>South Indian Bank</strong> (effective 1 Oct 2026)</td><td>3-year term; succeeds P. R. Seshadri.</td></tr>
+          <tr><td><strong>Udaya Kumar Hebbar</strong></td><td>MD &amp; CEO, <strong>Karnataka Bank</strong> (18 Nov 2026)</td><td>3-year term (RBI approved 16 Nov 2026).</td></tr>
+          <tr><td><strong>Carol Kripanayana Furtado</strong></td><td>Interim MD &amp; CEO, <strong>Ujjivan Small Finance Bank</strong></td><td>3-month term (effective 1 Sept 2026).</td></tr>
+          <tr><td><strong>Balaji Nuthalapadi</strong></td><td>Interim MD &amp; CEO, <strong>Equitas Small Finance Bank</strong></td><td>3-month term (approved 6 Nov 2026).</td></tr>
+          <tr><td><strong>Rahul Madan</strong></td><td>Chairperson, <strong>IBBI</strong> (Insolvency &amp; Bankruptcy Board of India)</td><td>Assumed office 25 Nov 2026 for 5 years (<em>Jayanti Prasad</em> held interim charge Sept–Nov).</td></tr>
+          <tr><td><strong>Kamlesh Chandra Varshney / Prasanta Mahapatra</strong></td><td><strong>SEBI</strong> Whole-Time Member / Executive Director</td><td>Varshney reappointed till Aug 2029; Mahapatra oversees Investigation &amp; Recovery.</td></tr>
+          <tr><td><strong>Dinesh Pant / Girija Subramanian</strong></td><td><strong>IRDAI</strong> Member (Actuary) / Whole-Time Member (Distribution)</td><td>Appointed September 2026.</td></tr>
+          <tr><td><strong>Lavanya R Mundayur / Vishal Kanvaty</strong></td><td>CMD, <strong>NIACL</strong> (New India Assurance) / MD &amp; CEO, <strong>NTSL</strong></td><td>Mundayur extended till May 2029; Kanvaty leads NPCI Tech Solutions (Nov 2026).</td></tr>
+          <tr><td><strong>Karthik Muralidharan</strong></td><td>Chief Economist &amp; DG (ERDI), <strong>Asian Development Bank (ADB)</strong></td><td>Assumes office 1 July 2027, succeeding Albert Park.</td></tr>
+          <tr><td><strong>Rahul Jain / Baldeo Purushartha / Satyajit Mohanty</strong></td><td>Senior Advisers at <strong>IMF</strong> / <strong>ADB Manila</strong> / India Rep at <strong>ICAO</strong></td><td>3-year foreign postings approved by ACC (Aug 2026; ICAO = Intl Civil Aviation Org).</td></tr>
+          <tr><td><strong>Dr. Eluri Sreedhar</strong></td><td>Honorary Advisor, <strong>BRICS CCI</strong> (Chamber of Commerce &amp; Industry)</td><td>Appointed Aug 2026 (National Advisor: Yogesh Sharma).</td></tr>
         </tbody>
       </table>
     </div>
-    <ul>
-      <li><strong>Global Awards &amp; Rankings:</strong> <strong>SBI</strong> = Global Finance <em>World's Best Consumer Bank 2026</em> (2nd consecutive year) &amp; <em>Best Bank in India 2026</em>. <strong>DBS Bank</strong> = <em>World's Best Corporate Bank 2026</em>. <strong>Kantar BrandZ 2026:</strong> #1 <strong>Bharti Airtel</strong> ($43.2B), #2 HDFC Bank ($35.6B), #3 TCS ($24.1B), #4 SBI ($23.6B).</li>
-      <li><strong>Foundation Days &amp; Global Milestones:</strong> <strong>UPI 10 Yrs (25 Aug 2026):</strong> 84% of digital payments (24,162 Cr txns / ₹314L Cr). <strong>IPPB 9th Day (1 Sept 2026)</strong>: DakPay Sound Box (13.25 Cr cust, ₹29,104 Cr dep). <strong>PSB 119th Day:</strong> <em>PSB Bharat Connect Account</em> &amp; <em>Navjyoti</em> app. <strong>Union Bank 108th Day (11 Nov 2026, MD <em>Asheesh Pandey</em>)</strong>. <strong>TMB 105th Day (11 Nov 2026, est. 1921 as Nadar Bank)</strong>. <strong>PMJDY 12 yrs (28 Aug 2026):</strong> 59.09 Cr a/cs, ₹3.17L Cr, 55.7% women. <strong>SBI Frisco, Texas:</strong> 8th US subsidiary branch. <strong>BoB:</strong> 2nd PSB PFRDA pension sponsor (₹100 Cr). <strong>BoI MD:</strong> <em>Rajneesh Karnatak</em>. <strong>SBI + Bisleri:</strong> <em>Bottles for Change</em> (SBI Net Zero 2055). <strong>Bank of Canada:</strong> CAD 20 note (King Charles III).</li>
+    <ul class="clean-list">
+      <li><strong>Global Finance Awards 2026:</strong> <strong>State Bank of India (SBI)</strong> won <em>World's Best Consumer Bank 2026</em> (2nd year in a row) and <em>Best Bank in India 2026</em>. <strong>DBS Bank (Singapore)</strong> won <em>World's Best Corporate Bank 2026</em>.</li>
+      <li><strong>Kantar BrandZ Top 100 Indian Brands 2026:</strong> #1 <strong>Bharti Airtel</strong> (USD 43.2B, +5% YoY), #2 HDFC Bank (USD 35.6B), #3 TCS (USD 24.1B), #4 SBI (USD 23.6B).</li>
+      <li><strong>Bank Foundation Days &amp; Global Branches:</strong>
+        <ul>
+          <li><strong>IPPB (India Post Payments Bank) 9th Day (1 Sept 2026):</strong> Launched DakPay Sound Box, Digital Insurance &amp; MF platforms (13.25 Cr customers, 77% rural, ₹29,104 Cr deposits).</li>
+          <li><strong>Punjab &amp; Sind Bank (PSB) 119th Day:</strong> Launched <em>PSB Bharat Connect Account</em> (for govt staff) and <em>Navjyoti</em> HR app.</li>
+          <li><strong>Union Bank of India 108th Day (11 Nov 2026):</strong> Est. 11 Nov 1919 by Seth Sitaram Poddar; MD &amp; CEO: <strong>Asheesh Pandey</strong>.</li>
+          <li><strong>Tamilnad Mercantile Bank (TMB) 105th Day (11 Nov 2026):</strong> Est. 1921 as The Nadar Bank Ltd, HQ Thoothukudi.</li>
+          <li><strong>PMJDY (PM Jan Dhan Yojana) 12 Years (28 Aug 2026):</strong> 59.09 crore accounts, ₹3.17 lakh crore deposits, 55.7% women accounts.</li>
+          <li><strong>Bank of Baroda Pension Sponsor (Oct 2026):</strong> Became 2nd PSB (after SBI in April 2008) to get PFRDA Pension Fund Sponsor approval (₹100 Cr authorised capital, 80.10% BoB).</li>
+          <li><strong>SBI California (SBIC Bank) in Texas (Nov 2026):</strong> Opened 1st branch outside California in Frisco, Texas (8th US subsidiary location).</li>
+          <li><strong>SBI + Bisleri "Bottles for Change":</strong> Plastic recycling partnership (SBI Scope 1/2/3 Net Zero target = 2055).</li>
+          <li><strong>Bank of Canada CAD 20 Banknote (Sept 2026):</strong> Features King Charles III.</li>
+        </ul>
+      </li>
     </ul>
   </section>
 
   <!-- CH 6 -->
   <section class="card" id="ch6">
-    <h2>Ch 6: Schemes, NABARD, ADB/WBG Loans, NITI Reports &amp; Summits <span class="badge badge-exam">Complete</span></h2>
-    <div class="info-grid">
-      <div class="info-card">
-        <h4>Central/State Schemes, EPFO, NPS &amp; NABARD</h4>
+    <h2>Ch 6: Government Schemes, NABARD, ADB/JBIC Loans, NITI Reports &amp; Summits <span class="badge badge-exam">Complete</span></h2>
+
+    <h3>6.1 Central &amp; State Schemes, EPFO, NPS &amp; NABARD</h3>
+    <ul class="clean-list">
+      <li><strong>PM-VBRY (Pradhan Mantri Viksit Bharat Rojgar Yojana):</strong> Implemented by <strong>EPFO (Employees' Provident Fund Organisation)</strong> from 1 Aug 2025 to 31 Jul 2027 with a total outlay of <strong>₹99,446 crore</strong> (&gt;72 lakh first-time formal employees joined by 1 Aug 2026).</li>
+      <li><strong>VB-GRAM G (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission – Gramin, July 2026):</strong> Rural employment and livelihood guarantee scheme with an outlay of <strong>₹7.5 lakh crore</strong> over 5 years.</li>
+      <li><strong>Samudra Manthan — NOES (National Offshore Exploration Scheme, 31 July 2026):</strong> Cabinet-approved scheme under Ministry of Petroleum &amp; Natural Gas with Phase-I outlay of <strong>₹84,084 crore</strong> up to FY 2030–31 to boost deepwater oil &amp; gas exploration.</li>
+      <li><strong>VISHWAS 2026 (Voluntary Initiative for Speedy Hearing and Waiver of Adverse Surcharges, eff. 29 June 2026):</strong> One-time EPFO dispute resolution scheme for employer penalty/damages under Section 14B.</li>
+      <li><strong>PM Surya Ghar: Muft Bijli Yojana Financing (July 2026):</strong> Received a <strong>USD 890 million</strong> World Bank Group package ($820M IBRD + $60M Clean Technology Fund + $10M grant) AND a separate <strong>USD 850 million</strong> ADB loan (targeting 30 GW rooftop solar by FY27).</li>
+      <li><strong>Clean Air, Healthy Delhi Programme (July 2026):</strong> <strong>₹8,300 crore</strong> programme launched by Delhi CM Rekha Gupta with the <strong>World Bank</strong> to accelerate National Clean Air Programme (NCAP) goals.</li>
+      <li><strong>Delhi Lakshmi Yojana (July 2026):</strong> Provides <strong>₹2,500/month</strong> to eligible women in Delhi with an FY27 outlay of <strong>₹5,110 crore</strong>.</li>
+      <li><strong>DWEEPTI Yojana (Chhattisgarh):</strong> Transforms Self-Help Group (SHG) women into solar entrepreneurs (target: 5,000 solar enterprises &amp; 50,000 green jobs).</li>
+      <li><strong>Mukhyamantri Machhuara Samman Nidhi Yojana (Himachal Pradesh, July 2026):</strong> Provides a one-time lump-sum of <strong>₹3,500</strong> to reservoir fishermen during the annual fishing ban period.</li>
+      <li><strong>Sandhya Kiran Scheme (Karnataka, Aug 2026):</strong> Contributory cashless healthcare providing <strong>₹5 lakh</strong> annual family cover for state pensioners below 70 years (via Suvarna Arogya Suraksha Trust).</li>
+      <li><strong>RKVY (Rashtriya Krishi Vikas Yojana, July 2026):</strong> <strong>Maharashtra</strong> became the first state to qualify for the 2nd installment after spending &gt;75% of its 1st installment.</li>
+      <li><strong>Khet Bachao Abhiyan – Rabi 2026 (22 Oct 2026):</strong> Launched by Union Agriculture Minister Shivraj Singh Chouhan from <strong>Karnal, Haryana</strong>.</li>
+      <li><strong>National Campaign on Entrepreneurship-II (21 Aug–21 Nov 2026):</strong> Launched under DAY-NRLM (Deendayal Antyodaya Yojana – National Rural Livelihoods Mission) to train <strong>5 lakh SHG women</strong> toward the 6-crore Lakhpati Didi vision.</li>
+      <li><strong>PM SVANidhi Street Food Hub (July 2026):</strong> Lakhanpur (Kathua, J&amp;K) selected (₹4 Cr hub funding; ₹25L ULB incentive).</li>
+      <li><strong>Pashudhan Bima Portal (Sept 2026):</strong> Livestock Insurance Portal launched under the National Livestock Mission (NLM).</li>
+      <li><strong>NPS (National Pension System) Central (1 Oct 2026):</strong> Launched by PFRDA on NPS Diwas, unifying <strong>3 Central Recordkeeping Agencies (CRAs)</strong>: Protean eGov, KFin Technologies, and CAMS.</li>
+      <li><strong>UIDAI 17th Aadhaar Day (29 Sept 2026, Kolkata):</strong> Launched 5 initiatives (Face Auth for ePDS, SWIK Portal 2.0, Sub-AUA/Sub-KUA LITE, Token Management System, Revamped Website).</li>
+      <li><strong>e-Zero FIR against Cyber Fraud:</strong> <strong>Delhi</strong> recorded the highest number of e-Zero FIRs since its 2025 launch.</li>
+      <li><strong>Static Scheme Recaps from Slides:</strong>
         <ul>
-          <li><strong>PM-VBRY (EPFO):</strong> <em>PM Viksit Bharat Rojgar Yojana</em> (1 Aug 2025–31 Jul 2027), outlay <strong>₹99,446 Cr</strong> (&gt;72L first-time employees by Aug 2026).</li>
-          <li><strong>VB-GRAM G (Jul 2026):</strong> <em>Viksit Bharat - Guarantee for Rozgar &amp; Ajeevika Mission (Gramin)</em>, <strong>₹7.5 lakh crore</strong> over 5 yrs.</li>
-          <li><strong>Samudra Manthan (NOES, 31 Jul 2026):</strong> National Offshore Exploration Scheme (Phase-I <strong>₹84,084 Cr</strong> till FY31, deepwater oil/gas).</li>
-          <li><strong>VISHWAS 2026 (EPFO, eff. 29 Jun 2026):</strong> One-time penalty/damages dispute settlement scheme (Sec 14B EPF).</li>
-          <li><strong>PM Surya Ghar &amp; State Schemes:</strong> <strong>$890M WBG</strong> + <strong>$850M ADB</strong> (30 GW target). <strong>Clean Air, Healthy Delhi:</strong> ₹8,300 Cr (World Bank). <strong>Delhi Lakshmi Yojana:</strong> ₹2,500/mo (₹5,110 Cr FY27). <strong>DWEEPTI (Chhattisgarh):</strong> 5,000 women solar enterprises. <strong>HP Machhuara Samman Nidhi:</strong> ₹3,500 lump-sum. <strong>Karnataka Sandhya Kiran:</strong> ₹5L cover (&lt;70 yrs pensioners). <strong>RKVY:</strong> Maharashtra 1st for 2nd installment (&gt;75% spent). <strong>Khet Bachao Rabi 2026:</strong> Karnal, Haryana.</li>
-          <li><strong>Rural, Agri &amp; Financial Inclusion:</strong> <strong>National Campaign on Entrepreneurship-II</strong> (21 Aug–21 Nov 2026, <strong>5 lakh SHG women</strong>, 6 Cr Lakhpati Didi vision). <strong>PM SVANidhi:</strong> Lakhanpur (J&amp;K) Street Food Hub (₹4 Cr / ₹25L ULB). <strong>Pashudhan Bima Portal</strong> (NLM). <strong>NPS Central</strong> (1 Oct 2026, 3 CRAs: Protean, KFin, CAMS). <strong>UIDAI 17th Day</strong> (29 Sept, Kolkata, 5 initiatives). <strong>e-Zero FIR:</strong> Delhi topped. <strong>Static Recaps:</strong> PMAY-G (2 Cr, ₹3,06,137 Cr outlay, ₹1.20L/₹1.30L), PM-KMY (60 yrs pension, entry 18–40, ₹55–₹200/mo, 24.96L enrolled), PMKSY (4 comp., ₹93,068.56 Cr), PMMSY (₹20,050 Cr), PMKKKY (2015), PMEGP (2008, 15%/25% &amp; 25%/35%).</li>
-          <li><strong>NABARD Updates:</strong> <strong>Gramodyam</strong> (13 Jul 2026, 4,000 rural entrepreneurs); <strong>RSVC-AMRIT</strong> (15 Aug 2026, with <strong>OPSA</strong> &amp; NABFOUNDATION); MoUs with <strong>MAHAPREIT</strong> (27 Jul, green infra), <strong>NaBFID</strong> (Aug, rural PPP), &amp; <strong>IMD</strong> (Sept, DiCRA); single nodal for <strong>DAY-NRLM</strong> SHGs/WEAF (25 Nov); <strong>8 RSVCs</strong>.</li>
+          <li><strong>PMAY-G (PM Awas Yojana – Gramin):</strong> Extended FY25–29 for 2 crore houses (total extension outlay <strong>₹3,06,137 crore</strong>; ₹1.20L plain / ₹1.30L NE &amp; hill).</li>
+          <li><strong>PM-KMY (PM Kisan Maandhan Yojana):</strong> Assured pension at age <strong>60</strong> (entry age 18–40, max 2 hectares, ₹55–₹200/month contribution, 24.96 lakh enrolled by Feb 2026, with LIC).</li>
+          <li><strong>PMKSY (PM Krishi Sinchayee Yojana, 1 July 2015):</strong> 4 components (AIBP, HKKP, WDC, PDMC — <em>NOT NFSM</em>); 2021–26 outlay ₹93,068.56 crore.</li>
+          <li><strong>PMMSY (PM Matsya Sampada Yojana, 2020):</strong> Total outlay <strong>₹20,050 crore</strong> (extended to FY26).</li>
+          <li><strong>PMKKKY (PM Khanij Kshetra Kalyan Yojana, 17 Sept 2015):</strong> Implemented via District Mineral Foundations (DMFs).</li>
+          <li><strong>PMEGP (PM Employment Generation Programme, Aug 2008, KVIC):</strong> Max project cost ₹50L Mfg / ₹20L Service; Subsidy: General 15% Urban / 25% Rural, Special 25% Urban / 35% Rural.</li>
         </ul>
-      </div>
-      <div class="info-card">
-        <h4>ADB, JBIC, WBG, NITI Reports &amp; BRICS</h4>
+      </li>
+      <li><strong>NABARD (National Bank for Agriculture and Rural Development) 2026 Updates:</strong>
         <ul>
-          <li><strong>ADB 2026 India Loans/Mandates:</strong> <strong>Bamboo NER:</strong> $42.2M (SEFF, 5 states). <strong>Karnataka Schools:</strong> $182.89M (500 clusters) + ₹1,750 Cr (KPS). <strong>Chennai Water:</strong> $230M (ring-main). <strong>Urban Reform Agenda (UCF):</strong> $1B (+$3M TA). <strong>MP RE PPP (7 Sept):</strong> 1st TAS ($1B pipeline, Shajapur). <strong>Puducherry (Oct):</strong> $139.55M (PIULIP). <strong>Mizoram:</strong> $21.6M / $108M (MUHCS). <strong>AM Green Kakinada:</strong> 1st under <strong>ACCEL / LEAP 2</strong> (ADB–Japan/JICA).</li>
-          <li><strong>POWERGRID Green Loan:</strong> <strong>JPY 80 Billion</strong> from <strong>JBIC</strong> for Khavda–Nagpur HVDC.</li>
-          <li><strong>WBG Digital Strategy (Oct 2026):</strong> Target <strong>1 billion people</strong> by 2030.</li>
-          <li><strong>NITI Aayog 2026 Reports:</strong> <strong>IFI 2026:</strong> #1 <strong>Gujarat</strong> (56.6), #2 MH (53.7), #3 TN (53.3). <strong>Bioeconomy 2035:</strong> <strong>$691B</strong> ($2.6T by 2047). <strong>Reimagining Skilling:</strong> <strong>8.7 Cr</strong> NEET youth (15–29). <strong>Data Centre Framework:</strong> 5 pillars. <strong>PLI Impact (12 Nov):</strong> ₹2.40L Cr inv (<strong>76%</strong>), ₹22.66L Cr prod (<strong>64%</strong>), 8.49L jobs (<strong>28%</strong>). <strong>Ayurveda Roadmap</strong> (PwC). <strong>Reimagining Care</strong> (NCC &amp; NPC).</li>
-          <li><strong>Corporate &amp; Summits:</strong> <strong>IDFC FIRST + IIMCIP IGNITE:</strong> ₹2 Cr (16 startups). <strong>HSBC India:</strong> 4-yr financial literacy programme. <strong>TCS + ABB</strong> AI network deal. <strong>Submer Group:</strong> $2B MP semiconductor. <strong>FDI E-Commerce:</strong> inventory model allowed for <strong>exports</strong>. <strong>16th BRICS NSA</strong> (New Delhi, Ajit Doval); <strong>NSO</strong> (Lucknow); <strong>ACWG</strong> (Hyderabad); <strong>CWG</strong> (Bhopal); <strong>BRICS CCI</strong> (Dr. Eluri Sreedhar).</li>
+          <li><strong>Gramodyam (13 July 2026):</strong> Rural entrepreneurship programme targeting ~4,000 entrepreneurs in 3 years.</li>
+          <li><strong>RSVC-AMRIT (15 Aug 2026):</strong> Digital backbone for 8 RuTAGe Smart Village Centres (RSVCs), built with the <strong>Office of the Principal Scientific Adviser (OPSA)</strong> and NABFOUNDATION.</li>
+          <li><strong>MAHAPREIT MoU (27 July 2026):</strong> For green, climate-resilient rural infrastructure.</li>
+          <li><strong>NaBFID MoU (Aug 2026):</strong> Financing rural infrastructure &amp; Public-Private Partnership (PPP) projects.</li>
+          <li><strong>IMD MoU (Sept 2026):</strong> Integrating weather data into the <strong>DiCRA (Data in Climate Resilient Agriculture)</strong> platform.</li>
+          <li><strong>DAY-NRLM Single Nodal Agency (25 Nov 2026):</strong> Agreement with Dept of Rural Development (DoRD) for Interest Subvention to women SHGs &amp; WEAF.</li>
         </ul>
-      </div>
-    </div>
+      </li>
+    </ul>
+
+    <h3>6.2 ADB &amp; JBIC Loans, NITI Aayog Reports &amp; BRICS Summits</h3>
+    <ul class="clean-list">
+      <li><strong>ADB (Asian Development Bank) 2026 India Loans &amp; Mandates:</strong>
+        <ul>
+          <li><strong>North East Bamboo Industry (June 2026):</strong> USD 42.2 million under Small Expenditure Financing Facility (SEFF) across Manipur, Meghalaya, Mizoram, Nagaland, Tripura.</li>
+          <li><strong>Karnataka Schools:</strong> USD 182.89 million (500 school clusters) + ₹1,750 crore (KPS LKG–12 campus upgradation).</li>
+          <li><strong>Chennai Urban Water &amp; Sanitation (Aug 2026):</strong> USD 230 million (India's 1st city-wide Ring-Main Water Distribution System).</li>
+          <li><strong>Urban Reform Agenda:</strong> USD 1 billion loan supporting the Urban Challenge Fund (UCF) + USD 3 million technical assistance.</li>
+          <li><strong>Madhya Pradesh TAS (Transaction Advisory Services, 7 Sept 2026):</strong> ADB's 1st TAS mandate in India, targeting USD 1 billion in renewable energy PPPs (Shajapur solar + BESS).</li>
+          <li><strong>Puducherry PIULIP (Oct 2026):</strong> USD 139.55 million for Puducherry Integrated Urban Livability Improvement Project (ADB's 1st project in the UT).</li>
+          <li><strong>Mizoram MUHCS (Nov 2026):</strong> USD 21.6 million 1st tranche of USD 108 million loan for Mizoram Universal Healthcare Scheme.</li>
+          <li><strong>AM Green Ammonia Project, Kakinada:</strong> First investment under the ADB–Japan <strong>ACCEL</strong> initiative, financed via <strong>LEAP 2</strong> (JICA-funded).</li>
+        </ul>
+      </li>
+      <li><strong>POWERGRID + JBIC (Japan Bank for International Cooperation) Green Loan:</strong> Secured a <strong>JPY 80 Billion</strong> Green Loan for the Khavda–Nagpur HVDC (High Voltage Direct Current) renewable transmission project.</li>
+      <li><strong>World Bank Group First Digital Strategy (Oct 2026):</strong> Aims to benefit <strong>1 billion people by 2030</strong>.</li>
+      <li><strong>NITI Aayog 2026 Reports:</strong>
+        <ul>
+          <li><strong>Investment Friendliness Index (IFI) 2026:</strong> #1 <strong>Gujarat</strong> (56.6), #2 Maharashtra (53.7), #3 Tamil Nadu (53.3).</li>
+          <li><strong>Bioeconomy Powerhouse by 2035:</strong> Targets <strong>USD 691 billion by 2035</strong> and USD 2.6 trillion by 2047 (30 million jobs).</li>
+          <li><strong>Reimagining Skilling for Viksit Bharat@2047 (Aug 2026):</strong> Estimates <strong>8.7 crore</strong> youth (aged 15–29) are NEET (Not in Education, Employment and Training).</li>
+          <li><strong>Data Centre Evaluation Framework (Oct 2026):</strong> Recommends <strong>5 pillars</strong> (Power/Energy, Water/Cooling, Siting/Environment, Economic Value, Policy/Governance).</li>
+          <li><strong>PLI (Production Linked Incentive) Impact Assessment (12 Nov 2026, till March 2026):</strong> Attracted <strong>₹2,40,138 crore</strong> investment (<strong>76%</strong> of target), <strong>₹22,66,412 crore</strong> production/sales (<strong>64%</strong>), and <strong>8,49,069 jobs</strong> (<strong>28%</strong>).</li>
+          <li><strong>Strategic Roadmap for Making Ayurveda Global (July 2026):</strong> Released with PwC under Viksit Bharat@2047.</li>
+          <li><strong>Reimagining Care (Aug 2026):</strong> Recommends a <strong>National Caregiver Council (NCC)</strong> and <strong>National Policy on Caregiving (NPC)</strong>.</li>
+        </ul>
+      </li>
+      <li><strong>Corporate Deals &amp; Global Summits:</strong>
+        <ul>
+          <li><strong>IDFC FIRST Bank + IIM Calcutta Innovation Park (Aug 2026):</strong> Launched <em>IGNITE</em> sustainability startup programme (₹2 Cr total support, ₹1.36 Cr grants for 16 startups).</li>
+          <li><strong>HSBC India (Oct 2026):</strong> Announced a 4-year financial literacy programme.</li>
+          <li><strong>TCS (Tata Consultancy Services) + ABB (July 2026):</strong> Multi-year AI-powered global network operations agreement.</li>
+          <li><strong>Submer Group (Spain, July 2026):</strong> USD 2 billion semiconductor wafer/ATMP investment in <strong>Madhya Pradesh</strong>.</li>
+          <li><strong>FDI E-Commerce Rule Relaxation:</strong> Foreign-funded e-commerce companies allowed to run an inventory-based model exclusively for <strong>export of goods manufactured or produced in India</strong>.</li>
+          <li><strong>India's BRICS Presidency 2026 Meetings:</strong> 16th BRICS National Security Advisers (NSA) Meeting in New Delhi (Ajit Doval; theme: <em>"Non-Traditional Security Challenges Confronting the World Today"</em>); BRICS Heads of National Statistical Offices (NSOs) in <strong>Lucknow</strong>; 2nd BRICS Anti-Corruption Working Group (ACWG) in <strong>Hyderabad</strong>; BRICS Culture Working Group (CWG) in <strong>Bhopal</strong>.</li>
+        </ul>
+      </li>
+    </ul>
   </section>
 
   <!-- CH 7 -->
@@ -473,7 +636,7 @@
     <h2>Ch 7: Complete 118-Question Practice Bank <span class="badge badge-prac">All Video MCQs</span></h2>
     <div class="start-box">
       <strong>Active Recall (118 MCQs)</strong>
-      Covers every unique MCQ from the 87-minute video, with verified answers.
+      Click any question to verify the exact answer and explanation from the video.
     </div>
     <details><summary>1. 64th RBI MPC (Dec 2026): Repo Rate, SDF, MSF, FY27 GDP &amp; CPI?</summary><strong>Repo 6.00% (+50 bps), SDF 5.75%, MSF/Bank Rate 6.25%, GDP 7.5%, CPI 5.3%.</strong></details>
     <details><summary>2. Theme of 16th BRICS NSA Meeting (June 2026, New Delhi)?</summary><strong>Non-Traditional Security Challenges Confronting the World Today.</strong></details>
@@ -514,7 +677,7 @@
     <details><summary>37. MD &amp; CEO of South Indian Bank from 1 Oct 2026 (succeeding P. R. Seshadri)?</summary><strong>Mahesh Muralidhar Pai.</strong></details>
     <details><summary>38. Brand Ambassador of InsuranceDekho ("Khul Kar Khelo")?</summary><strong>Sourav Ganguly.</strong></details>
     <details><summary>39. Aviva Plc bought remaining 26% in Aviva India from which JV partner for 100% ownership?</summary><strong>Dabur Invest Corp. (DIC).</strong></details>
-    <details><summary>40. IMF WEO July 2026 FY27 GDP forecast for India?</summary><strong>6.4%</strong> (FY28: 6.7%).</details>
+    <details><summary>40. IMF WEO July 2026 FY27 GDP forecast for India?</summary><strong>6.4%</strong> (raised to 7.0% in Oct 2026).</details>
     <details><summary>41. Under 30 June 2026 MSME notification, all operating CPSEs must settle MSME invoices via?</summary><strong>RBI-authorised TReDS platforms</strong> (threshold ₹250 Cr).</details>
     <details><summary>42. Which RBI survey assesses households' future inflation expectations (19 cities)?</summary><strong>Inflation Expectations Survey of Households (IESH).</strong></details>
     <details><summary>43. World Bank approved USD 890M in July 2026 for which scheme?</summary><strong>PM Surya Ghar: Muft Bijli Yojana.</strong></details>
