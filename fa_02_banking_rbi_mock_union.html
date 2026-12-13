@@ -61,14 +61,15 @@
     --shadow: 0 1px 3px rgba(0,0,0,0.4);
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
     background: var(--bg);
     color: var(--text);
     line-height: 1.65;
-    font-size: 15.5px;
+    font-size: 15px;
+    overflow-x: clip;
   }
   .sticky-nav {
     position: sticky;
@@ -77,215 +78,162 @@
     background: var(--surface);
     border-bottom: 1px solid var(--border);
     box-shadow: var(--shadow);
+    padding: 8px 16px;
   }
   .nav-inner {
     max-width: 1140px;
     margin: 0 auto;
-    padding: 10px 20px;
     display: flex;
     align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 8px;
   }
-  .brand {
-    font-weight: 700;
-    font-size: 16px;
-    color: var(--accent);
-    margin-right: 8px;
-    white-space: nowrap;
-  }
-  .nav-links {
+  .chips {
     display: flex;
     gap: 6px;
-    flex-wrap: wrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     flex: 1;
+    padding: 2px 0;
   }
-  .nav-links a {
-    font-size: 12.5px;
-    padding: 4px 10px;
-    border-radius: 999px;
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    white-space: nowrap;
     text-decoration: none;
-    color: var(--muted);
+    color: var(--text);
     background: var(--surface-2);
     border: 1px solid var(--border);
-    transition: all 0.15s;
-    white-space: nowrap;
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12.5px;
+    font-weight: 500;
   }
-  .nav-links a:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
   .theme-btn {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main { max-width: 1140px; margin: 0 auto; padding: 20px 18px 60px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 22px; }
+  header.hero p { margin: 0; color: var(--muted); font-size: 14px; }
+  .search-box {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
     border: 1px solid var(--border);
     background: var(--surface-2);
     color: var(--text);
-    padding: 6px 12px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 600;
-    white-space: nowrap;
-  }
-  main {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 24px 20px 64px;
-  }
-  header.hero {
-    background: linear-gradient(135deg, var(--accent-soft), var(--surface));
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px;
-    margin-bottom: 24px;
-    box-shadow: var(--shadow);
-  }
-  .hero-badge {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--accent);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 4px 10px;
-    border-radius: 999px;
-    margin-bottom: 10px;
-  }
-  header.hero h1 {
-    margin: 0 0 8px;
-    font-size: 28px;
-    line-height: 1.25;
-  }
-  header.hero p {
-    margin: 0;
-    color: var(--muted);
-    font-size: 15px;
+    font-size: 14px;
   }
   .stats-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    gap: 12px;
-    margin-top: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
   }
-  .stat-card {
-    background: var(--surface);
+  .stat {
+    background: var(--surface-2);
     border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 12px 14px;
+    border-radius: 8px;
+    padding: 9px 12px;
   }
-  .stat-val {
-    font-size: 20px;
-    font-weight: 800;
-    color: var(--accent);
-  }
-  .stat-lbl {
-    font-size: 12px;
-    color: var(--muted);
-  }
+  .stat .val { font-size: 18px; font-weight: 700; display: block; color: var(--accent); }
+  .stat .lbl { font-size: 12px; color: var(--muted); }
   section.card {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 26px 28px;
-    margin-bottom: 22px;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
     box-shadow: var(--shadow);
-    scroll-margin-top: 72px;
   }
   section.card h2 {
-    margin: 0 0 14px;
-    font-size: 21px;
-    border-bottom: 2px solid var(--accent-soft);
-    padding-bottom: 8px;
+    margin: 0 0 10px;
+    font-size: 18px;
     display: flex;
-    align-items: center;
-    gap: 10px;
     flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
   }
-  section.card h3 {
-    margin: 20px 0 10px;
-    font-size: 16.5px;
-    color: var(--accent);
-  }
+  section.card h3 { margin: 18px 0 8px; font-size: 15.5px; color: var(--accent); }
   p { margin: 0 0 10px; }
-  ul, ol {
-    margin: 6px 0 14px;
-    padding-left: 22px;
-  }
-  li { margin-bottom: 7px; }
-  .pill {
+  ul, ol { margin: 6px 0 12px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .pill, .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
     font-size: 11.5px;
     font-weight: 700;
-    padding: 2px 9px;
-    border-radius: 999px;
-    background: var(--accent-soft);
-    color: var(--accent);
     border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
   }
+  .badge-exam { background: var(--green-bg); color: var(--green-text); border-color: var(--green-border); }
+  .hidden-card { display: none; }
   .callout {
     border-left: 4px solid var(--accent);
     background: var(--accent-soft);
-    padding: 12px 16px;
-    border-radius: 8px;
-    margin: 14px 0;
-    font-size: 14.5px;
+    padding: 11px 14px;
+    border-radius: 6px;
+    margin: 10px 0 14px;
+    font-size: 14px;
   }
   .trap-box {
     border-left: 4px solid var(--trap-border);
     background: var(--trap-bg);
     color: var(--trap-text);
-    padding: 12px 16px;
-    border-radius: 8px;
+    padding: 11px 14px;
+    border-radius: 6px;
     margin: 14px 0;
-    font-size: 14.5px;
+    font-size: 13.8px;
   }
   .table-wrap {
-    overflow-x: auto;
-    margin: 14px 0;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-  }
-  table {
     width: 100%;
-    border-collapse: collapse;
-    font-size: 14px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 10px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
   }
-  th, td {
-    padding: 9px 12px;
-    text-align: left;
-    border-bottom: 1px solid var(--border);
-  }
-  th {
-    background: var(--surface-2);
-    font-weight: 700;
-    color: var(--text);
-  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 480px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
   tr:last-child td { border-bottom: none; }
   details.mcq {
-    background: var(--surface-2);
     border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 12px 16px;
-    margin-bottom: 12px;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 7px;
+    background: var(--surface-2);
   }
-  details.mcq summary {
-    cursor: pointer;
-    font-weight: 600;
-    font-size: 15px;
-    list-style: none;
-  }
-  details.mcq summary::-webkit-details-marker { display: none; }
+  details.mcq summary { cursor: pointer; font-weight: 600; font-size: 13.8px; }
+  details.mcq[open] summary { margin-bottom: 6px; color: var(--accent); }
   .mcq-opts {
     margin: 8px 0 6px;
     padding-left: 18px;
-    font-size: 14px;
+    font-size: 13.5px;
     color: var(--muted);
   }
   .mcq-ans {
-    margin-top: 10px;
-    padding-top: 10px;
+    margin-top: 8px;
+    padding-top: 8px;
     border-top: 1px dashed var(--border);
-    font-size: 14.5px;
+    font-size: 13.8px;
   }
   .ans-tag {
     display: inline-block;
@@ -293,55 +241,41 @@
     color: var(--green-text);
     border: 1px solid var(--green-border);
     font-weight: 700;
-    padding: 2px 9px;
+    padding: 2px 8px;
     border-radius: 6px;
     margin-bottom: 6px;
-  }
-  .back-top {
-    display: inline-block;
-    margin-top: 10px;
-    font-size: 13px;
-    color: var(--accent);
-    text-decoration: none;
-    font-weight: 600;
-  }
-  @media (max-width: 700px) {
-    section.card { padding: 18px 16px; }
-    header.hero { padding: 20px 18px; }
-    header.hero h1 { font-size: 22px; }
   }
 </style>
 </head>
 <body data-sidebar-pad="flush">
-<nav class="sticky-nav" aria-label="Section navigation">
+<nav class="sticky-nav" aria-label="Chapter Navigation">
   <div class="nav-inner">
-    <span class="brand">FA 02 · Union Guide</span>
-    <div class="nav-links">
-      <a href="#s1">1. MPC &amp; GDP</a>
-      <a href="#s2">2. PSL &amp; LBS</a>
-      <a href="#s3">3. KCC &amp; NABARD</a>
-      <a href="#s4">4. IRAC &amp; Wilful Default</a>
-      <a href="#s5">5. KYC, IOS &amp; DICGC</a>
-      <a href="#s6">6. History, Acts &amp; Banks</a>
-      <a href="#s7">7. Payments, Markets &amp; NRI</a>
-      <a href="#s8">8. Schemes &amp; MSME</a>
-      <a href="#s9">9. MCQ Bank</a>
+    <div class="chips">
+      <a class="chip" href="#s1">1. MPC &amp; GDP</a>
+      <a class="chip" href="#s2">2. PSL &amp; LBS</a>
+      <a class="chip" href="#s3">3. KCC &amp; NABARD</a>
+      <a class="chip" href="#s4">4. IRAC &amp; Wilful Default</a>
+      <a class="chip" href="#s5">5. KYC, IOS &amp; DICGC</a>
+      <a class="chip" href="#s6">6. History, Acts &amp; Banks</a>
+      <a class="chip" href="#s7">7. Payments, Markets &amp; NRI</a>
+      <a class="chip" href="#s8">8. Schemes &amp; MSME</a>
+      <a class="chip" href="#s9">9. MCQ Bank</a>
     </div>
     <button class="theme-btn" id="themeToggle" type="button">Theme</button>
   </div>
 </nav>
 
-<main id="top">
+<main>
   <header class="hero">
-    <span class="hero-badge">FA 02 · IBPS RRB Scale 2 &amp; 3 (2026) · Set Union</span>
-    <h1>Financial &amp; Banking Awareness: RBI Circulars, Static Banking &amp; Mock Union</h1>
-    <p>Deduplicated set union of three full exam sessions: Financial Awareness FinalShot Mock (40 Qs + Capsule tables), Static Banking Awareness MCQs (Part 1), and RBI Circulars &amp; Master Circulars (60 MCQs). Every abbreviation is expanded in brackets and every point is separated for fast, clean revision.</p>
+    <h1>FA 02: Banking Awareness, RBI Circulars &amp; Mock Union — IBPS RRB Scale 2 &amp; 3</h1>
+    <p>Deduplicated Set Union of 3 Video Sessions • Static Banking + RBI Master Circulars + 2026 Mock (All Abbreviations Expanded)</p>
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-val">3 Videos</div><div class="stat-lbl">Merged into 1 Set Union</div></div>
-      <div class="stat-card"><div class="stat-val">8 Core Units</div><div class="stat-lbl">Current + Static Banking</div></div>
-      <div class="stat-card"><div class="stat-val">49 MCQs</div><div class="stat-lbl">Consolidated Set Union</div></div>
-      <div class="stat-card"><div class="stat-val">2026 Updates</div><div class="stat-lbl">KCC, RB-IOS, KYC, DICGC</div></div>
+      <div class="stat"><span class="val">3 Videos</span><span class="lbl">Merged Set Union</span></div>
+      <div class="stat"><span class="val">8 Units</span><span class="lbl">Current + Static FA</span></div>
+      <div class="stat"><span class="val">49 MCQs</span><span class="lbl">Consolidated Bank</span></div>
+      <div class="stat"><span class="val">2026 Norms</span><span class="lbl">KCC, RB-IOS, KYC, DICGC</span></div>
     </div>
+    <input class="search-box" id="quickSearch" type="search" placeholder="Instant filter chapters (e.g. KCC, PSL, RB-IOS, DICGC, NABARD, RIDF, MSME, PMJDY, NEFT, Wilful Default)...">
   </header>
 
   <!-- SECTION 1 -->
@@ -396,7 +330,6 @@
       <li><strong>Reserve Bank of India (RBI) (December 2026):</strong> Revised FY27 real GDP growth forecast upward by 40 bps from 7.1% (October 2026) to 7.5% (earlier 6.7%).</li>
       <li><strong>International Monetary Fund (IMF) World Economic Outlook (WEO) (October 2026):</strong> Revised India's FY27 GDP growth forecast from 6.4% to 7.0%, and global 2026 growth from 3.0% to 3.1%.</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 2 -->
@@ -442,7 +375,6 @@
       <li><strong>Officer-Organisation Pairings:</strong> Lead District Manager (LDM) belongs to the Lead Bank; District Development Manager (DDM) belongs to National Bank for Agriculture and Rural Development (NABARD); Lead District Officer (LDO) belongs to the Reserve Bank of India (RBI).</li>
       <li><strong>Credit-Deposit (CD) Ratio Benchmark:</strong> Banks should achieve a 60% CD ratio for their rural and semi-urban branches taken together on an all-India basis (not per individual branch or district).</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 3 -->
@@ -479,7 +411,6 @@
       <li><strong>Other NABARD Funds:</strong> NABARD Infrastructure Development Assistance (NIDA); Micro Irrigation Fund (MIF) initial corpus ₹5,000 crore; Long Term Irrigation Fund (LTIF) initial corpus ₹20,000 crore.</li>
       <li><strong>Regional Rural Banks (RRBs) Ownership &amp; FY26 Results:</strong> Shareholding 50% Central Government : 35% Sponsor Bank : 15% State Government. As per Ministry of Finance release (25 August 2026), 28 RRBs (22,273 branches across 26 States and 3 UTs) posted FY26 consolidated net profit of ₹10,176 crore (up from ₹6,820 crore), total business &gt; ₹13.5 lakh crore, Gross Non-Performing Assets (GNPA) 5.3%, Net NPA (NNPA) 2.1%, and Credit-Deposit ratio 75.2% (NABARD provisional profit figure differs slightly at ₹10,250 crore).</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 4 -->
@@ -514,7 +445,6 @@
       <li><strong>Two-Stage Process:</strong> Identification Committee issues show-cause notice (21 days allowed for written submissions); Review Committee considers the proposal and representation before final classification.</li>
       <li><strong>RBI Draft Proposal (2 December 2026):</strong> Proposes raising the threshold from ₹25 lakh to ₹50 lakh (proposed effective date 1 April 2027) and moving to single-stage identification by a Designated Competent Authority (comments invited till 28 December 2026).</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 5 -->
@@ -561,7 +491,6 @@
       <li><strong>Risk-Based Premium Framework (Effective 1 April 2026, Section 15(1) DICGC Act, 1961):</strong> Annual premium per ₹100 of assessable deposits — Category A: 8 paise, Category B: 10 paise, Category C: 11 paise, Category D: 12 paise. Maximum risk-model incentive 33.33%; vintage incentive 25%; reviewed at least every 3 years.</li>
       <li><strong>Depositor Education and Awareness Fund (DEAF):</strong> Introduced in 2014 under Section 26A of the Banking Regulation Act, 1949 (effective 24 May 2014); headed by an RBI Deputy Governor (6-member committee). Accounts inoperative for &gt; 2 years become inoperative; deposits unclaimed for 10 years must be transferred to DEAF via e-Kuber by the last working day of the subsequent month.</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
   <!-- SECTION 6 -->
   <section class="card" id="s6">
@@ -596,7 +525,6 @@
       <li><strong>Fixed Deposit (FD) &amp; Interest Rules:</strong> FD tenure 7 days (minimum) to 10 years (maximum). Bank staff additional interest up to 1% at bank discretion (retired resident senior-citizen staff may get both benefits); Non-Resident External (NRE) and Non-Resident Ordinary (NRO) deposits and Hindu Undivided Families (HUFs) are NOT eligible for staff/senior-citizen additional interest.</li>
       <li><strong>Other Statutory Milestones:</strong> Government of India Act, 1935 (basis of Indian Constitution); 1991 LPG Reforms (Liberalisation, Privatisation, Globalisation); SEBI established 1988 and statutory via SEBI Act, 1992; NHB established 1988 under NHB Act, 1987; PFRDA regulates pensions; APEDA functions under Ministry of Commerce &amp; Industry; India's Financial Year runs 1 April to 31 March.</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 7 -->
@@ -632,7 +560,6 @@
       <li><strong>Money Transfer Service Scheme (MTSS):</strong> Inward personal remittances only under Foreign Exchange Management Act (FEMA), 1999; max 30 remittances per beneficiary per calendar year; max USD 2,500 per remittance; cash payout max ₹50,000.</li>
       <li><strong>Banking &amp; Tax Identifiers:</strong> Indian Financial System Code (IFSC) = 11 alphanumeric characters (first 4 bank, 5th is '0', last 6 branch); Magnetic Ink Character Recognition (MICR) = 9 digits on cheques; Permanent Account Number (PAN) = 10 alphanumeric characters (issued by CBDT); Aadhaar = 12 digits (UIDAI); GST E-Way Bill mandatory for goods in transit exceeding ₹50,000.</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 8 -->
@@ -677,7 +604,6 @@
       <li><strong>National Pension System (NPS) &amp; NPS Vatsalya:</strong> Tier I (initial ₹500, subsequent ₹500, annual min ₹1,000); Tier II (initial ₹1,000, subsequent ₹250, no annual min, active Tier I needed). NPS Vatsalya (18 Sep 2024, minors &lt; 18, min ₹250/yr, 25% partial withdrawal after 3 yrs); PFRDA Children's Financial Security Week 2026 (12–20 Nov 2026) theme: "Secure Their Future. Empower Their Dreams".</li>
       <li><strong>EPFO Wage Ceiling Revision (Effective 17 September 2026):</strong> Monthly wage ceiling raised from ₹15,000 to ₹25,000 (adding 51 lakh employees); Employees' Deposit Linked Insurance (EDLI) cover ₹7 lakh; new EPF, EPS, and EDLI schemes notified 29 June 2026 under Code on Social Security, 2020.</li>
     </ul>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 
   <!-- SECTION 9: COMPLETE DEDUPLICATED PRACTICE MCQ BANK -->
@@ -747,18 +673,9 @@
     <details class="mcq"><summary>Q47. What is the DAY-NRLM Revolving Fund per SHG, DRI interest rate &amp; SC/ST share, and PMFBY commercial crop premium?</summary><ul class="mcq-opts"><li>A. ₹10k–₹15k · 3% &amp; 30% · 2%</li><li>B. ₹20k–₹30k · 4% &amp; 40% · 5%</li><li>C. ₹25k–₹50k · 4% &amp; 50% · 3%</li><li>D. ₹20k–₹30k · 5% &amp; 40% · 1.5%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹20k–₹30k · 4% &amp; 40% · 5%</span><br>Banks must not insist on deposits from SC/ST borrowers under govt-sponsored schemes.</div></details>
     <details class="mcq"><summary>Q48. What are PMJDY 12th anniversary accounts (Aug 2026), PMJJBY/PMSBY premiums, and PM-SYM monthly pension?</summary><ul class="mcq-opts"><li>A. 56.16 cr · ₹330/₹12 · ₹2,000</li><li>B. 59.09 cr · ₹436/₹20 · ₹3,000</li><li>C. 57.85 cr · ₹436/₹20 · ₹5,000</li><li>D. 62.50 cr · ₹500/₹20 · ₹3,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 59.09 cr · ₹436/₹20 · ₹3,000</span><br>PMJDY deposits ₹3.17 lakh crore; RuPay cards 41.29 crore.</div></details>
     <details class="mcq"><summary>Q49. What is the minimum initial contribution for NPS Tier II, PFRDA Children's Week 2026 theme, and EPFO wage ceiling (17 Sep 2026)?</summary><ul class="mcq-opts"><li>A. ₹500 · Save Today · ₹21,000</li><li>B. ₹1,000 · Secure Their Future. Empower Their Dreams · ₹25,000</li><li>C. ₹250 · Financial Freedom · ₹25,000</li><li>D. ₹1,000 · Invest Early · ₹30,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹1,000 · Secure Their Future. Empower Their Dreams · ₹25,000</span><br>EDLI cover ₹7 lakh; NPS Vatsalya min ₹250/yr.</div></details>
-    <a class="back-top" href="#top">&uarr; Back to top</a>
   </section>
 </main>
 
-<script>
-document.getElementById('themeToggle').addEventListener('click', function () {
-  var cur = document.documentElement.getAttribute('data-theme') || 'light';
-  var nxt = cur === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', nxt);
-  try { localStorage.setItem('site_theme', nxt); } catch (e) {}
-});
-</script>
 <script src="study-tools.js" defer></script>
 <script src="quiz-tools.js" defer></script>
 <script src="ai-chat.js" defer></script>
