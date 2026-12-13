@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FA 02: Banking Awareness, RBI Circulars &amp; Mock Union — IBPS RRB Scale 2 &amp; 3</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>(function(){try{var t=localStorage.getItem('site_theme')||localStorage.getItem('fa_theme')||localStorage.getItem('ck_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="study-tools.css">
+<link rel="stylesheet" href="quiz-tools.css">
+<link rel="stylesheet" href="ai-chat.css">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --green-bg: #dcfce7;
+    --green-text: #166534;
+    --green-border: #86efac;
+    --red-bg: #fee2e2;
+    --red-text: #991b1b;
+    --red-border: #fca5a5;
+    --yellow-bg: #fef9c3;
+    --yellow-text: #854d0e;
+    --yellow-border: #fde047;
+    --trap-bg: #fff7ed;
+    --trap-border: #fb923c;
+    --trap-text: #9a3412;
+    --code-bg: #f1f5f9;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #273449;
+    --accent: #2dd4bf;
+    --accent-soft: #0f2928;
+    --green-bg: #064e3b;
+    --green-text: #a7f3d0;
+    --green-border: #059669;
+    --red-bg: #7f1d1d;
+    --red-text: #fecaca;
+    --red-border: #dc2626;
+    --yellow-bg: #713f12;
+    --yellow-text: #fef08a;
+    --yellow-border: #ca8a04;
+    --trap-bg: #431407;
+    --trap-border: #ea580c;
+    --trap-text: #fed7aa;
+    --code-bg: #1e293b;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15.5px;
+  }
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--accent);
+    margin-right: 8px;
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex: 1;
+  }
+  .nav-links a {
+    font-size: 12.5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--muted);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .nav-links a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, var(--accent-soft), var(--surface));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  header.hero h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    line-height: 1.25;
+  }
+  header.hero p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .stat-val {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .stat-lbl {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 72px;
+  }
+  section.card h2 {
+    margin: 0 0 14px;
+    font-size: 21px;
+    border-bottom: 2px solid var(--accent-soft);
+    padding-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  section.card h3 {
+    margin: 20px 0 10px;
+    font-size: 16.5px;
+    color: var(--accent);
+  }
+  p { margin: 0 0 10px; }
+  ul, ol {
+    margin: 6px 0 14px;
+    padding-left: 22px;
+  }
+  li { margin-bottom: 7px; }
+  .pill {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+  .callout {
+    border-left: 4px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 14px 0;
+    font-size: 14.5px;
+  }
+  .trap-box {
+    border-left: 4px solid var(--trap-border);
+    background: var(--trap-bg);
+    color: var(--trap-text);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 14px 0;
+    font-size: 14.5px;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 14px 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th, td {
+    padding: 9px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--text);
+  }
+  tr:last-child td { border-bottom: none; }
+  details.mcq {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+  }
+  details.mcq summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    list-style: none;
+  }
+  details.mcq summary::-webkit-details-marker { display: none; }
+  .mcq-opts {
+    margin: 8px 0 6px;
+    padding-left: 18px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .mcq-ans {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border);
+    font-size: 14.5px;
+  }
+  .ans-tag {
+    display: inline-block;
+    background: var(--green-bg);
+    color: var(--green-text);
+    border: 1px solid var(--green-border);
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+  }
+  .back-top {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  @media (max-width: 700px) {
+    section.card { padding: 18px 16px; }
+    header.hero { padding: 20px 18px; }
+    header.hero h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body data-sidebar-pad="flush">
+<nav class="sticky-nav" aria-label="Section navigation">
+  <div class="nav-inner">
+    <span class="brand">FA 02 · Union Guide</span>
+    <div class="nav-links">
+      <a href="#s1">1. MPC &amp; GDP</a>
+      <a href="#s2">2. PSL &amp; LBS</a>
+      <a href="#s3">3. KCC &amp; NABARD</a>
+      <a href="#s4">4. IRAC &amp; Wilful Default</a>
+      <a href="#s5">5. KYC, IOS &amp; DICGC</a>
+      <a href="#s6">6. History, Acts &amp; Banks</a>
+      <a href="#s7">7. Payments, Markets &amp; NRI</a>
+      <a href="#s8">8. Schemes &amp; MSME</a>
+      <a href="#s9">9. MCQ Bank</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">Theme</button>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <span class="hero-badge">FA 02 · IBPS RRB Scale 2 &amp; 3 (2026) · Set Union</span>
+    <h1>Financial &amp; Banking Awareness: RBI Circulars, Static Banking &amp; Mock Union</h1>
+    <p>Deduplicated set union of three full exam sessions: Financial Awareness FinalShot Mock (40 Qs + Capsule tables), Static Banking Awareness MCQs (Part 1), and RBI Circulars &amp; Master Circulars (60 MCQs). Every abbreviation is expanded in brackets and every point is separated for fast, clean revision.</p>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-val">3 Videos</div><div class="stat-lbl">Merged into 1 Set Union</div></div>
+      <div class="stat-card"><div class="stat-val">8 Core Units</div><div class="stat-lbl">Current + Static Banking</div></div>
+      <div class="stat-card"><div class="stat-val">49 MCQs</div><div class="stat-lbl">Consolidated Set Union</div></div>
+      <div class="stat-card"><div class="stat-val">2026 Updates</div><div class="stat-lbl">KCC, RB-IOS, KYC, DICGC</div></div>
+    </div>
+  </header>
+
+  <!-- SECTION 1 -->
+  <section class="card" id="s1">
+    <h2>1. RBI Monetary Policy, Reserve Ratios &amp; Economic Forecasts <span class="pill">Dec 2026</span></h2>
+    <p>Reserve Bank of India (RBI) conducts monetary policy through the Monetary Policy Committee (MPC), established under Section 45ZB of the Reserve Bank of India (RBI) Act, 1934 via the Finance Act, 2016.</p>
+
+    <h3>64th Monetary Policy Committee (MPC) Meeting (2–4 December 2026)</h3>
+    <ul>
+      <li><strong>Meeting Number &amp; Cycle:</strong> 64th Monetary Policy Committee (MPC) meeting, the fifth of six bi-monthly reviews for Financial Year (FY) 2026–27; minutes are released on the 14th day after the meeting.</li>
+      <li><strong>Committee Composition:</strong> 6 members — 3 from the Reserve Bank of India (RBI) (including the Governor as ex-officio Chairperson with a casting vote) and 3 external members nominated by the Government of India (GoI) for a 4-year term.</li>
+      <li><strong>Quorum &amp; Frequency:</strong> Minimum 4 meetings per year (typically 6 bi-monthly); minimum quorum is 4 members.</li>
+      <li><strong>Policy Stance Retained:</strong> Calibrated Tightening (unchanged from the previous meeting, keeping focus on inflation control).</li>
+      <li><strong>Rate Action:</strong> Policy Repo Rate raised by 50 basis points (bps) — 0.50 percentage points — from 5.50% to 6.00%, lifting the Standing Deposit Facility (SDF) and Marginal Standing Facility (MSF) / Bank Rate equally.</li>
+    </ul>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Liquidity Adjustment Facility (LAF) Instrument</th><th>Previous Rate</th><th>Revised Rate (Dec 2026)</th><th>Role in Corridor</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Standing Deposit Facility (SDF)</td><td>5.25%</td><td>5.75%</td><td>Corridor floor (25 bps below Repo; collateral-free surplus absorption)</td></tr>
+          <tr><td>Policy Repo Rate</td><td>5.50%</td><td>6.00%</td><td>Corridor centre (overnight lending to banks against Government Securities)</td></tr>
+          <tr><td>Marginal Standing Facility (MSF) Rate</td><td>5.75%</td><td>6.25%</td><td>Corridor ceiling (25 bps above Repo; overnight borrowing dipping up to 2% of NDTL)</td></tr>
+          <tr><td>Bank Rate</td><td>5.75%</td><td>6.25%</td><td>Aligned with MSF; reference rate for penal interest on CRR/SLR shortfalls</td></tr>
+          <tr><td>Fixed Reverse Repo Rate</td><td>3.35%</td><td>3.35%</td><td>Legacy absorption window (replaced as corridor floor by SDF in April 2022)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Reserve Ratios &amp; Monetary Policy Instruments</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Reserve Ratio</th><th>Prevailing Rate</th><th>Governing Act &amp; Section</th><th>Where &amp; How Maintained</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cash Reserve Ratio (CRR)</td><td>3.00% of Net Demand and Time Liabilities (NDTL)</td><td>Section 42(1), RBI Act, 1934 (Scheduled Banks); Section 18, Banking Regulation (BR) Act, 1949 (Non-Scheduled)</td><td>Held strictly as cash balances with the RBI (earns no interest)</td></tr>
+          <tr><td>Statutory Liquidity Ratio (SLR)</td><td>18.00% of Net Demand and Time Liabilities (NDTL)</td><td>Section 24, Banking Regulation (BR) Act, 1949</td><td>Maintained by the bank itself in cash, gold, or approved unencumbered securities</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Quantitative Instruments:</strong> Affect total money supply across the economy — Repo Rate, Reverse Repo Rate, Standing Deposit Facility (SDF), Marginal Standing Facility (MSF), Cash Reserve Ratio (CRR), Statutory Liquidity Ratio (SLR), and Open Market Operations (OMO).</li>
+      <li><strong>Expansionary vs. Contractionary Action:</strong> To curb inflation (tighten liquidity), RBI increases CRR or Repo Rate or sells Government Securities (G-Secs); to increase money supply, RBI decreases CRR or Repo Rate or buys Government Securities.</li>
+      <li><strong>Qualitative (Selective) Instruments:</strong> Target credit flow to specific sectors — Credit Rationing (setting maximum credit limits for specific sectors or borrowers), Change in Margin Requirements, Moral Suasion, and Direct Action.</li>
+    </ul>
+
+    <h3>Gross Domestic Product (GDP) Growth Projections (FY27)</h3>
+    <ul>
+      <li><strong>Reserve Bank of India (RBI) (December 2026):</strong> Revised FY27 real GDP growth forecast upward by 40 bps from 7.1% (October 2026) to 7.5% (earlier 6.7%).</li>
+      <li><strong>International Monetary Fund (IMF) World Economic Outlook (WEO) (October 2026):</strong> Revised India's FY27 GDP growth forecast from 6.4% to 7.0%, and global 2026 growth from 3.0% to 3.1%.</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="card" id="s2">
+    <h2>2. Priority Sector Lending (PSL) &amp; Lead Bank Scheme <span class="pill">Master Directions</span></h2>
+    <p>Priority Sector Lending (PSL) ensures institutional credit reaches employment-intensive and underserved sectors across eight defined categories: Agriculture, Micro, Small and Medium Enterprises (MSME), Export Credit, Education, Housing, Social Infrastructure, Renewable Energy, and Others. Defence Loans are NOT covered under PSL.</p>
+
+    <h3>Overall Targets &amp; Sub-Targets</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Bank Category</th><th>Overall PSL Target</th><th>Agriculture Target</th><th>Weaker Sections Sub-Target</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Domestic Scheduled Commercial Banks (SCBs) &amp; Foreign Banks (&ge; 20 branches)</td><td>40% of Adjusted Net Bank Credit (ANBC) or Credit Equivalent of Off-Balance Sheet Exposures (CEOBSE), whichever is higher</td><td>18% of ANBC / CEOBSE</td><td>12% of ANBC / CEOBSE</td></tr>
+          <tr><td>Regional Rural Banks (RRBs)</td><td>75% of ANBC or CEOBSE, whichever is higher</td><td>18% of ANBC / CEOBSE</td><td>15% of ANBC / CEOBSE</td></tr>
+          <tr><td>Small Finance Banks (SFBs)</td><td>75% of ANBC or CEOBSE, whichever is higher</td><td>18% of ANBC / CEOBSE</td><td>12% of ANBC / CEOBSE</td></tr>
+          <tr><td>Urban Co-operative Banks (UCBs)</td><td>Phased PSL target</td><td>—</td><td>12% of ANBC / CEOBSE</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Weaker Sections Rule:</strong> Weaker Sections is NOT a ninth independent category; a loan must first qualify under one of the 8 PSL categories before being counted toward the weaker-sections sub-target.</li>
+      <li><strong>Farmer Landholding Definitions:</strong> Marginal Farmer = up to 1 hectare (approx. 2.47 acres); Small Farmer = more than 1 hectare and up to 2 hectares.</li>
+      <li><strong>Priority Sector Lending Certificates (PSLCs):</strong> Every PSLC expires on 31 March of the financial year, irrespective of its purchase date.</li>
+    </ul>
+
+    <h3>Category-Wise PSL Loan Ceilings</h3>
+    <ul>
+      <li><strong>Produce Marketing / Warehouse Receipt Loans (up to 12 months):</strong> Individual farmers up to ₹90 lakh against Negotiable Warehouse Receipts (NWRs) or Electronic Negotiable Warehouse Receipts (e-NWRs) (raised from ₹75 lakh), and up to ₹60 lakh against other warehouse receipts.</li>
+      <li><strong>Corporate Farmers / Farmer Producer Organisations (FPOs) / Farmer Producer Companies (FPCs):</strong> Up to ₹4 crore against NWR/e-NWR and ₹2.5 crore against other warehouse receipts (up to 12 months).</li>
+      <li><strong>Housing Loans (Centres with population &ge; 50 lakh):</strong> Maximum loan ₹50 lakh and maximum dwelling cost ₹63 lakh for PSL eligibility.</li>
+      <li><strong>Social Infrastructure:</strong> Up to ₹12 crore per borrower for building healthcare facilities in Tier II to Tier VI centres (distinct from the ₹8 crore cap for other specified social infrastructure like schools and drinking water).</li>
+      <li><strong>Renewable Energy:</strong> Up to ₹10 lakh for an individual household installation.</li>
+      <li><strong>Education Loans:</strong> Up to ₹10 lakh for studies in India and up to ₹20 lakh for studies abroad (loans above these limits fall outside standard PSL caps, whereas eligible Startups qualify under PSL).</li>
+    </ul>
+
+    <h3>Lead Bank Scheme (Introduced 1969)</h3>
+    <ul>
+      <li><strong>Origin &amp; Objective:</strong> Introduced in 1969 after nationalisation of 14 major commercial banks; designates one Lead Bank per district to coordinate credit planning and financial inclusion.</li>
+      <li><strong>District Consultative Committee (DCC) &amp; District Level Review Committee (DLRC):</strong> Both are chaired by the District Collector / District Magistrate.</li>
+      <li><strong>Block Level Bankers' Committee (BLBC):</strong> Chaired by the Lead District Manager (LDM).</li>
+      <li><strong>Officer-Organisation Pairings:</strong> Lead District Manager (LDM) belongs to the Lead Bank; District Development Manager (DDM) belongs to National Bank for Agriculture and Rural Development (NABARD); Lead District Officer (LDO) belongs to the Reserve Bank of India (RBI).</li>
+      <li><strong>Credit-Deposit (CD) Ratio Benchmark:</strong> Banks should achieve a 60% CD ratio for their rural and semi-urban branches taken together on an all-India basis (not per individual branch or district).</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="card" id="s3">
+    <h2>3. KCC Final 2026 Framework, NABARD &amp; Rural/Agri Credit <span class="pill">RRB Core</span></h2>
+
+    <h3>Kisan Credit Card (KCC) Final Directions, 2026 (RRBs)</h3>
+    <ul>
+      <li><strong>Issue &amp; Effective Date:</strong> Final RRB Kisan Credit Card (KCC) Scheme Directions, 2026 issued on 19 June 2026, applicable to newly sanctioned KCC loans from 1 January 2027 (earlier loans retain extant 5-year rules until maturity/next renewal).</li>
+      <li><strong>Extended Composite Tenure:</strong> Extended from 5 years to 6 years.</li>
+      <li><strong>Crop Season Definition:</strong> Short-duration crop season = 12 months; long-duration crop season = 18 months.</li>
+      <li><strong>Composite Maximum Permissible Limit (CMPL):</strong> Combines short-term working capital and investment credit for agriculture and allied activities.</li>
+      <li><strong>Crop-Cultivation Drawing Limit Components (All 4 Included):</strong> (1) Notified crop Scale of Finance (SoF) &times; cultivated area, (2) +10% of base for post-harvest and household consumption, (3) +20% of base for farm maintenance and technology-related working capital, and (4) insurance premium, if any.</li>
+      <li><strong>Scale of Finance (SoF) Fallback Rule:</strong> Finalised at district level by the District Level Technical Committee (DLTC); if the seasonal SoF is NOT notified, the RRB must consider a 10% notional increase over the previous season's SoF (if notified but unrevised, apply existing SoF).</li>
+      <li><strong>Collateral &amp; Margin Waiver:</strong> Mandatory waiver of secondary collateral and margin requirements up to ₹2 lakh per borrower (covering allied activities too; voluntary gold/silver pledge allowed only with explicit borrower declaration). Discretionary collateral waiver up to ₹3 lakh permitted for hypothecation of crops/stock with tie-up recovery arrangements.</li>
+      <li><strong>Insurance &amp; Flexi KCC:</strong> Borrower's explicit consent is mandatory before debiting insurance premium to a KCC account; Flexi KCC limit ranges from ₹10,000 to ₹50,000.</li>
+      <li><strong>Origin &amp; Legacy Context:</strong> Introduced in 1998 on the recommendation of the R. V. Gupta Committee (do not confuse with B. Sivaraman / CRAFICARD for NABARD); extended to fisheries and animal husbandry in Budget 2018–19.</li>
+    </ul>
+
+    <h3>Modified Interest Subvention Scheme (MISS) &amp; PM-KISAN</h3>
+    <ul>
+      <li><strong>Modified Interest Subvention Scheme (MISS) Rates:</strong> Short-term crop loans at concessional 7% per annum; Prompt Repayment Incentive (PRI) of 3% lowers the effective rate to 4% per annum; interest subvention to established lenders is 1.5%.</li>
+      <li><strong>Enhanced MISS Ceiling:</strong> Budget 2025–26 enhanced the MISS loan ceiling to ₹5 lakh.</li>
+      <li><strong>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN):</strong> Central Sector Scheme (100% Government of India funded) under Ministry of Agriculture &amp; Farmers Welfare; formally launched in February 2019 (effective 1 December 2018).</li>
+      <li><strong>PM-KISAN Benefit &amp; Exclusions:</strong> ₹6,000 per year per eligible landholding farmer family (husband, wife, minor children) paid in 3 equal ₹2,000 instalments via Direct Benefit Transfer (DBT). Institutional landholders, income taxpayers, and serving/retired government employees are excluded.</li>
+      <li><strong>Joint Liability Groups (JLGs) &amp; SHGs:</strong> NABARD's conventional JLG model comprises 4 to 10 farmers (enabling tenant farmers and sharecroppers to borrow with joint liability); Self-Help Group (SHG)–Bank Linkage Programme pilot launched in 1992.</li>
+    </ul>
+
+    <h3>NABARD, RIDF, AgriSURE &amp; RRB FY26 Performance</h3>
+    <ul>
+      <li><strong>National Bank for Agriculture and Rural Development (NABARD):</strong> Established 12 July 1982 under the NABARD Act, 1981 on recommendation of the B. Sivaraman Committee (Committee to Review Arrangements for Institutional Credit for Agriculture and Rural Development — CRAFICARD); HQ Mumbai; 100% GoI owned; authorised capital ₹30,000 crore; statutory supervisor of RRBs and rural cooperative banks.</li>
+      <li><strong>Rural Infrastructure Development Fund (RIDF):</strong> Set up in 1995–96 (initial corpus ₹2,000 crore) funded by banks' PSL shortfalls; Tranche XXXI (FY26) allocation ₹35,000 crore (FY26 sanctions ₹34,314 crore); cumulative sanctions March 2026 ₹6.3 lakh crore (disbursements ₹5.3 lakh crore; ~8 lakh projects). Sector shares: Agriculture 43%, Rural Connectivity 36%, Social Sector 21%.</li>
+      <li><strong>AgriSURE (Agri Fund for Start-Ups and Rural Enterprises):</strong> Launched 2024 as a Category II Alternative Investment Fund (AIF) with ₹750 crore corpus (GoI ₹250 crore, NABARD ₹250 crore, others ₹250 crore), managed by NABVENTURES Limited.</li>
+      <li><strong>Other NABARD Funds:</strong> NABARD Infrastructure Development Assistance (NIDA); Micro Irrigation Fund (MIF) initial corpus ₹5,000 crore; Long Term Irrigation Fund (LTIF) initial corpus ₹20,000 crore.</li>
+      <li><strong>Regional Rural Banks (RRBs) Ownership &amp; FY26 Results:</strong> Shareholding 50% Central Government : 35% Sponsor Bank : 15% State Government. As per Ministry of Finance release (25 August 2026), 28 RRBs (22,273 branches across 26 States and 3 UTs) posted FY26 consolidated net profit of ₹10,176 crore (up from ₹6,820 crore), total business &gt; ₹13.5 lakh crore, Gross Non-Performing Assets (GNPA) 5.3%, Net NPA (NNPA) 2.1%, and Credit-Deposit ratio 75.2% (NABARD provisional profit figure differs slightly at ₹10,250 crore).</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section class="card" id="s4">
+    <h2>4. IRAC, Provisioning, Stressed Assets &amp; Wilful Default <span class="pill">Asset Quality</span></h2>
+    <p>Income Recognition and Asset Classification (IRAC) norms (first implemented by RBI in 1992 on Narasimham Committee recommendations) govern how banks classify Non-Performing Assets (NPAs) and build provisions.</p>
+
+    <h3>Asset Classification &amp; NPA Triggers</h3>
+    <ul>
+      <li><strong>Standard Asset:</strong> Repayments are regular with no default risk.</li>
+      <li><strong>Stressed Assets:</strong> Broad category combining Non-Performing Assets (NPAs) and Restructured Loans.</li>
+      <li><strong>90-Day Overdue Rule (Term Loans):</strong> Classified as NPA when interest and/or principal instalment remains overdue for more than 90 days.</li>
+      <li><strong>Crop Advance NPA Rule:</strong> Short-duration crops become NPA if overdue for 2 crop seasons; long-duration crops become NPA if overdue for 1 crop season (measured from harvest).</li>
+      <li><strong>Cash Credit (CC) / Overdraft (OD) Out-of-Order Rules:</strong> Treated as out of order (even within sanctioned limit/drawing power) if there are no credits continuously for 90 days, OR if credits in the preceding 90 days are insufficient to cover interest debited during that period.</li>
+      <li><strong>NPA Progression:</strong> Sub-Standard Asset (NPA for up to 12 months) &rarr; Doubtful Asset (remained Sub-Standard for 12 months, i.e., NPA &gt; 12 months) &rarr; Loss Asset (identified by bank/auditors as uncollectable and to be written off).</li>
+      <li><strong>Income Recognition &amp; Provisioning:</strong> Income on NPAs is recognised strictly on a cash (actual receipt) basis, not accrual (previously credited unrealised interest must be reversed). Unsecured portion of a Doubtful advance requires 100% provision.</li>
+      <li><strong>Write-Off vs. ARC Sale:</strong> Write-off removes a Loss Asset from the balance sheet by charging it to the Profit &amp; Loss account; Asset Reconstruction Companies (ARCs) purchase NPAs from banks at a discount below face value.</li>
+    </ul>
+
+    <h3>Basel Capital &amp; Liquidity Concepts</h3>
+    <ul>
+      <li><strong>Basel I Timeline:</strong> Introduced by the Basel Committee on Banking Supervision (BCBS) in 1988; RBI began implementing risk-weighted capital adequacy norms in line with Basel I in April 1992.</li>
+      <li><strong>Three Pillars of Basel:</strong> Pillar 1 = Minimum Capital Requirements; Pillar 2 = Supervisory Review of capital adequacy and risk management; Pillar 3 = Market Discipline through public disclosures.</li>
+      <li><strong>Common Equity Tier 1 (CET1):</strong> Highest-quality going-concern loss-absorbing regulatory capital under Basel III.</li>
+      <li><strong>Domestic Systemically Important Banks (D-SIBs) 2026:</strong> Additional CET1 requirement above the Capital Conservation Buffer (CCB): State Bank of India (SBI) in Bucket 4 (0.80%), HDFC Bank in Bucket 2 (0.40%), ICICI Bank in Bucket 1 (0.20%); Buckets 3 and 5 are vacant.</li>
+      <li><strong>Liquidity Coverage Ratio (LCR):</strong> Ensures banks hold sufficient High Quality Liquid Assets (HQLA) to survive a 30-day acute liquidity stress scenario.</li>
+    </ul>
+
+    <h3>Wilful Defaulters Framework (Current vs. Dec 2026 Draft)</h3>
+    <ul>
+      <li><strong>Current RRB Threshold:</strong> Minimum ₹25 lakh outstanding (subject to prescribed wilfulness conditions).</li>
+      <li><strong>Two-Stage Process:</strong> Identification Committee issues show-cause notice (21 days allowed for written submissions); Review Committee considers the proposal and representation before final classification.</li>
+      <li><strong>RBI Draft Proposal (2 December 2026):</strong> Proposes raising the threshold from ₹25 lakh to ₹50 lakh (proposed effective date 1 April 2027) and moving to single-stage identification by a Designated Competent Authority (comments invited till 28 December 2026).</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section class="card" id="s5">
+    <h2>5. KYC/AML, RB-IOS 2026, DICGC &amp; DEAF <span class="pill">Customer Protection</span></h2>
+
+    <h3>Know Your Customer (KYC), Anti-Money Laundering (AML) &amp; 2026 Amendment</h3>
+    <ul>
+      <li><strong>Officially Valid Documents (OVDs):</strong> Passport, Aadhaar (proof of possession), Voter ID, Driving Licence, NREGA Job Card, and National Population Register (NPR) letter. Permanent Account Number (PAN) card is NOT an OVD (it is required separately under Section 139A of the Income Tax Act, 1961; Section 139AA mandates PAN–Aadhaar linking).</li>
+      <li><strong>Small Account Limits (Simplified KYC):</strong> Maximum aggregate credits ₹1,00,000 per financial year; ordinary maximum balance ₹50,000 (excluding government grants, welfare benefits, and procurement payments); maximum monthly withdrawal/transfer ₹10,000.</li>
+      <li><strong>Periodic KYC Updation:</strong> High-risk customers at least once every 2 years; Medium-risk every 8 years; Low-risk every 10 years.</li>
+      <li><strong>Record Retention:</strong> At least 5 years from the transaction date for transaction records, and at least 5 years after the business relationship ends for identification/address records.</li>
+      <li><strong>Central KYC Records Registry (CKYCR):</strong> Operated by Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI).</li>
+      <li><strong>KYC Second Amendment Directions, 2026 (Money Mule &amp; Debit Hold):</strong> Final amendment issued 27 November 2026 (draft 11 September 2026); mandatory effective date 1 July 2027 (earlier adoption permitted). Customer explanation: 7 calendar days; bank decision: 7 calendar days; police instructions window: 30 calendar days (conditional release on 31st day); complaint resolution: 30 calendar days; record preservation: 5 years.</li>
+    </ul>
+
+    <h3>Reserve Bank – Integrated Ombudsman Scheme (RB-IOS), 2026</h3>
+    <ul>
+      <li><strong>Launch &amp; Coverage:</strong> Issued 16 January 2026, effective 1 July 2026 (complaints received before 1 July 2026 continue under RB-IOS, 2021). Covers Commercial Banks, RRBs, State/Central Cooperative Banks, and non-scheduled primary Urban Co-operative Banks (UCBs) with minimum deposit size of ₹50 crore.</li>
+      <li><strong>Waiting &amp; Filing Timelines:</strong> If no reply from the regulated entity, wait 30 days or the applicable prescribed response period (whichever is longer); file within 90 days from expiry of that period or last communication (whichever is later); dissatisfied customers can approach immediately after receiving a reply.</li>
+      <li><strong>Deficiency in Service &amp; Resolution:</strong> Covers any shortcoming in required service whether or not it causes financial loss. Resolved via settlement, Award, or rejection under Clause 16 (Deputy Ombudsman under Clause 16(1)). Criminal prosecution is NOT a resolution method.</li>
+      <li><strong>Post-Award &amp; Appeal:</strong> Complainant accepts Award within 30 days; entity complies within 30 days of acceptance; appeal lies ONLY against an Award (not against rejection/settlement) within 30 days (+30 days extension for sufficient cause). An entity cannot appeal an Award passed due to its failure to furnish required documents.</li>
+      <li><strong>Filing Channels &amp; Helpline:</strong> Complaint Management System (CMS) online portal; Centralised Receipt and Processing Centre (CRPC) at Central Vista, Sector 17, Chandigarh – 160017 (handles email/post); Toll-free guidance helpline 14448 (IVRS 24&times;7; personnel 8 AM–10 PM Mon–Sat in 12 languages; phone calls cannot register complaints).</li>
+    </ul>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>RB-IOS, 2021</th><th>RB-IOS, 2026</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Effective Date</td><td>12 November 2021</td><td>1 July 2026</td></tr>
+          <tr><td>Disputed Transaction Limit</td><td>No limit</td><td>No limit</td></tr>
+          <tr><td>Max Consequential Loss Compensation</td><td>₹20 lakh</td><td>₹30 lakh</td></tr>
+          <tr><td>Max Additional Compensation (Harassment/Time)</td><td>₹1 lakh</td><td>₹3 lakh</td></tr>
+          <tr><td>Appeal Against Rejection</td><td>Available on specified grounds</td><td>Not available (Award appeals only)</td></tr>
+          <tr><td>Filing Fee</td><td>Nil</td><td>Nil</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>DICGC Risk-Based Premium (2026) &amp; DEAF</h3>
+    <ul>
+      <li><strong>Deposit Insurance and Credit Guarantee Corporation (DICGC) Coverage (31 March 2026):</strong> Overall insured deposits ratio 39.7% of assessable deposits; Payments Banks highest at 99.5%; Foreign Banks lowest at 4%; FY26 recoveries from earlier claims ₹1,109 crore; FY26 registrations: 11 new (all RRBs), 43 deregistered (26 RRBs, 17 UCBs).</li>
+      <li><strong>Risk-Based Premium Framework (Effective 1 April 2026, Section 15(1) DICGC Act, 1961):</strong> Annual premium per ₹100 of assessable deposits — Category A: 8 paise, Category B: 10 paise, Category C: 11 paise, Category D: 12 paise. Maximum risk-model incentive 33.33%; vintage incentive 25%; reviewed at least every 3 years.</li>
+      <li><strong>Depositor Education and Awareness Fund (DEAF):</strong> Introduced in 2014 under Section 26A of the Banking Regulation Act, 1949 (effective 24 May 2014); headed by an RBI Deputy Governor (6-member committee). Accounts inoperative for &gt; 2 years become inoperative; deposits unclaimed for 10 years must be transferred to DEAF via e-Kuber by the last working day of the subsequent month.</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+  <!-- SECTION 6 -->
+  <section class="card" id="s6">
+    <h2>6. Banking History, Bank Types, Acts &amp; Governance <span class="pill">Static Core</span></h2>
+
+    <h3>Evolution of Indian Banking &amp; Currency Printing</h3>
+    <ul>
+      <li><strong>Presidency Banks &amp; SBI:</strong> Bank of Bengal (1806/1804; first Presidency Bank), Bank of Bombay (1840), and Bank of Madras (1843) merged in 1921 to form the Imperial Bank of India, which was nationalised in 1955 under the State Bank of India Act, 1955 as State Bank of India (SBI).</li>
+      <li><strong>Paper Currency Act, 1861:</strong> Granted the three Presidency Banks the right to print paper currency notes.</li>
+      <li><strong>Reserve Bank of India (RBI) Establishment:</strong> Established on 1 April 1935 under the RBI Act, 1934 (initially headquartered in Kolkata, moved to Mumbai in 1937).</li>
+      <li><strong>First RBI Currency Notes (January 1938):</strong> Bore the portrait of King George VI in denominations of ₹5, ₹10, ₹100, ₹1,000, and ₹10,000 (highest denomination).</li>
+      <li><strong>Security Printing and Minting Corporation of India Limited (SPMCIL):</strong> Established 2006; HQ New Delhi; wholly-owned Government of India enterprise. Operates 4 mints (Mumbai, Hyderabad, Noida, Kolkata) and 2 note presses (Dewas in MP, Nashik in Maharashtra). Prints the ₹1 note (issued by Government of India, not RBI).</li>
+      <li><strong>Bharatiya Reserve Bank Note Mudran Private Limited (BRBNMPL):</strong> Wholly-owned subsidiary of RBI operating note printing presses at Mysore (Karnataka) and Salboni (West Bengal).</li>
+    </ul>
+
+    <h3>Specialised Bank Categories &amp; Capital Norms</h3>
+    <ul>
+      <li><strong>Local Area Banks (LABs):</strong> Introduced in August 1996 (Lead Bank Approach); Non-Scheduled Commercial Banks regulated by RBI; operate in at most 3 contiguous districts; minimum paid-up capital ₹5 crore; registered as Public Limited Companies.</li>
+      <li><strong>Payments Banks:</strong> Minimum paid-up capital ₹100 crore; maximum deposit balance ₹2 lakh per customer (raised from ₹1 lakh); can issue ATM/Debit cards and facilitate payments/remittances, but CANNOT lend or issue Credit Cards.</li>
+      <li><strong>Small Finance Banks (SFBs):</strong> Minimum paid-up capital ₹200 crore (UCBs converting to SFBs can start with ₹100 crore and scale to ₹200 crore within 5 years); at least 25% of branches in unbanked rural centres; at least 50% of loan portfolio must be up to ₹25 lakh; Payments Banks need 5 years of experience to convert to SFB; SFB upgrades to Scheduled Commercial Bank at ₹500 crore net worth.</li>
+      <li><strong>Cooperative Credit Structure (3-Tier):</strong> State Cooperative Banks (State level) &rarr; Central Cooperative Banks (District level) &rarr; Primary Agricultural Credit Societies (PACS) (Village/Grass-root level).</li>
+    </ul>
+
+    <h3>Key Banking Acts, Banker-Customer Relationships &amp; Governance</h3>
+    <ul>
+      <li><strong>Key Banking Regulation (BR) Act, 1949 Sections:</strong> Section 18 (CRR for non-scheduled banks), Section 22 (licensing), Section 23 (branch opening), Section 24 (SLR), Section 26A (DEAF), Section 35 (inspection), Section 35A (directions).</li>
+      <li><strong>Negotiable Instruments Act, 1881 (Section 138 — Cheque Dishonour):</strong> Cheque validity 3 months; demand notice within 30 days of dishonour info; drawer payment within 15 days of receiving notice; court complaint within 1 month of cause of action (Section 142); penalty up to 2 years imprisonment or twice the cheque amount or both.</li>
+      <li><strong>Cheque Crossing Types:</strong> Bearer Cheque (no crossing; paid at counter to presenter); General Crossing (two parallel transverse lines; paid only through a bank account); Special Crossing (specific bank's name written between lines; paid only to that bank).</li>
+      <li><strong>Bankers' Books Evidence Act, 2026:</strong> Replaces the 1891 Act (Act 15 of 2026; assent 13 August 2026; came into force 1 October 2026); Section 5 (earlier Section 4) makes certified copies prima facie evidence and recognises physical, electronic, digital, and cloud-based records.</li>
+      <li><strong>Banker-Customer Relationships:</strong> Deposit = Debtor (Bank) / Creditor (Customer); Loan = Creditor / Debtor; Safe Custody = Bailee / Bailor (Section 148, Indian Contract Act); Safe Deposit Locker = Lessor / Lessee; Cheque Collection = Agent / Principal; Pledge = Pledgee / Pledgor; Mortgage = Mortgagee / Mortgagor.</li>
+      <li><strong>Companies Act, 2013 (Section 149):</strong> Minimum directors: One Person Company (OPC) 1, Private 2, Public 3; maximum 15 without special resolution; at least 1 resident director (182 days in FY); listed public companies need at least one-third independent directors.</li>
+      <li><strong>Fixed Deposit (FD) &amp; Interest Rules:</strong> FD tenure 7 days (minimum) to 10 years (maximum). Bank staff additional interest up to 1% at bank discretion (retired resident senior-citizen staff may get both benefits); Non-Resident External (NRE) and Non-Resident Ordinary (NRO) deposits and Hindu Undivided Families (HUFs) are NOT eligible for staff/senior-citizen additional interest.</li>
+      <li><strong>Other Statutory Milestones:</strong> Government of India Act, 1935 (basis of Indian Constitution); 1991 LPG Reforms (Liberalisation, Privatisation, Globalisation); SEBI established 1988 and statutory via SEBI Act, 1992; NHB established 1988 under NHB Act, 1987; PFRDA regulates pensions; APEDA functions under Ministry of Commerce &amp; Industry; India's Financial Year runs 1 April to 31 March.</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 7 -->
+  <section class="card" id="s7">
+    <h2>7. Payment Systems, Cards, Markets &amp; Forex/NRI <span class="pill">Markets &amp; Tech</span></h2>
+
+    <h3>Payment Systems, ATMs, Cards &amp; E-Mandates</h3>
+    <ul>
+      <li><strong>National Electronic Funds Transfer (NEFT):</strong> Operates on Deferred Net Settlement (DNS) in 48 half-hourly batches per day; available 24&times;7 since December 2019; no RBI floor/ceiling on amount.</li>
+      <li><strong>Real Time Gross Settlement (RTGS):</strong> Real-time, transaction-by-transaction gross settlement; minimum ₹2 lakh, no upper limit; available 24&times;7 since December 2019.</li>
+      <li><strong>Immediate Payment Service (IMPS) &amp; UPI:</strong> Operated by National Payments Corporation of India (NPCI, est. 2008); Unified Payments Interface (UPI) and IMPS run 24&times;7.</li>
+      <li><strong>Prepaid Payment Instruments (PPIs):</strong> Include both Smart Cards and Online/Digital Wallets.</li>
+      <li><strong>Credit Information Reporting (Effective 1 July 2026):</strong> Shifted from fortnightly to weekly reporting as on the 9th, 16th, 23rd, and last day of every month; incremental submission within 4 calendar days, monthly full data by 5th of next month, ingestion within 3 calendar days; non-compliance reported half-yearly via DAKSH.</li>
+      <li><strong>Automated Teller Machines (ATMs) &amp; PoS Cash Withdrawal:</strong> White Label ATMs are owned/operated by non-banking entities under the Companies Act, 1956; Brown Label ATMs have hardware owned/maintained by a third-party service provider while cash management is done by the sponsoring bank. Free monthly ATM txns: 5 own-bank; 3 metro / 5 non-metro at other banks (max charge beyond free limit ₹23 + taxes). Max ₹10,000 per txn at another bank's ATM; PoS cash withdrawal ₹2,000 per txn / ₹10,000 monthly (charge up to 1%). Interoperable Cardless Cash Withdrawal (ICCW) uses UPI for authorisation and ATM networks for settlement.</li>
+      <li><strong>Credit Card Rules (RBI):</strong> Closure within 7 working days if no dues remain, else ₹500 per calendar day compensation; non-activated cards need OTP consent after 30 days; unused cards closed after 1 year; late-payment charges only if overdue &gt; 3 days.</li>
+      <li><strong>E-Mandate Framework, 2026 (Additional Factor of Authentication — AFA):</strong> Ordinary AFA-free ceiling for subsequent recurring payments is ₹15,000 per transaction; enhanced ceiling of ₹1,00,000 per transaction applies to insurance premiums, mutual fund subscriptions, and credit-card bill payments (registration and first transaction still require AFA).</li>
+    </ul>
+
+    <h3>Money Market, Capital Market &amp; International Bonds</h3>
+    <ul>
+      <li><strong>Money Market (Maturity &le; 1 year):</strong> Call Money = overnight; Notice Money = 2 to 14 days; Term Money = 15 days to 1 year (premature termination only after 14 days; reported on NDS-CALL within 15 minutes).</li>
+      <li><strong>Treasury Bills (T-Bills):</strong> Zero-coupon bonds issued at a discount by RBI on behalf of Government of India; standard tenures 91, 182, and 364 days (min 14 days, max 364 days); minimum investment ₹25,000 and multiples thereof.</li>
+      <li><strong>Commercial Paper (CP) &amp; Certificate of Deposit (CD):</strong> CP is an unsecured corporate money-market instrument (min denomination ₹5 lakh, tenure 7 days to 1 year, minimum credit rating A3); CD is issued by banks/eligible FIs.</li>
+      <li><strong>Capital Market (Maturity &gt; 1 year):</strong> Primary market (Initial Public Offer — IPO, Further Public Offer — FPO by listed company, Rights Issue, Bonus Issue, Qualified Institutional Placement — QIP, Offer for Sale — OFS) vs. Secondary market (trading on Bombay Stock Exchange — BSE [oldest in India], National Stock Exchange — NSE, India INX, MSEI; National Securities Depository Limited — NSDL is a depository, not an exchange).</li>
+      <li><strong>International Bond Types:</strong> Masala Bonds (Indian Rupee-denominated bonds issued outside India; currency risk with investor; first issued by IFC in 2014, first corporate by HDFC in 2016), Yankee Bonds (USD-denominated foreign bonds in US), Bulldog Bonds (GBP-denominated foreign bonds in UK).</li>
+    </ul>
+
+    <h3>NRI Accounts, LRS, MTSS &amp; GST Identifiers</h3>
+    <ul>
+      <li><strong>NRI Account Comparison:</strong> Non-Resident Ordinary (NRO) holds Indian earnings in INR, taxable in India, partially repatriable up to USD 1 million/FY; Non-Resident External (NRE) holds foreign earnings in INR, tax-free in India, fully repatriable; Foreign Currency Non-Resident (Bank) [FCNR(B)] is a term deposit (1 to 5 years, floating reset 6 months, 360-day year) in foreign currency protecting against exchange-rate risk.</li>
+      <li><strong>NOSTRO Account:</strong> "Our account with you" — an account held by an Indian bank in a foreign bank in foreign currency (NOT an NRI account).</li>
+      <li><strong>Liberalised Remittance Scheme (LRS):</strong> Combined annual ceiling of USD 250,000 per resident individual per FY across permitted current-account and capital-account remittances.</li>
+      <li><strong>Money Transfer Service Scheme (MTSS):</strong> Inward personal remittances only under Foreign Exchange Management Act (FEMA), 1999; max 30 remittances per beneficiary per calendar year; max USD 2,500 per remittance; cash payout max ₹50,000.</li>
+      <li><strong>Banking &amp; Tax Identifiers:</strong> Indian Financial System Code (IFSC) = 11 alphanumeric characters (first 4 bank, 5th is '0', last 6 branch); Magnetic Ink Character Recognition (MICR) = 9 digits on cheques; Permanent Account Number (PAN) = 10 alphanumeric characters (issued by CBDT); Aadhaar = 12 digits (UIDAI); GST E-Way Bill mandatory for goods in transit exceeding ₹50,000.</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 8 -->
+  <section class="card" id="s8">
+    <h2>8. Government Schemes, Small Savings, MSME &amp; Social Security <span class="pill">Schemes 2026</span></h2>
+
+    <h3>Small Savings Interest Rates (Oct–Dec 2026, Q3 FY27)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Small Savings Scheme</th><th>Interest Rate</th><th>Key Exam Facts</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sukanya Samriddhi Yojana (SSY)</td><td>8.2%</td><td>Girl child savings; highest small-savings rate alongside SCSS</td></tr>
+          <tr><td>Senior Citizens Savings Scheme (SCSS)</td><td>8.2%</td><td>Quarterly notified by Ministry of Finance</td></tr>
+          <tr><td>National Savings Certificate (NSC)</td><td>7.7%</td><td>Fixed-income tax-saving instrument</td></tr>
+          <tr><td>Kisan Vikas Patra (KVP)</td><td>7.5%</td><td>Doubles in 115 months; min ₹1,000 (no max limit); premature withdrawal after 2 yr 6 mo</td></tr>
+          <tr><td>Monthly Income Scheme (MIS)</td><td>7.4%</td><td>Monthly interest payout</td></tr>
+          <tr><td>Public Provident Fund (PPF)</td><td>7.1%</td><td>15-year tenure, EEE tax status</td></tr>
+          <tr><td>5-Year Recurring Deposit (RD)</td><td>6.7%</td><td>Post Office savings (4.0% on normal SB)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Enterprise, MSME &amp; Livelihood Schemes</h3>
+    <ul>
+      <li><strong>Micro, Small and Medium Enterprises (MSME) Revised Limits (Effective 1 April 2025):</strong> Investment limits raised 2.5&times; and turnover 2&times; — Micro: ₹2.5 crore investment / ₹10 crore turnover; Small: ₹25 crore / ₹100 crore; Medium: ₹125 crore / ₹500 crore (up from 2020 limits of ₹5 / ₹50 / ₹250 crore turnover).</li>
+      <li><strong>Emergency Credit Line Guarantee Scheme (ECLGS) 5.0 (Cabinet Approval 5 May 2026):</strong> Target ₹2.55 lakh crore via National Credit Guarantee Trustee Company (NCGTC) till 31 March 2027 (nil fee). Guarantee: MSMEs 100% (max ₹100 crore, 5 yrs with 1-yr moratorium); Non-MSMEs &amp; Airlines 90% (max ₹100 crore non-MSME / ₹1,500 crore airlines, 7 yrs with 2-yr moratorium).</li>
+      <li><strong>PM SVANidhi (Restructured 27 August 2025, extended to 31 March 2030):</strong> Outlay ₹7,332 crore; target 1.15 crore street vendors (50 lakh new); loan tranches ₹15,000 / ₹25,000 / ₹50,000; UPI-linked RuPay card ₹30,000; 7% interest subsidy.</li>
+      <li><strong>Pradhan Mantri MUDRA Yojana (PMMY):</strong> Shishu (up to ₹50,000), Kishore (&gt; ₹50,000 to ₹5 lakh), Tarun (&gt; ₹5 lakh to ₹10 lakh), Tarun Plus (&gt; ₹10 lakh to ₹20 lakh for successful previous Tarun borrowers).</li>
+      <li><strong>PM Vishwakarma (3rd Anniversary, 17 September 2026):</strong> Outlay ₹13,000 crore across 18 trades; 30.84 lakh registered (achieved 30 lakh target), 24.44 lakh trained, 6.49 lakh loans approved as of 30 Nov 2026. Toolkit ₹15,000; collateral-free loan ₹3 lakh in 2 tranches at 5% interest; training stipend ₹500/day.</li>
+      <li><strong>DAY-NRLM (Ministry of Rural Development):</strong> Self-Help Group (SHG) size 10–20 (special SHGs min 5); Revolving Fund ₹20,000–₹30,000 per eligible SHG (3/6 months); individual woman SHG member eligible for MUDRA loan up to ₹1 lakh.</li>
+      <li><strong>Pradhan Mantri Fasal Bima Yojana (PMFBY, launched 2016):</strong> Farmer premium caps — Kharif 2%, Rabi 1.5%, Annual Commercial/Horticultural 5%; subsidy shared 50:50 (90:10 for NE/Himalayan states); post-harvest cover up to 14 days.</li>
+      <li><strong>Differential Rate of Interest (DRI) Scheme (1972):</strong> 4% p.a. concessional rate; loan up to ₹15,000 (+₹20,000 SC/ST housing); target 1% of previous year's advances (min 40% to SC/ST, 2/3 rural/semi-urban); banks must NOT insist on deposits from SC/ST applicants under govt-sponsored schemes.</li>
+    </ul>
+
+    <h3>Financial Inclusion, Insurance, Pension &amp; EPFO (2026)</h3>
+    <ul>
+      <li><strong>Pradhan Mantri Jan Dhan Yojana (PMJDY, 12th Anniversary, Aug 2026):</strong> 59.09 crore accounts opened (as on 19 Aug 2026) with ₹3.17 lakh crore deposits (avg ₹5,356); 55.7% women; 77.8% rural/semi-urban; 41.29 crore RuPay cards; Overdraft ₹10,000; accident cover ₹2 lakh.</li>
+      <li><strong>PMJJBY &amp; PMSBY:</strong> Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) = ₹436/year (entry 18–50, renewal till 55, ₹2 lakh life cover); Pradhan Mantri Suraksha Bima Yojana (PMSBY) = ₹20/year (18–70, ₹2 lakh accident death/total disability, ₹1 lakh partial disability).</li>
+      <li><strong>Pradhan Mantri Shram Yogi Maandhan (PM-SYM, 2019):</strong> Entry 18–40, monthly income &le; ₹15,000; contribution ₹55–₹200 matched 1:1 by Govt; assured ₹3,000/month pension after age 60 (50% spouse pension); fund manager LIC.</li>
+      <li><strong>National Pension System (NPS) &amp; NPS Vatsalya:</strong> Tier I (initial ₹500, subsequent ₹500, annual min ₹1,000); Tier II (initial ₹1,000, subsequent ₹250, no annual min, active Tier I needed). NPS Vatsalya (18 Sep 2024, minors &lt; 18, min ₹250/yr, 25% partial withdrawal after 3 yrs); PFRDA Children's Financial Security Week 2026 (12–20 Nov 2026) theme: "Secure Their Future. Empower Their Dreams".</li>
+      <li><strong>EPFO Wage Ceiling Revision (Effective 17 September 2026):</strong> Monthly wage ceiling raised from ₹15,000 to ₹25,000 (adding 51 lakh employees); Employees' Deposit Linked Insurance (EDLI) cover ₹7 lakh; new EPF, EPS, and EDLI schemes notified 29 June 2026 under Code on Social Security, 2020.</li>
+    </ul>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+
+  <!-- SECTION 9: COMPLETE DEDUPLICATED PRACTICE MCQ BANK -->
+  <section class="card" id="s9">
+    <h2>9. Complete Deduplicated Practice MCQ Bank <span class="pill">Set Union · 49 Consolidated Qs</span></h2>
+    <p>Every unique MCQ from all three video sessions is included below without duplicates. Click any question to reveal the verified answer and explanation.</p>
+
+    <h3>A. Monetary Policy, Reserve Ratios &amp; GDP Forecasts</h3>
+    <details class="mcq"><summary>Q1. Which numbered Monetary Policy Committee (MPC) meeting was held in December 2026, and what stance was retained?</summary><ul class="mcq-opts"><li>A. 62nd · Neutral</li><li>B. 63rd · Accommodative</li><li>C. 64th · Calibrated Tightening</li><li>D. 65th · Withdrawal of Accommodation</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 64th · Calibrated Tightening</span><br>Held 2–4 December 2026 (5th of 6 bi-monthly reviews in FY27); retained Calibrated Tightening stance.</div></details>
+    <details class="mcq"><summary>Q2. Following the December 2026 MPC review, what are the revised Repo, SDF, and MSF/Bank Rates?</summary><ul class="mcq-opts"><li>A. 5.50% / 5.25% / 5.75%</li><li>B. 6.00% / 5.75% / 6.25%</li><li>C. 6.25% / 6.00% / 6.50%</li><li>D. 6.50% / 6.25% / 6.75%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 6.00% / 5.75% / 6.25%</span><br>MPC raised all corridor rates by 50 bps; Fixed Reverse Repo remains 3.35%.</div></details>
+    <details class="mcq"><summary>Q3. How many members constitute the RBI MPC, and what is the minimum quorum and annual meeting requirement?</summary><ul class="mcq-opts"><li>A. 5 members · quorum 3 · 4 meetings</li><li>B. 6 members · quorum 4 · 4 meetings</li><li>C. 6 members · quorum 4 · 6 meetings</li><li>D. 7 members · quorum 5 · 4 meetings</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 6 members · quorum 4 · 4 meetings</span><br>Added via Section 45ZB of RBI Act, 1934 (Finance Act, 2016): 3 RBI + 3 Govt nominees; min 4 meetings/year; quorum 4.</div></details>
+    <details class="mcq"><summary>Q4. Under which sections of the RBI Act, 1934 and BR Act, 1949 are CRR (for SCBs) and SLR mandated respectively?</summary><ul class="mcq-opts"><li>A. Section 24 &amp; Section 42(1)</li><li>B. Section 42(1) &amp; Section 24</li><li>C. Section 18 &amp; Section 22</li><li>D. Section 35A &amp; Section 26A</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Section 42(1) &amp; Section 24</span><br>CRR (3.00% of NDTL) is under Sec 42(1) RBI Act; SLR (18.00% of NDTL) is under Sec 24 BR Act.</div></details>
+    <details class="mcq"><summary>Q5. Which of the following is a Qualitative monetary policy instrument used by RBI?</summary><ul class="mcq-opts"><li>A. Repo Rate</li><li>B. Cash Reserve Ratio (CRR)</li><li>C. Credit Rationing &amp; Change in Margin Requirements</li><li>D. Open Market Operations</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Credit Rationing &amp; Change in Margin Requirements</span><br>Repo, CRR, SLR, and OMO are Quantitative tools; Credit Rationing and Margin Requirements are Qualitative tools.</div></details>
+    <details class="mcq"><summary>Q6. Which action does RBI take to curb inflation (reduce money supply)?</summary><ul class="mcq-opts"><li>A. Decreasing CRR</li><li>B. Decreasing Repo Rate</li><li>C. Increasing CRR / Repo Rate</li><li>D. Purchasing government securities</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Increasing CRR / Repo Rate</span><br>Higher CRR/Repo absorbs liquidity and makes borrowing costlier; decreasing CRR/Repo or buying G-Secs expands money supply.</div></details>
+    <details class="mcq"><summary>Q7. What are the FY27 India GDP growth forecasts by RBI (Dec 2026) and IMF WEO (Oct 2026)?</summary><ul class="mcq-opts"><li>A. RBI 7.1% · IMF 6.4%</li><li>B. RBI 7.5% · IMF 7.0%</li><li>C. RBI 7.5% · IMF 6.7%</li><li>D. RBI 7.2% · IMF 7.1%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. RBI 7.5% · IMF 7.0%</span><br>RBI raised FY27 forecast from 7.1% to 7.5% (Dec 2026); IMF World Economic Outlook raised it from 6.4% to 7.0% (Oct 2026).</div></details>
+
+    <h3>B. Priority Sector Lending (PSL) &amp; Lead Bank Scheme</h3>
+    <details class="mcq"><summary>Q8. How many categories are covered under Priority Sector Lending (PSL), and which of the following is excluded?</summary><ul class="mcq-opts"><li>A. 7 categories · Renewable Energy excluded</li><li>B. 8 categories · Defence Loans excluded</li><li>C. 9 categories · Export Credit excluded</li><li>D. 8 categories · Startups excluded</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 8 categories · Defence Loans excluded</span><br>The 8 categories are Agriculture, MSME, Export Credit, Education, Housing, Social Infrastructure, Renewable Energy, and Others.</div></details>
+    <details class="mcq"><summary>Q9. What is the overall PSL target for Domestic SCBs / Foreign Banks (&ge;20 branches) vs. RRBs &amp; Small Finance Banks?</summary><ul class="mcq-opts"><li>A. 30% and 50% of ANBC</li><li>B. 40% and 60% of ANBC</li><li>C. 40% and 75% of ANBC or CEOBSE (whichever is higher)</li><li>D. 45% and 75% of Total Deposits</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 40% and 75% of ANBC or CEOBSE (whichever is higher)</span><br>Domestic SCBs/large foreign banks = 40%; RRBs and SFBs = 75%; Agriculture target = 18%.</div></details>
+    <details class="mcq"><summary>Q10. Which bank category has a 15% PSL sub-target for advances to Weaker Sections?</summary><ul class="mcq-opts"><li>A. Domestic Commercial Banks (excluding RRBs/SFBs)</li><li>B. Regional Rural Banks (RRBs)</li><li>C. Small Finance Banks (SFBs)</li><li>D. Urban Co-operative Banks (UCBs)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Regional Rural Banks (RRBs)</span><br>RRBs have a 15% weaker-sections sub-target, whereas Domestic SCBs, SFBs, and UCBs have 12%. A loan must first qualify under one of the 8 PSL categories.</div></details>
+    <details class="mcq"><summary>Q11. What is the maximum eligible PSL loan to an individual farmer against NWR / e-NWR (up to 12 months)?</summary><ul class="mcq-opts"><li>A. ₹50 lakh</li><li>B. ₹60 lakh</li><li>C. ₹75 lakh</li><li>D. ₹90 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. ₹90 lakh</span><br>₹90 lakh for NWR/e-NWR (up from ₹75 lakh); ₹60 lakh for other warehouse receipts; ₹4 crore / ₹2.5 crore for corporate farmers/FPOs/FPCs.</div></details>
+    <details class="mcq"><summary>Q12. Under PSL, what is the landholding criterion for a Marginal Farmer vs. a Small Farmer?</summary><ul class="mcq-opts"><li>A. Marginal up to 0.5 ha · Small up to 1 ha</li><li>B. Marginal up to 1 ha · Small &gt; 1 ha to 2 ha</li><li>C. Marginal up to 2 ha · Small &gt; 2 ha to 5 ha</li><li>D. Marginal up to 1 acre · Small up to 2 acres</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Marginal up to 1 ha · Small &gt; 1 ha to 2 ha</span><br>1 hectare &approx; 2.47 acres.</div></details>
+    <details class="mcq"><summary>Q13. For a PSL housing loan in a centre with population &ge; 50 lakh, what are the max loan and dwelling cost limits?</summary><ul class="mcq-opts"><li>A. ₹35 lakh and ₹45 lakh</li><li>B. ₹45 lakh and ₹55 lakh</li><li>C. ₹50 lakh and ₹63 lakh</li><li>D. ₹60 lakh and ₹75 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. ₹50 lakh and ₹63 lakh</span><br>Both caps must be satisfied for PSL eligibility.</div></details>
+    <details class="mcq"><summary>Q14. Under PSL Social Infrastructure, what is the maximum loan per borrower for healthcare facilities in Tier II–VI centres, and for household renewable energy?</summary><ul class="mcq-opts"><li>A. ₹8 crore and ₹5 lakh</li><li>B. ₹12 crore and ₹10 lakh</li><li>C. ₹10 crore and ₹15 lakh</li><li>D. ₹15 crore and ₹20 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹12 crore and ₹10 lakh</span><br>Healthcare cap in Tier II–VI = ₹12 crore (other social infra = ₹8 crore); individual household renewable energy = ₹10 lakh; Education = ₹10L (India) / ₹20L (abroad).</div></details>
+    <details class="mcq"><summary>Q15. On which date do all Priority Sector Lending Certificates (PSLCs) expire?</summary><ul class="mcq-opts"><li>A. 31 December</li><li>B. 31 March</li><li>C. 30 June</li><li>D. One year from purchase date</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 31 March</span><br>All PSLCs expire on 31 March of the financial year regardless of purchase date.</div></details>
+    <details class="mcq"><summary>Q16. Under the Lead Bank Scheme (1969), who chairs DCC/DLRC vs. BLBC, and what is the all-India rural+semi-urban CD ratio target?</summary><ul class="mcq-opts"><li>A. LDM chairs both · 50%</li><li>B. District Collector chairs DCC/DLRC · LDM chairs BLBC · 60%</li><li>C. NABARD DDM chairs DCC · Collector chairs BLBC · 75%</li><li>D. RBI LDO chairs DLRC · Collector chairs BLBC · 40%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. District Collector chairs DCC/DLRC · LDM chairs BLBC · 60%</span><br>LDM = Lead Bank; DDM = NABARD; LDO = RBI. 60% CD ratio applies to rural &amp; semi-urban branches combined on an all-India basis.</div></details>
+
+    <h3>C. KCC 2026 Framework, NABARD, RIDF, AgriSURE &amp; RRBs</h3>
+    <details class="mcq"><summary>Q17. From which date do the final RRB KCC Scheme Directions, 2026 apply to new sanctions, and what is the extended composite tenure?</summary><ul class="mcq-opts"><li>A. 1 July 2026 · 5 years</li><li>B. 1 October 2026 · 7 years</li><li>C. 1 January 2027 · 6 years</li><li>D. 1 April 2027 · 6 years</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 1 January 2027 · 6 years</span><br>Issued 19 June 2026, effective 1 January 2027; composite KCC tenure extended from 5 years to 6 years.</div></details>
+    <details class="mcq"><summary>Q18. Under KCC 2026, what does the Composite Maximum Permissible Limit (CMPL) combine, and what are the 4 crop-limit components?</summary><ul class="mcq-opts"><li>A. Short-term working capital + investment credit; (SoF &times; area) + 10% consumption + 20% maintenance/tech + insurance</li><li>B. Only crop loan + gold loan</li><li>C. Only SoF &times; area + 10% consumption</li><li>D. Term loan + housing loan</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Short-term working capital + investment credit; (SoF &times; area) + 10% + 20% + insurance</span><br>If seasonal SoF is unnotified, RRB considers a 10% notional increase over previous season's SoF; insurance debit requires explicit borrower consent.</div></details>
+    <details class="mcq"><summary>Q19. Under KCC 2026, up to what amount must banks waive secondary collateral/margin, and up to what amount is discretionary waiver allowed with tie-up recovery?</summary><ul class="mcq-opts"><li>A. ₹1 lakh mandatory · ₹2 lakh discretionary</li><li>B. ₹1.60 lakh mandatory · ₹3 lakh discretionary</li><li>C. ₹2 lakh mandatory · ₹3 lakh discretionary</li><li>D. ₹3 lakh mandatory · ₹5 lakh discretionary</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. ₹2 lakh mandatory · ₹3 lakh discretionary</span><br>₹2 lakh mandatory waiver (effective Jan 2025 / KCC 2026); ₹3 lakh discretionary with crop/stock hypothecation &amp; tie-up recovery.</div></details>
+    <details class="mcq"><summary>Q20. Which committee recommended KCC (1998), and which committee recommended NABARD (1982)?</summary><ul class="mcq-opts"><li>A. Narasimham (KCC) · Malegam (NABARD)</li><li>B. R. V. Gupta (KCC) · B. Sivaraman / CRAFICARD (NABARD)</li><li>C. Rangarajan (KCC) · Vaghul (NABARD)</li><li>D. B. Sivaraman (KCC) · R. V. Gupta (NABARD)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. R. V. Gupta (KCC) · B. Sivaraman / CRAFICARD (NABARD)</span><br>NABARD est. 12 July 1982 (NABARD Act, 1981); HQ Mumbai; 100% GoI owned; ₹30,000 crore authorised capital; supervises RRBs &amp; rural co-ops.</div></details>
+    <details class="mcq"><summary>Q21. What is the concessional rate, Prompt Repayment Incentive (PRI), effective rate, and Budget 2025–26 ceiling under MISS?</summary><ul class="mcq-opts"><li>A. 7% · 3% PRI · 4% effective · ₹3 lakh</li><li>B. 7% · 3% PRI · 4% effective · ₹5 lakh</li><li>C. 6% · 2% PRI · 4% effective · ₹5 lakh</li><li>D. 9% · 3% PRI · 6% effective · ₹7 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 7% · 3% PRI · 4% effective · ₹5 lakh</span><br>Modified Interest Subvention Scheme (MISS) ceiling enhanced to ₹5 lakh in Budget 2025–26.</div></details>
+    <details class="mcq"><summary>Q22. Under PM-KISAN (launched Feb 2019), what is the annual benefit and who is excluded?</summary><ul class="mcq-opts"><li>A. ₹6,000/yr in 3 instalments · Institutional landholders &amp; taxpayers excluded</li><li>B. ₹8,000/yr in 4 instalments · Marginal farmers excluded</li><li>C. ₹6,000/yr in 2 instalments · Tenant farmers included</li><li>D. ₹12,000/yr · Small farmers excluded</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. ₹6,000/yr in 3 instalments · Institutional landholders &amp; taxpayers excluded</span><br>100% Central Sector Scheme via DBT; family = husband, wife, minor children.</div></details>
+    <details class="mcq"><summary>Q23. What was RIDF Tranche XXXI (FY26) allocation, cumulative sanctions (Mar 2026), and top sector share?</summary><ul class="mcq-opts"><li>A. ₹25,000 cr · ₹5.3L cr · Rural connectivity 43%</li><li>B. ₹35,000 cr · ₹6.3L cr · Agriculture 43%</li><li>C. ₹40,000 cr · ₹7.3L cr · Social sector 36%</li><li>D. ₹30,000 cr · ₹4.3L cr · Agriculture 50%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹35,000 cr · ₹6.3L cr · Agriculture 43%</span><br>RIDF est. 1995–96 (₹2,000 cr initial); FY26 sanctions ₹34,314 cr; disbursements ₹5.3L cr; Agri 43%, Rural conn 36%, Social 21%.</div></details>
+    <details class="mcq"><summary>Q24. What is the corpus, AIF category, and fund manager of AgriSURE, and what is NIDA?</summary><ul class="mcq-opts"><li>A. ₹500 cr · Cat I · SIDBI · National ID Act</li><li>B. ₹750 cr · Cat II AIF · NABVENTURES Ltd · NABARD Infrastructure Development Assistance</li><li>C. ₹1,000 cr · Cat II · NABARD directly · National Irrigation Dev Agency</li><li>D. ₹750 cr · Cat III · NCGTC · NABARD Infra Debt Account</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹750 cr · Cat II AIF · NABVENTURES Ltd · NABARD Infrastructure Development Assistance</span><br>GoI ₹250 cr + NABARD ₹250 cr + others ₹250 cr. Micro Irrigation Fund = ₹5,000 cr; Long Term Irrigation Fund = ₹20,000 cr; SHG pilot = 1992; JLG = 4–10 members.</div></details>
+    <details class="mcq"><summary>Q25. As per MoF release (25 Aug 2026), what was the FY26 consolidated net profit of RRBs, and what is RRB shareholding?</summary><ul class="mcq-opts"><li>A. ₹6,820 cr · 50:25:25</li><li>B. ₹10,176 cr · 50% Centre : 35% Sponsor Bank : 15% State</li><li>C. ₹8,750 cr · 50% Centre : 15% Sponsor : 35% State</li><li>D. ₹10,250 cr · 60:20:20</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹10,176 cr · 50% Centre : 35% Sponsor Bank : 15% State</span><br>28 RRBs, 22,273 branches, GNPA 5.3%, NNPA 2.1%, CD ratio 75.2%.</div></details>
+
+    <h3>D. IRAC, Stressed Assets, Basel &amp; Wilful Default</h3>
+    <details class="mcq"><summary>Q26. When did RBI first implement NPA guidelines, and what is the asset classification sequence from best to worst?</summary><ul class="mcq-opts"><li>A. 1991 · Standard &rarr; Doubtful &rarr; Sub-Standard &rarr; Loss</li><li>B. 1992 · Standard &rarr; Sub-Standard (&le;12m) &rarr; Doubtful (&gt;12m) &rarr; Loss</li><li>C. 1995 · Sub-Standard &rarr; Standard &rarr; Doubtful &rarr; Loss</li><li>D. 1999 · Standard &rarr; SMA &rarr; Loss &rarr; Doubtful</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 1992 · Standard &rarr; Sub-Standard (&le;12m) &rarr; Doubtful (&gt;12m) &rarr; Loss</span><br>Based on Narasimham Committee (1991). Stressed Assets = NPAs + Restructured loans.</div></details>
+    <details class="mcq"><summary>Q27. For eligible crop advances, what overdue periods trigger NPA for long-duration vs. short-duration crops?</summary><ul class="mcq-opts"><li>A. 90 days for both</li><li>B. 2 crop seasons and 1 crop season</li><li>C. 1 crop season (long) and 2 crop seasons (short)</li><li>D. 1 year and 6 months</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 1 crop season (long) and 2 crop seasons (short)</span><br>Term loans use &gt; 90 days overdue.</div></details>
+    <details class="mcq"><summary>Q28. When is a CC/OD account within its sanctioned limit treated as 'out of order', and how is NPA income recognised?</summary><ul class="mcq-opts"><li>A. 60 days no credit · Accrual basis</li><li>B. 90 days no credit or credits insufficient for debited interest · Cash basis</li><li>C. 180 days no credit · Cash basis</li><li>D. 90 days · Accrual basis</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 90 days no credit or credits insufficient for debited interest · Cash basis</span><br>Unsecured portion of Doubtful advance needs 100% provision; ARCs buy NPAs at a discount; Write-off removes Loss Asset via P&amp;L.</div></details>
+    <details class="mcq"><summary>Q29. Which Basel pillar covers minimum capital, supervisory review, and market discipline respectively, and what are India's 2026 D-SIB buckets?</summary><ul class="mcq-opts"><li>A. Pillar 1/2/3 · SBI 0.80% (B4), HDFC 0.40% (B2), ICICI 0.20% (B1)</li><li>B. Pillar 3/2/1 · SBI 1.00%, HDFC 0.60%, ICICI 0.20%</li><li>C. Pillar 1/3/2 · SBI 0.60%, HDFC 0.40%, Axis 0.20%</li><li>D. Pillar 2/1/3 · SBI 0.80%, PNB 0.20%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Pillar 1/2/3 · SBI 0.80% (B4), HDFC 0.40% (B2), ICICI 0.20% (B1)</span><br>CET1 is highest-quality capital; LCR ensures HQLA for a 30-day stress period; Basel I introduced 1988, adopted by RBI in April 1992.</div></details>
+    <details class="mcq"><summary>Q30. Under current Wilful Default rules vs. Dec 2026 Draft, what are the thresholds, notice period, and deciding committee?</summary><ul class="mcq-opts"><li>A. ₹10L / ₹25L · 15 days · ALCO</li><li>B. ₹25L / ₹50L (draft 1 Apr 2027) · 21 days · Review Committee</li><li>C. ₹50L / ₹1 cr · 30 days · Audit Committee</li><li>D. ₹25L / ₹30L · 7 days · MPC</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹25L / ₹50L (draft 1 Apr 2027) · 21 days · Review Committee</span><br>Draft proposes single-stage identification by Designated Competent Authority from 1 April 2027.</div></details>
+
+    <h3>E. KYC/AML, RB-IOS 2026, DICGC &amp; DEAF</h3>
+    <details class="mcq"><summary>Q31. Which of these is NOT an OVD under RBI KYC Directions, and who operates CKYCR?</summary><ul class="mcq-opts"><li>A. Voter ID · UIDAI</li><li>B. PAN card · CERSAI</li><li>C. Passport · SEBI</li><li>D. Aadhaar · RBI</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. PAN card · CERSAI</span><br>PAN is mandated under Sec 139A IT Act (linking with Aadhaar under Sec 139AA), not an OVD; CERSAI operates CKYCR.</div></details>
+    <details class="mcq"><summary>Q32. What are the Small Account limits (annual credit, ordinary max balance, monthly withdrawal)?</summary><ul class="mcq-opts"><li>A. ₹50,000 · ₹25,000 · ₹5,000</li><li>B. ₹1,00,000 · ₹50,000 · ₹10,000</li><li>C. ₹2,00,000 · ₹1,00,000 · ₹20,000</li><li>D. ₹1,00,000 · ₹1,00,000 · ₹10,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹1,00,000 · ₹50,000 · ₹10,000</span><br>Govt grants/welfare/procurement payments are excluded from the ₹50,000 balance cap. Periodic KYC: 2/8/10 yrs; record retention: 5 yrs.</div></details>
+    <details class="mcq"><summary>Q33. When do RBI's KYC Second Amendment Directions, 2026 (Money Mule &amp; Debit Hold) mandatorily take effect?</summary><ul class="mcq-opts"><li>A. 1 January 2027</li><li>B. 1 April 2027</li><li>C. 1 July 2027</li><li>D. 1 October 2027</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 1 July 2027</span><br>Issued 27 Nov 2026; 7d explanation + 7d decision + 30d police window (conditional release day 31) + 5 yr records.</div></details>
+    <details class="mcq"><summary>Q34. Under RB-IOS, 2026 (effective 1 July 2026), what are the UCB deposit threshold, max consequential loss, and max harassment compensation?</summary><ul class="mcq-opts"><li>A. ₹25 cr · ₹20L · ₹1L</li><li>B. ₹50 cr · ₹30L · ₹3L</li><li>C. ₹100 cr · ₹30L · ₹5L</li><li>D. ₹50 cr · ₹20L · ₹2L</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹50 cr · ₹30L · ₹3L</span><br>Wait 30d (or higher applicable period), file within 90d; appeal Award in 30d (+30d); CRPC in Chandigarh; helpline 14448; Clause 16 rejection.</div></details>
+    <details class="mcq"><summary>Q35. Under DICGC's Risk-Based Premium Framework (1 Apr 2026), what are Categories A–D premiums per ₹100, and which bank type had 99.5% insured deposits?</summary><ul class="mcq-opts"><li>A. 8/10/11/12 paise · Payments Banks</li><li>B. 10/12/14/16 paise · RRBs</li><li>C. 8/10/12/15 paise · SFBs</li><li>D. 5/8/10/12 paise · PSBs</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. 8/10/11/12 paise · Payments Banks</span><br>Overall insured ratio 39.7%; Foreign banks 4%. DEAF (2014, Sec 26A BR Act, Dy Governor chairs): 10-yr unclaimed deposits transferred by last working day of subsequent month.</div></details>
+
+    <h3>F. Banking History, Bank Types, Acts &amp; Payments/Markets</h3>
+    <details class="mcq"><summary>Q36. Which three Presidency Banks merged in 1921 into Imperial Bank of India (nationalised as SBI in 1955)?</summary><ul class="mcq-opts"><li>A. Bengal (1806), Bombay (1840), Madras (1843)</li><li>B. Calcutta, Delhi, Chennai</li><li>C. Bengal, Bombay, Allahabad</li><li>D. Madras, Travancore, Bengal</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Bengal (1806), Bombay (1840), Madras (1843)</span><br>Paper Currency Act 1861; RBI est. 1 Apr 1935 (Kolkata&rarr;Mumbai 1937); 1938 King George VI notes (₹5–₹10,000).</div></details>
+    <details class="mcq"><summary>Q37. Which organisation prints the ₹1 note and runs 4 mints, vs. which runs Mysore &amp; Salboni note presses?</summary><ul class="mcq-opts"><li>A. BRBNMPL (₹1/4 mints) · SPMCIL (Mysore/Salboni)</li><li>B. SPMCIL (₹1/4 mints, Dewas/Nashik) · BRBNMPL (Mysore/Salboni)</li><li>C. RBI directly · NPCI</li><li>D. Finance Ministry · SBI</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. SPMCIL (₹1/4 mints, Dewas/Nashik) · BRBNMPL (Mysore/Salboni)</span><br>SPMCIL HQ New Delhi (est. 2006, GoI); BRBNMPL is an RBI subsidiary.</div></details>
+    <details class="mcq"><summary>Q38. What are the minimum capital norms for LABs, Payments Banks, and Small Finance Banks respectively?</summary><ul class="mcq-opts"><li>A. ₹5 cr · ₹100 cr · ₹200 cr</li><li>B. ₹10 cr · ₹100 cr · ₹100 cr</li><li>C. ₹5 cr · ₹200 cr · ₹500 cr</li><li>D. ₹25 cr · ₹100 cr · ₹200 cr</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. ₹5 cr · ₹100 cr · ₹200 cr</span><br>LABs max 3 contiguous districts (non-scheduled); Payments Banks max ₹2L balance &amp; cannot lend; SFBs 25% unbanked branches &amp; ₹500 cr for SCB upgrade.</div></details>
+    <details class="mcq"><summary>Q39. When did the Bankers' Books Evidence Act, 2026 come into force, and what is the drawer payment window under Sec 138 NI Act?</summary><ul class="mcq-opts"><li>A. 1 July 2026 · 30 days</li><li>B. 1 October 2026 · 15 days</li><li>C. 1 January 2027 · 7 days</li><li>D. 13 August 2026 · 45 days</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 1 October 2026 · 15 days</span><br>Sec 5 covers digital/cloud records. Safe custody = Bailee/Bailor; Locker = Lessor/Lessee; Companies Act Sec 149 max 15 directors without special resolution.</div></details>
+    <details class="mcq"><summary>Q40. Which settlement system does NEFT use (batches/day), and what is the minimum RTGS amount?</summary><ul class="mcq-opts"><li>A. RTGS · 24 batches · ₹1 lakh</li><li>B. DNS · 48 half-hourly batches · ₹2 lakh</li><li>C. DNS · 24 hourly batches · ₹50,000</li><li>D. IMPS · 48 batches · ₹5 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. DNS · 48 half-hourly batches · ₹2 lakh</span><br>Both NEFT &amp; RTGS 24&times;7 since Dec 2019; IMPS &amp; UPI by NPCI (2008).</div></details>
+    <details class="mcq"><summary>Q41. What is the per-day compensation for delayed credit-card closure (beyond 7 working days), and what are E-mandate 2026 AFA-free ceilings?</summary><ul class="mcq-opts"><li>A. ₹100/day · ₹5,000 / ₹50,000</li><li>B. ₹500/day · ₹15,000 ordinary / ₹1,00,000 insurance, MF, CC bills</li><li>C. ₹1,000/day · ₹10,000 / ₹1,00,000</li><li>D. ₹200/day · ₹15,000 / ₹50,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹500/day · ₹15,000 ordinary / ₹1,00,000 insurance, MF, CC bills</span><br>Other bank ATM max withdrawal ₹10,000 (PoS ₹2,000/txn); White Label = non-bank, Brown Label = 3rd-party hardware + bank cash.</div></details>
+    <details class="mcq"><summary>Q42. What are T-Bill tenures &amp; min investment, Commercial Paper min denomination &amp; rating, and Term Money range?</summary><ul class="mcq-opts"><li>A. 91/182/364d, ₹25k · ₹5L, A3 · 15d–1yr</li><li>B. 30/90/180d, ₹10k · ₹1L, AA · 2–14d</li><li>C. 91/182/364d, ₹1L · ₹25L, AAA · 15d–1yr</li><li>D. 14/91/364d, ₹50k · ₹5L, B · &gt;1yr</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. 91/182/364d, ₹25k · ₹5L, A3 · 15d–1yr</span><br>T-Bills are zero-coupon bonds (min 14d). FPO = further public offer; BSE = oldest exchange; NSDL = depository; Masala Bonds = INR-denominated overseas.</div></details>
+    <details class="mcq"><summary>Q43. Which NRI account is taxable (USD 1M repatriation), which protects against FX risk, and what is the LRS / MTSS ceiling?</summary><ul class="mcq-opts"><li>A. NRE taxable · NRO FX · USD 100k / 12 txns</li><li>B. NRO taxable · FCNR(B) FX (1–5 yr) · LRS USD 250k / MTSS 30 txns (USD 2,500 each)</li><li>C. FCNR(B) taxable · NRE FX · USD 250k / 24 txns</li><li>D. NOSTRO taxable · NRE FX · USD 500k / 30 txns</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. NRO taxable · FCNR(B) FX (1–5 yr) · LRS USD 250k / MTSS 30 txns (USD 2,500 each)</span><br>IFSC = 11 chars (5th is 0); MICR = 9 digits; PAN = 10 chars; Aadhaar = 12 digits; E-Way Bill &gt; ₹50,000.</div></details>
+
+    <h3>G. Government Schemes, Small Savings, MSME &amp; Social Security</h3>
+    <details class="mcq"><summary>Q44. What are the Oct–Dec 2026 interest rates for SSY/SCSS, NSC, KVP, MIS, and PPF?</summary><ul class="mcq-opts"><li>A. 8.0% · 7.5% · 7.3% · 7.2% · 7.1%</li><li>B. 8.2% · 7.7% · 7.5% · 7.4% · 7.1%</li><li>C. 8.2% · 7.5% · 7.7% · 7.1% · 7.4%</li><li>D. 8.5% · 7.7% · 7.5% · 7.4% · 7.1%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 8.2% · 7.7% · 7.5% · 7.4% · 7.1%</span><br>KVP doubles in 115 months and has no maximum investment limit.</div></details>
+    <details class="mcq"><summary>Q45. Under revised MSME limits (1 Apr 2025), what are the investment &amp; turnover caps for Micro, Small, and Medium?</summary><ul class="mcq-opts"><li>A. ₹1/10/50 cr &amp; ₹5/50/250 cr</li><li>B. ₹2.5/25/125 cr &amp; ₹10/100/500 cr</li><li>C. ₹5/50/150 cr &amp; ₹20/100/500 cr</li><li>D. ₹2.5/20/100 cr &amp; ₹10/75/300 cr</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹2.5/25/125 cr &amp; ₹10/100/500 cr</span><br>Investment raised 2.5&times; and turnover 2&times;.</div></details>
+    <details class="mcq"><summary>Q46. What is the ECLGS 5.0 guarantee for airlines (and max loan), PM SVANidhi outlay, and PMMY Tarun Plus limit?</summary><ul class="mcq-opts"><li>A. 100% (₹100 cr) · ₹5,000 cr · ₹15 lakh</li><li>B. 90% (₹1,500 cr) · ₹7,332 cr · ₹20 lakh</li><li>C. 85% (₹1,000 cr) · ₹7,332 cr · ₹10 lakh</li><li>D. 90% (₹500 cr) · ₹13,000 cr · ₹20 lakh</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 90% (₹1,500 cr) · ₹7,332 cr · ₹20 lakh</span><br>PM SVANidhi extended to 31 Mar 2030 (₹15k/₹25k/₹50k tranches); PM Vishwakarma ₹13,000 cr (30.84L reg).</div></details>
+    <details class="mcq"><summary>Q47. What is the DAY-NRLM Revolving Fund per SHG, DRI interest rate &amp; SC/ST share, and PMFBY commercial crop premium?</summary><ul class="mcq-opts"><li>A. ₹10k–₹15k · 3% &amp; 30% · 2%</li><li>B. ₹20k–₹30k · 4% &amp; 40% · 5%</li><li>C. ₹25k–₹50k · 4% &amp; 50% · 3%</li><li>D. ₹20k–₹30k · 5% &amp; 40% · 1.5%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹20k–₹30k · 4% &amp; 40% · 5%</span><br>Banks must not insist on deposits from SC/ST borrowers under govt-sponsored schemes.</div></details>
+    <details class="mcq"><summary>Q48. What are PMJDY 12th anniversary accounts (Aug 2026), PMJJBY/PMSBY premiums, and PM-SYM monthly pension?</summary><ul class="mcq-opts"><li>A. 56.16 cr · ₹330/₹12 · ₹2,000</li><li>B. 59.09 cr · ₹436/₹20 · ₹3,000</li><li>C. 57.85 cr · ₹436/₹20 · ₹5,000</li><li>D. 62.50 cr · ₹500/₹20 · ₹3,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 59.09 cr · ₹436/₹20 · ₹3,000</span><br>PMJDY deposits ₹3.17 lakh crore; RuPay cards 41.29 crore.</div></details>
+    <details class="mcq"><summary>Q49. What is the minimum initial contribution for NPS Tier II, PFRDA Children's Week 2026 theme, and EPFO wage ceiling (17 Sep 2026)?</summary><ul class="mcq-opts"><li>A. ₹500 · Save Today · ₹21,000</li><li>B. ₹1,000 · Secure Their Future. Empower Their Dreams · ₹25,000</li><li>C. ₹250 · Financial Freedom · ₹25,000</li><li>D. ₹1,000 · Invest Early · ₹30,000</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ₹1,000 · Secure Their Future. Empower Their Dreams · ₹25,000</span><br>EDLI cover ₹7 lakh; NPS Vatsalya min ₹250/yr.</div></details>
+    <a class="back-top" href="#top">&uarr; Back to top</a>
+  </section>
+</main>
+
+<script>
+document.getElementById('themeToggle').addEventListener('click', function () {
+  var cur = document.documentElement.getAttribute('data-theme') || 'light';
+  var nxt = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', nxt);
+  try { localStorage.setItem('site_theme', nxt); } catch (e) {}
+});
+</script>
+<script src="study-tools.js" defer></script>
+<script src="quiz-tools.js" defer></script>
+<script src="ai-chat.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>

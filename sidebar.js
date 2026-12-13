@@ -21,6 +21,11 @@
       subtitle: 'IBPS RRB Scale 2 & 3 · Clubbed Current + Static FA',
     },
     {
+      href: 'fa_02_banking_rbi_mock_union.html',
+      title: 'FA 02 · Banking, RBI & Mock Union',
+      subtitle: 'IBPS RRB Scale 2 & 3 · 3-Video Set Union',
+    },
+    {
       href: 'computer_knowledge_guide.html',
       title: 'Computer Knowledge',
       subtitle: 'IBPS RRB Scale 2 (IT) · Master Guide',
