@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PK Mock Test 01: RRB SO IT 2025 PYQ (40 Qs) — IBPS RRB Scale 2 (IT)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>(function(){try{var t=localStorage.getItem('site_theme')||localStorage.getItem('fa_theme')||localStorage.getItem('ck_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="study-tools.css">
+<link rel="stylesheet" href="quiz-tools.css">
+<link rel="stylesheet" href="ai-chat.css">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --green-bg: #dcfce7;
+    --green-text: #166534;
+    --green-border: #86efac;
+    --red-bg: #fee2e2;
+    --red-text: #991b1b;
+    --red-border: #fca5a5;
+    --yellow-bg: #fef9c3;
+    --yellow-text: #854d0e;
+    --yellow-border: #fde047;
+    --code-bg: #f1f5f9;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #273449;
+    --accent: #2dd4bf;
+    --accent-soft: #042f2e;
+    --green-bg: #052e16;
+    --green-text: #86efac;
+    --green-border: #166534;
+    --red-bg: #450a0a;
+    --red-text: #fca5a5;
+    --red-border: #991b1b;
+    --yellow-bg: #422006;
+    --yellow-text: #fde047;
+    --yellow-border: #854d0e;
+    --code-bg: #1e293b;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15px;
+    overflow-x: clip;
+  }
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 8px 16px;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex: 1;
+    padding: 2px 0;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .theme-btn {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main { max-width: 1140px; margin: 0 auto; padding: 20px 18px 64px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 22px; }
+  header.hero p { margin: 0; color: var(--muted); font-size: 14px; }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .stat {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+  }
+  .stat .val { font-size: 18px; font-weight: 700; display: block; color: var(--accent); }
+  .stat .lbl { font-size: 12px; color: var(--muted); }
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  [data-theme="dark"] .btn-primary { color: #042f2e; }
+  .btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .palette-card, section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+  .palette-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .pal-btn {
+    width: 34px;
+    height: 32px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pal-btn.answered { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .pal-btn.flagged { background: var(--yellow-bg); border-color: var(--yellow-border); color: var(--yellow-text); }
+  .pal-btn.correct { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); }
+  .pal-btn.wrong { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
+
+  .q-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 76px;
+  }
+  .q-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+  .flag-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .flag-btn.flagged {
+    background: var(--yellow-bg);
+    color: var(--yellow-text);
+    border-color: var(--yellow-border);
+  }
+  .q-stem { font-weight: 600; margin-bottom: 12px; font-size: 15.2px; }
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+  }
+  .opts { display: grid; gap: 8px; }
+  .opt-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-2);
+    cursor: pointer;
+    font-size: 14.5px;
+    transition: border-color 0.12s;
+  }
+  .opt-label:hover { border-color: var(--accent); }
+  .opt-label input { margin-top: 4px; accent-color: var(--accent); }
+  .opt-label.is-selected { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-label.is-correct { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); font-weight: 600; }
+  .opt-label.is-wrong { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
+  .q-exp {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    font-size: 14px;
+    display: none;
+  }
+  .q-exp.show { display: block; }
+  .scorecard {
+    display: none;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  .scorecard.show { display: block; }
+</style>
+</head>
+<body data-sidebar-pad="flush">
+<nav class="sticky-nav" aria-label="Mock Test Navigation">
+  <div class="nav-inner">
+    <div class="chips">
+      <a class="chip" href="#q1">Q1–10</a>
+      <a class="chip" href="#q11">Q11–20</a>
+      <a class="chip" href="#q21">Q21–30</a>
+      <a class="chip" href="#q31">Q31–40</a>
+      <a class="chip" href="#scorecard">Scorecard</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">Theme</button>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <h1>PK Mock Test 01: IBPS RRB SO IT 2025 PYQ (40 Questions)</h1>
+    <p>Extracted from RRB SO IT PYQ Part 1 &amp; Part 2 • Marking: +1.00 Correct, &minus;0.25 Incorrect</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="val" id="statTimer">30:00</span><span class="lbl">Timer</span></div>
+      <div class="stat"><span class="val" id="statAnswered">0 / 40</span><span class="lbl">Answered</span></div>
+      <div class="stat"><span class="val" id="statFlagged">0</span><span class="lbl">Marked for Review</span></div>
+      <div class="stat"><span class="val" id="statScore">&mdash;</span><span class="lbl">Net Score (/40)</span></div>
+    </div>
+    <div class="controls-bar">
+      <button class="btn active" id="modeExam" type="button">Exam Mode (Submit at End)</button>
+      <button class="btn" id="modePractice" type="button">Practice Mode (Instant Answer)</button>
+      <button class="btn btn-primary" id="submitBtn" type="button">Submit Mock Test</button>
+      <button class="btn" id="resetBtn" type="button">Reset Test</button>
+    </div>
+  </header>
+
+  <section class="scorecard" id="scorecard">
+    <h2 style="margin:0 0 8px;font-size:19px;">Mock Test Result</h2>
+    <div class="stats-grid" id="resultStats"></div>
+  </section>
+
+  <section class="palette-card">
+    <strong style="font-size:13.5px;">Question Navigator (1–40)</strong>
+    <div class="palette-grid" id="paletteGrid"></div>
+  </section>
+
+  <div id="quizContainer"></div>
+</main>
+
+<script>
+(function () {
+  var QUESTIONS = [
+    {
+      id: 1, topic: "Storage / OS",
+      stem: "RAID-5 is a commonly used disk-storage configuration that provides both redundancy and efficient storage utilization by distributing error-recovery information across multiple disks. Which of the following best describes RAID-5?",
+      opts: ["Requires 2 disks, mirrors data", "Requires 4 disks, uses striping only", "Needs 3 disks and uses distributed parity", "Stores parity on a single dedicated disk"],
+      ans: 2,
+      exp: "RAID-5 requires at least 3 disks and uses block-level striping with parity distributed across all drives, enabling recovery from any single disk failure."
+    },
+    {
+      id: 2, topic: "DBMS / SQL",
+      stem: "In relational databases, set-based operations are used to compare the rows returned by two queries. Suppose you want to retrieve only the rows that exist in relation R but do not exist in relation S. Which SQL operation would you use?",
+      opts: ["R UNION S", "R INTERSECT S", "R MINUS S / R EXCEPT S", "R JOIN S"],
+      ans: 2,
+      exp: "The SQL set difference operator (MINUS in Oracle, EXCEPT in standard SQL / PostgreSQL / SQL Server) returns rows in R that do not appear in S."
+    },
+    {
+      id: 3, topic: "Data Structures",
+      stem: "In a binary tree, preorder traversal is Root &rarr; Left &rarr; Right and inorder traversal is Left &rarr; Root &rarr; Right. Given Preorder: <code>A B D E C F</code> and Inorder: <code>D B E A F C</code>, what is the Postorder traversal?",
+      opts: ["D E B F C A", "D B E F C A", "D E B C F A", "B D E A F C"],
+      ans: 0,
+      exp: "A is the root; left subtree has root B (left D, right E); right subtree has root C (left F). Postorder (Left &rarr; Right &rarr; Root) yields D E B F C A."
+    },
+    {
+      id: 4, topic: "Security",
+      stem: "Modern secure communication systems rely on cryptographic frameworks to issue and manage digital certificates, enabling authentication and encryption over networks. What does PKI stand for?",
+      opts: ["Private Key Integration", "Public Knowledge Interface", "Public Key Infrastructure", "Protected Key Institution"],
+      ans: 2,
+      exp: "PKI (Public Key Infrastructure) is the framework of roles, policies, hardware, software, and procedures needed to create, manage, distribute, and revoke digital certificates."
+    },
+    {
+      id: 5, topic: "AI / ML",
+      stem: "Generative Adversarial Networks (GANs) consist of two neural networks that compete against each other: a generator that produces synthetic data and another network that evaluates it. What role does the discriminator play?",
+      opts: ["Generates synthetic data samples", "Supervised classifier distinguishing real vs fake", "Encodes features into latent space", "Optimizes hyperparameters"],
+      ans: 1,
+      exp: "In a GAN, the discriminator acts as a binary supervised classifier trained to distinguish real dataset samples from synthetic samples created by the generator."
+    },
+    {
+      id: 6, topic: "OOP / Java & C++",
+      stem: "Which statement about Method Overriding in Java/C++ is correct?",
+      opts: ["It happens inside the same class with different parameters.", "It represents compile-time polymorphism.", "It happens between a superclass and subclass, and the method name and parameters must be identical.", "Constructors can be overridden."],
+      ans: 2,
+      exp: "Method overriding achieves runtime polymorphism when a subclass redefines a superclass method with the exact same name and parameter signature."
+    },
+    {
+      id: 7, topic: "Software Engineering",
+      stem: "A Control Flow Graph has 14 edges and 10 nodes. If there is only one connected component (P = 1), what is its Cyclomatic Complexity?",
+      opts: ["4", "6", "8", "5"],
+      ans: 1,
+      exp: "Cyclomatic Complexity V(G) = E &minus; N + 2P = 14 &minus; 10 + 2(1) = 6."
+    },
+    {
+      id: 8, topic: "Python",
+      stem: "In Python, variable lookup follows which order?",
+      opts: ["Local &rarr; Built-in &rarr; Global &rarr; Enclosing", "Local &rarr; Enclosing &rarr; Global &rarr; Built-in", "Global &rarr; Local &rarr; Enclosing &rarr; Built-in", "Built-in &rarr; Global &rarr; Enclosing &rarr; Local"],
+      ans: 1,
+      exp: "Python resolves variable names using the LEGB rule: Local &rarr; Enclosing &rarr; Global &rarr; Built-in."
+    },
+    {
+      id: 9, topic: "Java",
+      stem: "What is the main benefit of using Generics in Java?",
+      opts: ["A list can store different data types at once.", "JVM performance increases significantly.", "Type checking happens at compile time, removing the need for casting.", "Arrays of generic types can be created."],
+      ans: 2,
+      exp: "Generics enforce compile-time type safety, catching type mismatches early and eliminating explicit type casting when retrieving elements."
+    },
+    {
+      id: 10, topic: "Java",
+      stem: "Which statement about the Java <code>import</code> keyword is FALSE?",
+      opts: ["<code>import java.util.*;</code> imports all classes in <code>java.util</code>.", "It also imports classes from sub-packages like <code>java.util.regex</code>.", "<code>java.lang</code> is imported automatically.", "<code>import</code> is only for name resolution and doesn't increase bytecode size."],
+      ans: 1,
+      exp: "Wildcard imports like <code>import java.util.*;</code> only import top-level classes in <code>java.util</code> and do NOT recursively import sub-packages such as <code>java.util.regex</code>."
+    },
+    {
+      id: 11, topic: "C++",
+      stem: "Which operators in C++ use Right-to-Left associativity?",
+      opts: ["<code>+</code>", "<code>&amp;&amp;</code>", "Unary operators such as <code>++</code>, <code>!</code>, <code>*</code>", "<code>[]</code>"],
+      ans: 2,
+      exp: "Prefix unary operators (<code>++</code>, <code>!</code>, <code>*</code>, etc.) associate right-to-left, whereas binary <code>+</code>, <code>&amp;&amp;</code>, and <code>[]</code> associate left-to-right."
+    },
+    {
+      id: 12, topic: "System Admin",
+      stem: "In Microsoft Active Directory environments, administrators organize directory objects (users, groups, computers) into logical containers called Organizational Units (OUs). What is the primary purpose of an OU in Active Directory?",
+      opts: ["To show network topology", "To group objects for GPO application and delegated administration", "To act as a domain-level security boundary", "To replace DNS"],
+      ans: 1,
+      exp: "Organizational Units (OUs) group directory objects to apply Group Policy Objects (GPOs) and delegate administrative control; the Domain (not OU) is the security boundary."
+    },
+    {
+      id: 13, topic: "Cloud Computing",
+      stem: "Which cloud service model provides users with control over the operating system, storage, and deployed applications?",
+      opts: ["SaaS", "PaaS", "IaaS", "FaaS"],
+      ans: 2,
+      exp: "Infrastructure as a Service (IaaS) gives users control over the OS, storage, and deployed applications while the cloud provider manages physical hardware and hypervisors."
+    },
+    {
+      id: 14, topic: "Web / APIs",
+      stem: "Representational State Transfer (REST) maps HTTP methods to CRUD (Create, Read, Update, Delete) operations. Which set of HTTP methods correctly corresponds to CRUD?",
+      opts: ["ADD, GET, SET, REMOVE", "POST, GET, PUT, DELETE", "INSERT, SELECT, UPDATE, DROP", "CREATE, READ, UPDATE, DESTROY"],
+      ans: 1,
+      exp: "Standard RESTful CRUD mapping is POST (Create), GET (Read), PUT (Update), and DELETE (Delete)."
+    },
+    {
+      id: 15, topic: "Linux / Unix",
+      stem: "In Linux-based operating systems, which command is specifically used for searching text patterns within files?",
+      opts: ["<code>find</code>", "<code>locate</code>", "<code>grep</code>", "<code>cat</code>"],
+      ans: 2,
+      exp: "<code>grep</code> searches inside file contents for matching strings or regular expressions; <code>find</code> and <code>locate</code> search file names/paths, and <code>cat</code> prints whole files."
+    },
+    {
+      id: 16, topic: "C Programming",
+      stem: "What is the output of: <code>printf(\"|%10.5s|\", \"Programming\");</code>",
+      opts: ["<code>|Programming|</code>", "<code>|Progr&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</code>", "<code>|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Progr|</code>", "<code>|&nbsp;&nbsp;&nbsp;&nbsp;Progra|</code>"],
+      ans: 2,
+      exp: "<code>%10.5s</code> truncates \"Programming\" to 5 characters (\"Progr\") and right-aligns it in a 10-character wide field with 5 leading spaces."
+    },
+    {
+      id: 17, topic: "Virtualization",
+      stem: "What is the key difference between containers and virtual machines (VMs)?",
+      opts: ["Containers have their own OS", "VMs run on a hypervisor and have their own kernel; containers share the host kernel", "Containers are slower than VMs", "VMs cannot run on Linux"],
+      ans: 1,
+      exp: "Virtual machines run on a hypervisor with a full guest OS kernel per VM, whereas containers share the host OS kernel for lightweight isolation."
+    },
+    {
+      id: 18, topic: "Software Engineering",
+      stem: "During the software development lifecycle, which type of testing ensures that new features or modifications do not unintentionally break or degrade existing functionality?",
+      opts: ["Unit", "Integration", "Regression", "Beta"],
+      ans: 2,
+      exp: "Regression testing re-runs tests after code changes to confirm that existing functionality continues to work as expected."
+    },
+    {
+      id: 19, topic: "Computer Networks",
+      stem: "Which field in the User Datagram Protocol (UDP) header is used to verify whether transmitted data has been corrupted in transit?",
+      opts: ["Sequence Number", "Window Size", "Checksum", "Acknowledgment Number"],
+      ans: 2,
+      exp: "The UDP header includes a 16-bit Checksum for error detection; Sequence Number, Window Size, and Acknowledgment Number belong to TCP."
+    },
+    {
+      id: 20, topic: "Web Design / CSS",
+      stem: "Which Cascading Style Sheets (CSS) rule removes the default underline from hyperlinks?",
+      opts: ["<code>a { text-decoration: none; }</code>", "<code>a { font-style: no-underline; }</code>", "<code>a { text-align: normal; }</code>", "<code>a { underline: hidden; }</code>"],
+      ans: 0,
+      exp: "Setting <code>text-decoration: none;</code> on anchor (<code>a</code>) elements removes the browser's default hyperlink underline."
+    },
+    {
+      id: 21, topic: "Computer Architecture",
+      stem: "Cray-1 supercomputer belongs to which generation of computers?",
+      opts: ["First", "Second", "Third", "Fourth"],
+      ans: 3,
+      exp: "Introduced in 1976 using LSI/VLSI integrated circuits, the Cray-1 belongs to the Fourth Generation of computers."
+    },
+    {
+      id: 22, topic: "Algorithms",
+      stem: "Which shortest-path algorithm is specifically designed to compute minimum-cost paths even when edges have negative weights (provided there are no negative-weight cycles)?",
+      opts: ["Dijkstra", "Bellman-Ford", "Prim", "Kruskal"],
+      ans: 1,
+      exp: "Bellman-Ford handles negative edge weights and detects negative-weight cycles, whereas Dijkstra's algorithm requires non-negative weights."
+    },
+    {
+      id: 23, topic: "Computer Networks",
+      stem: "Which of the following represents the correct subnet mask for a <code>/24</code> IPv4 network?",
+      opts: ["255.0.0.0", "255.255.0.0", "255.255.254.0", "255.255.255.0"],
+      ans: 3,
+      exp: "A <code>/24</code> prefix sets the first 24 bits to 1 and the last 8 bits to 0, yielding <code>255.255.255.0</code>."
+    },
+    {
+      id: 24, topic: "IT Governance / Law",
+      stem: "Under the Digital Personal Data Protection (DPDP) Act, 2023, which role determines how and why personal data is processed and holds primary responsibility for lawful handling?",
+      opts: ["Data Processor", "Data Fiduciary", "Consent Manager", "Data Principal"],
+      ans: 1,
+      exp: "Under the DPDP Act 2023, the Data Fiduciary determines the purpose and means of processing personal data and bears primary compliance responsibility."
+    },
+    {
+      id: 25, topic: "Computer Networks",
+      stem: "Which email protocol allows users to access the same mailbox across multiple devices while keeping messages synchronized on the server?",
+      opts: ["POP3", "IMAP", "SMTP", "FTP"],
+      ans: 1,
+      exp: "IMAP (Internet Message Access Protocol) keeps messages on the server and synchronizes folders/read state across multiple devices, unlike POP3."
+    },
+    {
+      id: 26, topic: "Data Governance",
+      stem: "In data analytics and governance, what does 'data lineage' refer to?",
+      opts: ["Tracking only data quality", "Tracking data from origin to destination and transformations", "Tracking user access logs", "Tracking storage usage"],
+      ans: 1,
+      exp: "Data lineage tracks the complete lifecycle of data: its origin, movement across systems, and every transformation applied."
+    },
+    {
+      id: 27, topic: "Computer Networks",
+      stem: "Which of the following is NOT a valid SMTP port?",
+      opts: ["25", "587", "2525", "660"],
+      ans: 3,
+      exp: "Ports 25 (SMTP relay), 587 (SMTP submission), and 2525 (alternative SMTP submission) are valid SMTP ports; 660 is not."
+    },
+    {
+      id: 28, topic: "Algorithms",
+      stem: "What is the fundamental difference between a Minimum Spanning Tree (MST) and a Shortest Path?",
+      opts: ["MST minimizes total edge weight across all nodes; shortest path minimizes distance between two nodes", "Both minimize total edge weight everywhere", "Shortest path covers all nodes; MST covers only two nodes", "They are the same"],
+      ans: 0,
+      exp: "An MST connects all vertices with minimum total edge weight, whereas a shortest path minimizes weight between a specific source and destination pair."
+    },
+    {
+      id: 29, topic: "Linux / Unix",
+      stem: "In Unix shell scripting, what does the special variable <code>$#</code> represent?",
+      opts: ["Exit status of last command", "Number of arguments passed", "Name of the script", "Last argument value"],
+      ans: 1,
+      exp: "<code>$#</code> holds the count of positional arguments passed to the script (<code>$?</code> is exit status, <code>$0</code> is script name)."
+    },
+    {
+      id: 30, topic: "Operating Systems",
+      stem: "According to Coffman's conditions for deadlock, which of the following is NOT one of the four necessary conditions?",
+      opts: ["Mutual exclusion", "Circular wait", "Preemption allowed", "Hold and wait"],
+      ans: 2,
+      exp: "Coffman's four conditions are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait; allowing preemption prevents deadlock."
+    },
+    {
+      id: 31, topic: "Security",
+      stem: "Which characteristic best describes a cryptographic hash function?",
+      opts: ["It must be reversible", "It generates random output", "It must be collision-resistant", "It encrypts data"],
+      ans: 2,
+      exp: "Cryptographic hash functions are deterministic, one-way (irreversible), and collision-resistant (infeasible to find two inputs with the same digest)."
+    },
+    {
+      id: 32, topic: "Algorithms",
+      stem: "Which Big-O time complexity grows fastest as input size <code>n</code> increases?",
+      opts: ["<code>O(log n)</code>", "<code>O(n)</code>", "<code>O(n log n)</code>", "<code>O(2^n)</code>"],
+      ans: 3,
+      exp: "Exponential complexity <code>O(2^n)</code> grows much faster than logarithmic, linear, or linearithmic complexities."
+    },
+    {
+      id: 33, topic: "Linux / Unix",
+      stem: "What does the Linux file permission string <code>-rwxr--r--</code> indicate?",
+      opts: ["Only owner can read", "Everyone can execute", "Owner has full permission", "Group can write"],
+      ans: 2,
+      exp: "<code>rwx</code> (owner) = read, write, execute (full permission); <code>r--</code> (group) = read only; <code>r--</code> (others) = read only."
+    },
+    {
+      id: 34, topic: "Computer Networks",
+      stem: "During TCP slow start, how does the congestion window grow?",
+      opts: ["Linearly per RTT", "Exponentially per RTT", "Randomly", "Only when packet loss occurs"],
+      ans: 1,
+      exp: "During TCP slow start, the congestion window increases by 1 MSS per ACK, effectively doubling every Round-Trip Time (exponential growth)."
+    },
+    {
+      id: 35, topic: "Distributed Systems",
+      stem: "According to the CAP theorem, during a network partition a distributed system must choose between:",
+      opts: ["Consistency and latency", "Availability and performance", "Consistency and availability", "Durability and atomicity"],
+      ans: 2,
+      exp: "The CAP theorem states that in the presence of a network Partition (P), a distributed store must trade off between Consistency (C) and Availability (A)."
+    },
+    {
+      id: 36, topic: "AI / ML",
+      stem: "In machine learning, high bias and low variance indicate:",
+      opts: ["Underfitting", "Overfitting", "Good generalization", "Data leakage"],
+      ans: 0,
+      exp: "High bias with low variance means the model is too simple to capture the underlying trend in the data, resulting in underfitting."
+    },
+    {
+      id: 37, topic: "Operating Systems",
+      stem: "Which POSIX/Linux signal typically terminates a process gracefully, allowing cleanup?",
+      opts: ["<code>SIGKILL</code>", "<code>SIGSTOP</code>", "<code>SIGTERM</code>", "<code>SIGSEGV</code>"],
+      ans: 2,
+      exp: "<code>SIGTERM</code> (15) requests termination and can be caught by a signal handler for cleanup, whereas <code>SIGKILL</code> (9) forces immediate termination."
+    },
+    {
+      id: 38, topic: "Data Structures",
+      stem: "Which property ensures balanced height in a Red-Black Tree?",
+      opts: ["All leaves must have equal depth", "Root is always black", "No red node has a red child", "Every path from root to leaf has the same number of black nodes"],
+      ans: 3,
+      exp: "Equal black-height on every root-to-leaf path (combined with no two consecutive red nodes) guarantees the longest path is at most 2&times; the shortest path, keeping height <code>O(log n)</code>."
+    },
+    {
+      id: 39, topic: "AI / ML",
+      stem: "In gradient descent optimization, what does the learning rate control?",
+      opts: ["Model complexity", "Size of parameter update per iteration", "Number of features", "Training data size"],
+      ans: 1,
+      exp: "The learning rate scales the gradient at each step, directly determining the step size of parameter updates per iteration."
+    },
+    {
+      id: 40, topic: "Data Structures",
+      stem: "Which statement about a binary heap is correct?",
+      opts: ["It is always a complete binary tree", "It is always a full binary tree", "An inorder traversal gives sorted output", "It supports O(1) deletion of minimum element"],
+      ans: 0,
+      exp: "A binary heap is always a complete binary tree (all levels filled except possibly the last, filled left-to-right); deleting min/max takes <code>O(log n)</code>."
+    }
+  ];
+
+  var state = { mode: 'exam', submitted: false, answers: {}, flagged: {}, secondsLeft: 30 * 60, timerId: null };
+  var container = document.getElementById('quizContainer');
+  var paletteGrid = document.getElementById('paletteGrid');
+
+  function render() {
+    container.innerHTML = '';
+    paletteGrid.innerHTML = '';
+    QUESTIONS.forEach(function (q, idx) {
+      var pb = document.createElement('button');
+      pb.type = 'button';
+      pb.className = 'pal-btn';
+      pb.textContent = q.id;
+      pb.id = 'pal_' + q.id;
+      pb.addEventListener('click', function () {
+        document.getElementById('q' + q.id).scrollIntoView({ behavior: 'smooth' });
+      });
+      paletteGrid.appendChild(pb);
+
+      var card = document.createElement('div');
+      card.className = 'q-card';
+      card.id = 'q' + q.id;
+
+      var head = document.createElement('div');
+      head.className = 'q-head';
+      head.innerHTML = '<span class="q-num">Question ' + q.id + ' &middot; ' + q.topic + '</span>';
+
+      var flagBtn = document.createElement('button');
+      flagBtn.type = 'button';
+      flagBtn.className = 'flag-btn';
+      flagBtn.textContent = 'Mark for Review';
+      flagBtn.addEventListener('click', function () {
+        state.flagged[q.id] = !state.flagged[q.id];
+        flagBtn.classList.toggle('flagged', !!state.flagged[q.id]);
+        flagBtn.textContent = state.flagged[q.id] ? 'Marked' : 'Mark for Review';
+        updateStatus();
+      });
+      head.appendChild(flagBtn);
+      card.appendChild(head);
+
+      var stem = document.createElement('div');
+      stem.className = 'q-stem';
+      stem.innerHTML = q.stem;
+      card.appendChild(stem);
+
+      var optsDiv = document.createElement('div');
+      optsDiv.className = 'opts';
+      var letters = ['A', 'B', 'C', 'D'];
+      q.opts.forEach(function (optHtml, oIdx) {
+        var lbl = document.createElement('label');
+        lbl.className = 'opt-label';
+        lbl.dataset.qid = q.id;
+        lbl.dataset.oidx = oIdx;
+        var inp = document.createElement('input');
+        inp.type = 'radio';
+        inp.name = 'q_' + q.id;
+        inp.value = oIdx;
+        inp.addEventListener('change', function () {
+          if (state.submitted) return;
+          state.answers[q.id] = oIdx;
+          refreshQuestion(q.id);
+          updateStatus();
+        });
+        var span = document.createElement('span');
+        span.innerHTML = '<strong>(' + letters[oIdx] + ')</strong> ' + optHtml;
+        lbl.appendChild(inp);
+        lbl.appendChild(span);
+        optsDiv.appendChild(lbl);
+      });
+      card.appendChild(optsDiv);
+
+      var expDiv = document.createElement('div');
+      expDiv.className = 'q-exp';
+      expDiv.id = 'exp_' + q.id;
+      expDiv.innerHTML = '<strong>Answer: (' + letters[q.ans] + ')</strong> &mdash; ' + q.exp;
+      card.appendChild(expDiv);
+
+      container.appendChild(card);
+    });
+    updateStatus();
+  }
+
+  function refreshQuestion(qid) {
+    var q = QUESTIONS[qid - 1];
+    var card = document.getElementById('q' + qid);
+    var labels = card.querySelectorAll('.opt-label');
+    var chosen = state.answers[qid];
+    var showFeedback = state.submitted || (state.mode === 'practice' && chosen !== undefined);
+
+    labels.forEach(function (lbl) {
+      var oIdx = parseInt(lbl.dataset.oidx, 10);
+      lbl.classList.remove('is-selected', 'is-correct', 'is-wrong');
+      if (chosen === oIdx) lbl.classList.add('is-selected');
+      if (showFeedback) {
+        if (oIdx === q.ans) lbl.classList.add('is-correct');
+        else if (chosen === oIdx) lbl.classList.add('is-wrong');
+      }
+    });
+
+    var exp = document.getElementById('exp_' + qid);
+    exp.classList.toggle('show', showFeedback);
+  }
+
+  function updateStatus() {
+    var answeredCount = Object.keys(state.answers).length;
+    var flaggedCount = Object.keys(state.flagged).filter(function (k) { return state.flagged[k]; }).length;
+    document.getElementById('statAnswered').textContent = answeredCount + ' / 40';
+    document.getElementById('statFlagged').textContent = flaggedCount;
+
+    QUESTIONS.forEach(function (q) {
+      var pb = document.getElementById('pal_' + q.id);
+      pb.classList.remove('answered', 'flagged', 'correct', 'wrong');
+      if (state.submitted) {
+        if (state.answers[q.id] === q.ans) pb.classList.add('correct');
+        else if (state.answers[q.id] !== undefined) pb.classList.add('wrong');
+      } else {
+        if (state.flagged[q.id]) pb.classList.add('flagged');
+        else if (state.answers[q.id] !== undefined) pb.classList.add('answered');
+      }
+    });
+  }
+
+  function submitTest() {
+    state.submitted = true;
+    clearInterval(state.timerId);
+    var correct = 0, wrong = 0, unattempted = 0;
+    QUESTIONS.forEach(function (q) {
+      var c = state.answers[q.id];
+      if (c === undefined) unattempted++;
+      else if (c === q.ans) correct++;
+      else wrong++;
+      refreshQuestion(q.id);
+    });
+    var net = (correct - wrong * 0.25).toFixed(2);
+    var acc = (correct + wrong) ? ((correct / (correct + wrong)) * 100).toFixed(1) : '0.0';
+    document.getElementById('statScore').textContent = net;
+    document.getElementById('resultStats').innerHTML =
+      '<div class="stat"><span class="val">' + net + ' / 40</span><span class="lbl">Net Score (+1 / -0.25)</span></div>' +
+      '<div class="stat"><span class="val">' + correct + '</span><span class="lbl">Correct</span></div>' +
+      '<div class="stat"><span class="val">' + wrong + '</span><span class="lbl">Incorrect</span></div>' +
+      '<div class="stat"><span class="val">' + unattempted + '</span><span class="lbl">Unattempted</span></div>' +
+      '<div class="stat"><span class="val">' + acc + '%</span><span class="lbl">Accuracy</span></div>';
+    document.getElementById('scorecard').classList.add('show');
+    updateStatus();
+    document.getElementById('scorecard').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function startTimer() {
+    clearInterval(state.timerId);
+    state.timerId = setInterval(function () {
+      if (state.submitted) return;
+      state.secondsLeft--;
+      if (state.secondsLeft <= 0) {
+        document.getElementById('statTimer').textContent = '00:00';
+        submitTest();
+        return;
+      }
+      var m = Math.floor(state.secondsLeft / 60);
+      var s = state.secondsLeft % 60;
+      document.getElementById('statTimer').textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    }, 1000);
+  }
+
+  document.getElementById('modeExam').addEventListener('click', function () {
+    state.mode = 'exam';
+    this.classList.add('active');
+    document.getElementById('modePractice').classList.remove('active');
+    QUESTIONS.forEach(function (q) { refreshQuestion(q.id); });
+  });
+  document.getElementById('modePractice').addEventListener('click', function () {
+    state.mode = 'practice';
+    this.classList.add('active');
+    document.getElementById('modeExam').classList.remove('active');
+    QUESTIONS.forEach(function (q) { refreshQuestion(q.id); });
+  });
+  document.getElementById('submitBtn').addEventListener('click', submitTest);
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    state.submitted = false;
+    state.answers = {};
+    state.flagged = {};
+    state.secondsLeft = 30 * 60;
+    document.getElementById('statTimer').textContent = '30:00';
+    document.getElementById('statScore').textContent = '\u2014';
+    document.getElementById('scorecard').classList.remove('show');
+    render();
+    startTimer();
+  });
+
+  render();
+  startTimer();
+})();
+</script>
+<script src="study-tools.js" defer></script>
+<script src="quiz-tools.js" defer></script>
+<script src="ai-chat.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>

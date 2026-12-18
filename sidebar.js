@@ -48,6 +48,12 @@
       subtitle: 'IBPS RRB SO IT Scale 2 · Prof. Knowledge',
       group: 'Professional Knowledge (IT)',
     },
+    {
+      href: 'pk_mock_it_pyq_40.html',
+      title: 'PK Mock 01 · IT PYQ (40 Qs)',
+      subtitle: 'IBPS RRB SO IT · Interactive Mock Test',
+      group: 'Professional Knowledge (IT)',
+    },
   ];
 
   const THEME_KEY = 'site_theme';
