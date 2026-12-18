@@ -157,22 +157,28 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 18px;
+    padding: 20px 22px;
     margin-bottom: 18px;
     box-shadow: var(--shadow);
   }
   section.card h2 {
-    margin: 0 0 10px;
-    font-size: 18px;
+    margin: 0 0 12px;
+    font-size: 18.5px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 8px;
   }
-  section.card h3 { margin: 18px 0 8px; font-size: 15.5px; color: var(--accent); }
+  section.card h3 {
+    margin: 20px 0 8px;
+    font-size: 15.5px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+  }
   p { margin: 0 0 10px; }
-  ul, ol { margin: 6px 0 12px; padding-left: 20px; }
-  li { margin-bottom: 8px; }
+  ul, ol { margin: 6px 0 14px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
   .badge {
     display: inline-block;
     padding: 2px 8px;
@@ -190,16 +196,16 @@
     border-left: 4px solid var(--trap-border);
     background: var(--trap-bg);
     color: var(--trap-text);
-    padding: 11px 14px;
+    padding: 10px 14px;
     border-radius: 6px;
-    margin: 14px 0;
+    margin: 12px 0;
     font-size: 13.8px;
   }
   .table-wrap {
     width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    margin: 10px 0;
+    margin: 10px 0 14px;
     border: 1px solid var(--border);
     border-radius: 8px;
   }
@@ -217,12 +223,12 @@
       <a class="chip" href="#s2">2. Basel III &amp; CA/OD</a>
       <a class="chip" href="#s3">3. PSL Granular</a>
       <a class="chip" href="#s4">4. IRACP, ECL &amp; RP</a>
-      <a class="chip" href="#s5">5. Conduct, Mis-Selling &amp; IO</a>
+      <a class="chip" href="#s5">5. Conduct &amp; IO</a>
       <a class="chip" href="#s6">6. Currency &amp; Polymer</a>
-      <a class="chip" href="#s7">7. MSME, CGFMU &amp; SHG</a>
-      <a class="chip" href="#s8">8. Gold, Green, Branch &amp; Board</a>
-      <a class="chip" href="#s9">9. Payments, PPI, ATM &amp; Rates</a>
-      <a class="chip" href="#s10">10. Companies Act, HUF &amp; Relations</a>
+      <a class="chip" href="#s7">7. MSME &amp; SHG Schemes</a>
+      <a class="chip" href="#s8">8. Gold, Green &amp; Board</a>
+      <a class="chip" href="#s9">9. Payments, PPI &amp; Rates</a>
+      <a class="chip" href="#s10">10. Companies Act, HUF &amp; Law</a>
     </div>
     <button class="theme-btn" id="themeToggle" type="button">Theme</button>
   </div>
@@ -231,90 +237,153 @@
 <main>
   <header class="hero">
     <h1>FA 03: Marathon Revision — Missing &amp; Expanded 2026 Topics</h1>
-    <p>Extracted from the 2h44m Financial Awareness Marathon &bull; Covers every topic missing or only partially covered in FA 02 &bull; Verified against latest RBI, PIB &amp; Statutory Rules</p>
+    <p>Clean, first-read revision guide from the 2h44m Marathon session &bull; Every short form expanded in brackets &bull; Verified against latest RBI, PIB &amp; Statutory Rules</p>
     <div class="stats-grid">
       <div class="stat"><span class="val">10 Units</span><span class="lbl">Zero Overlap with FA 02</span></div>
       <div class="stat"><span class="val">2026–27</span><span class="lbl">RBI Master Directions</span></div>
-      <div class="stat"><span class="val">PIB Nov 26</span><span class="lbl">13 MSME &amp; SHG Schemes</span></div>
-      <div class="stat"><span class="val">Verified</span><span class="lbl">Internet Fact-Checked</span></div>
+      <div class="stat"><span class="val">13 Schemes</span><span class="lbl">PIB Nov 2026 Updates</span></div>
+      <div class="stat"><span class="val">All Expanded</span><span class="lbl">Full Forms in Brackets</span></div>
     </div>
     <input class="search-box" id="quickSearch" type="search" placeholder="Instant filter chapters (e.g. ECLGS, HUF, Polymer, Basel, UCB, WLAO, Gold LTV, IRACP, ECL, CGTMSE, TReDS, Companies Act)...">
   </header>
 
   <!-- SECTION 1 -->
   <section class="card" id="s1">
-    <h2>1. 64th Monetary Policy Committee (MPC) — Quarterly Projections, Votes &amp; FX/FDI Measures <span class="badge badge-upd">Dec 2026</span></h2>
-    <p>Beyond the headline rates covered in FA 02, the 64th Monetary Policy Committee (MPC) meeting (2–4 December 2026, chaired by Reserve Bank of India (RBI) Governor Sanjay Malhotra) released granular quarterly forecasts, dissent votes, and 5 developmental/regulatory announcements.</p>
+    <h2>1. 64th Monetary Policy Committee (MPC) — Quarterly Forecasts, Votes &amp; FX/FDI Measures <span class="badge badge-upd">Dec 2026</span></h2>
+    <p>Beyond the headline rates covered in FA 02, the 64th Monetary Policy Committee (MPC) meeting (2–4 December 2026, chaired by Reserve Bank of India (RBI) Governor Sanjay Malhotra) released quarterly projections, individual voting records, and 5 developmental/regulatory announcements.</p>
 
-    <h3>Quarterly Real GDP &amp; CPI Inflation Projections</h3>
+    <h3>Quarterly Real Gross Domestic Product (GDP) &amp; Consumer Price Index (CPI) Projections</h3>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Period</th><th>Real GDP Growth Forecast</th><th>CPI Inflation Forecast</th><th>Key Context</th></tr>
+          <tr><th>Period</th><th>Real GDP Growth</th><th>CPI Inflation</th><th>Key Context</th></tr>
         </thead>
         <tbody>
-          <tr><td>Q2 FY 2026–27 (Actual)</td><td>7.9%</td><td>—</td><td>Sep 2026 CPI: 5.5% (Core 4.3%); Oct 2026 CPI: 6.1% (breached 6% upper band)</td></tr>
-          <tr><td>FY 2026–27 (Full Year)</td><td>7.5%</td><td>5.3%</td><td>FY27 Core Inflation projection: 4.3%; RBI Target: 4% (Band: 2%–6%)</td></tr>
+          <tr><td>Q2 Financial Year (FY) 2026–27 (Actual)</td><td>7.9%</td><td>—</td><td>Sep 2026 CPI: 5.5% (Core 4.3%); Oct 2026 CPI: 6.1% (breached 6% upper band)</td></tr>
+          <tr><td>FY 2026–27 (Full Year)</td><td>7.5%</td><td>5.3%</td><td>FY27 Core Inflation forecast: 4.3%; RBI Target: 4% (Tolerance Band: 2%–6%)</td></tr>
           <tr><td>Q3 FY 2026–27</td><td>7.5%</td><td>6.3%</td><td>Oct 2026 Core CPI: 4.5%</td></tr>
-          <tr><td>Q4 FY 2026–27</td><td>7.1%</td><td>6.1%</td><td>MPC Minutes release: 18 Dec 2026</td></tr>
-          <tr><td>Q1 FY 2027–28</td><td>7.2%</td><td>5.8%</td><td>Next MPC Meeting: 3–5 Feb 2027</td></tr>
-          <tr><td>Q2 FY 2027–28</td><td>7.3%</td><td>5.3%</td><td>Cumulative hike: 75 bps (Oct 25 bps + Dec 50 bps)</td></tr>
+          <tr><td>Q4 FY 2026–27</td><td>7.1%</td><td>6.1%</td><td>MPC Minutes release: 18 December 2026</td></tr>
+          <tr><td>Q1 FY 2027–28</td><td>7.2%</td><td>5.8%</td><td>Next MPC Meeting: 3–5 February 2027</td></tr>
+          <tr><td>Q2 FY 2027–28</td><td>7.3%</td><td>5.3%</td><td>Cumulative hike: 75 basis points (bps) [Oct 25 bps + Dec 50 bps]</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h3>MPC Voting Record (5:1 on both Rate &amp; Stance)</h3>
     <ul>
-      <li><strong>MPC Voting Breakdown (5:1 on both Rate &amp; Stance):</strong> 6 members — Sanjay Malhotra (Chair), Dr. Poonam Gupta, Indranil Bhattacharyya, Dr. Nagesh Kumar, Saugata Bhattacharya, Prof. Ram Singh. On the 50 bps Repo hike, <strong>Dr. Nagesh Kumar</strong> dissented (voted for 25 bps); on retaining Calibrated Tightening, <strong>Prof. Ram Singh</strong> dissented (voted for Neutral).</li>
-      <li><strong>General-Purpose Bonds by Banks (Draft, Proposed Effective 1 April 2027):</strong> Commercial Banks and Small Finance Banks (SFBs) may issue INR bonds with original maturity &gt; 1 year up to <strong>25% of Tier 1 Capital</strong> (min call option 3 years; Statutory Liquidity Ratio (SLR) exempted; Cash Reserve Ratio (CRR) 3 percentage points below applicable CRR; eligible investors Qualified Institutional Buyers (QIBs); no DICGC cover). Minimum maturity of Long-Term Bonds (LTBs) for infrastructure and affordable housing reduced from <strong>7 years to 5 years</strong>.</li>
-      <li><strong>Account Aggregator (AA) Expansion:</strong> Proposed inclusion of joint deposit accounts (2+ individuals) and legal-entity deposit accounts. NBFC-AA framework (introduced 2016, regulated by RBI, min Net Owned Fund (NOF) ₹2 crore) enables consent-based sharing between Financial Information Providers (FIPs) and Financial Information Users (FIUs).</li>
-      <li><strong>Single Access Route for FPI Debt:</strong> Replaces General Route and Voluntary Retention Route (VRR) for fresh Foreign Portfolio Investment (FPI) in eligible corporate debt securities (money market excluded; removes ceilings, issue-wise limits, and min residual maturity). Non-Resident Indians (NRIs), Overseas Citizens of India (OCIs), and eligible Persons Resident Outside India (PROIs) can invest in eligible corporate debt without FPI registration.</li>
-      <li><strong>Customer Service Mechanism for Foreign Exchange (Effective 1 January 2027):</strong> Foreign Exchange Department (FED), RBI (building on FinQuery) provides a walk-in help desk (3:30 PM–4:30 PM working days), quarterly trade-association interaction, monthly 1-hour virtual customer interaction, and dedicated email IDs.</li>
-      <li><strong>Digitisation of Old FDI Records (Effective 1 January 2027):</strong> Historical Foreign Direct Investment (FDI) records (from 1 June 2000) accessible electronically on the Foreign Investment Reporting and Management System (FIRMS, introduced 2018) with Electronic Foreign Investment Acknowledgement (e-FIA) via Authorised Dealer (AD) Banks (Foreign Currency Gross Provisional Return — FC-GPR).</li>
+      <li><strong>6 Members:</strong> Sanjay Malhotra (Chair), Dr. Poonam Gupta, Indranil Bhattacharyya, Dr. Nagesh Kumar, Saugata Bhattacharya, and Prof. Ram Singh.</li>
+      <li><strong>Rate Vote (5:1):</strong> 5 members voted for a 50 basis points (bps) Repo Rate hike; <strong>Dr. Nagesh Kumar</strong> dissented (voted for 25 bps).</li>
+      <li><strong>Stance Vote (5:1):</strong> 5 members voted to retain Calibrated Tightening; <strong>Prof. Ram Singh</strong> dissented (voted for Neutral).</li>
+    </ul>
+
+    <h3>Developmental &amp; Regulatory Measures (4 December 2026)</h3>
+    <ul>
+      <li><strong>General-Purpose Bonds by Banks (Draft, Proposed Effective 1 April 2027):</strong>
+        <ul>
+          <li>Commercial Banks and Small Finance Banks (SFBs) may issue Indian Rupee (INR) bonds with original maturity &gt; 1 year up to <strong>25% of Tier 1 Capital</strong>.</li>
+          <li>Minimum call option period: <strong>3 years</strong>; Statutory Liquidity Ratio (SLR) exempted; Cash Reserve Ratio (CRR) 3 percentage points below applicable CRR.</li>
+          <li>Eligible investors: Qualified Institutional Buyers (QIBs); Deposit Insurance and Credit Guarantee Corporation (DICGC) insurance is NOT available.</li>
+          <li>Long-Term Bonds (LTBs) for infrastructure and affordable housing: minimum original maturity reduced from <strong>7 years to 5 years</strong>.</li>
+        </ul>
+      </li>
+      <li><strong>Account Aggregator (AA) Ecosystem Expansion:</strong>
+        <ul>
+          <li>Proposed inclusion of joint deposit accounts (2+ individuals) and deposit accounts held by legal entities.</li>
+          <li>Non-Banking Financial Company – Account Aggregator (NBFC-AA) framework (introduced 2016, regulated by RBI, minimum Net Owned Fund (NOF) ₹2 crore) enables consent-based data sharing between Financial Information Providers (FIPs) and Financial Information Users (FIUs).</li>
+        </ul>
+      </li>
+      <li><strong>Single Access Route for Foreign Portfolio Investment (FPI) Debt:</strong>
+        <ul>
+          <li>Replaces the General Route and Voluntary Retention Route (VRR) for fresh Foreign Portfolio Investment (FPI) in eligible corporate debt securities (money market instruments excluded).</li>
+          <li>Removes investment ceilings, issue-wise limits, and minimum residual maturity requirements.</li>
+          <li>Non-Resident Indians (NRIs), Overseas Citizens of India (OCIs), and eligible Persons Resident Outside India (PROIs) can invest in eligible corporate debt without FPI registration.</li>
+        </ul>
+      </li>
+      <li><strong>Customer Service Mechanism for Foreign Exchange (Effective 1 January 2027):</strong>
+        <ul>
+          <li>Managed by RBI's Foreign Exchange Department (FED), building on the FinQuery fintech interaction model.</li>
+          <li>Walk-in help desk: 3:30 PM–4:30 PM on working days; Quarterly interaction with trade associations; Monthly 1-hour virtual customer interaction; Dedicated email IDs.</li>
+        </ul>
+      </li>
+      <li><strong>Digitisation of Old Foreign Direct Investment (FDI) Records (Effective 1 January 2027):</strong>
+        <ul>
+          <li>Historical FDI records (from 1 June 2000) made accessible electronically on the Foreign Investment Reporting and Management System (FIRMS, introduced 2018).</li>
+          <li>Electronic Foreign Investment Acknowledgement (e-FIA) issued; requests submitted through Authorised Dealer (AD) Banks (Foreign Currency Gross Provisional Return — FC-GPR).</li>
+        </ul>
+      </li>
     </ul>
   </section>
 
   <!-- SECTION 2 -->
   <section class="card" id="s2">
-    <h2>2. Basel III (Oct 2026 Updates) &amp; CA/OD ₹10 Crore Threshold <span class="badge badge-exam">Prudential Norms</span></h2>
+    <h2>2. Basel III (October 2026 Updates) &amp; Current Account / Overdraft ₹10 Crore Rule <span class="badge badge-exam">Prudential Norms</span></h2>
     <h3>Global Basel III vs. India (RBI) Minimum Capital (% of Risk-Weighted Assets — RWA)</h3>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Capital Requirement</th><th>Global Basel III</th><th>India (RBI)</th><th>Key Notes</th></tr>
+          <tr><th>Capital Requirement</th><th>Global Basel III</th><th>India (RBI)</th><th>Meaning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Common Equity Tier 1 (CET1)</td><td>4.5%</td><td>5.5%</td><td>Core going-concern loss-absorbing capital</td></tr>
-          <tr><td>Tier 1 Capital (CET1 + AT1)</td><td>6.0%</td><td>7.0%</td><td>Additional Tier 1 (AT1) = hybrid loss-absorbing capital</td></tr>
+          <tr><td>Common Equity Tier 1 (CET1)</td><td>4.5%</td><td>5.5%</td><td>Highest-quality going-concern loss-absorbing capital</td></tr>
+          <tr><td>Tier 1 Capital (CET1 + AT1)</td><td>6.0%</td><td>7.0%</td><td>Additional Tier 1 (AT1) is hybrid loss-absorbing capital</td></tr>
           <tr><td>Total Capital (Tier 1 + Tier 2)</td><td>8.0%</td><td>9.0%</td><td>Tier 2 absorbs losses in winding up</td></tr>
           <tr><td>Capital Conservation Buffer (CCB)</td><td>2.5%</td><td>2.5%</td><td>Plus Countercyclical Buffer (0%–2.5%) &amp; D-SIB surcharge</td></tr>
           <tr><td>Total Effective Capital</td><td>10.5%</td><td>11.5%</td><td>Basel I (1988, 8% CAR); Basel II (2004, 3 Pillars)</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h3>Liquidity, Leverage &amp; October 2026 Basel III Updates (Effective 1 April 2027)</h3>
     <ul>
-      <li><strong>Basel III Liquidity &amp; Leverage Ratios:</strong> Liquidity Coverage Ratio (LCR) = High Quality Liquid Assets (HQLA) &divide; Net Cash Outflows (30 days) &ge; 100% (daily monitoring); Net Stable Funding Ratio (NSFR) = Available Stable Funding &divide; Required Stable Funding &ge; 100% (monthly monitoring).</li>
-      <li><strong>RBI Basel III Updates (October 2026 — Effective 1 April 2027):</strong> Updates calculation of total leverage exposure (derivatives, securities financing transactions, off-balance-sheet items), New Standardised Approach for Operational Risk, and Counterparty Credit Risk (CCR). Minimum Leverage Ratio = (Tier 1 Capital &divide; Total Exposure) &times; 100: <strong>4.0%</strong> for Domestic Systemically Important Banks (D-SIBs), <strong>3.5%</strong> for other covered banks, and <strong>3.5% + applicable buffer</strong> for Indian branches of G-SIBs.</li>
-      <li><strong>RBI Doubles Current Account (CA) / Overdraft (OD) Threshold (Effective 1 April 2026):</strong> Under Master Direction — Credit Facilities (Statutory &amp; Other Restrictions), threshold doubled from ₹5 crore to <strong>₹10 crore</strong>. Borrowers with aggregate banking exposure &lt; ₹10 crore face unrestricted CA/OD operations; borrowers with exposure &ge; ₹10 crore can hold full CA/OD accounts ONLY with lenders providing <strong>&ge; 10%</strong> of aggregate exposure (others may operate Collection Accounts only).</li>
+      <li><strong>Liquidity Coverage Ratio (LCR):</strong> High Quality Liquid Assets (HQLA) &divide; Net Cash Outflows (30 days) &ge; 100% (monitored daily).</li>
+      <li><strong>Net Stable Funding Ratio (NSFR):</strong> Available Stable Funding &divide; Required Stable Funding &ge; 100% (monitored monthly).</li>
+      <li><strong>October 2026 RBI Updates (Effective 1 April 2027):</strong> Updates calculation of total leverage exposure (derivatives, securities financing transactions, off-balance-sheet items), introduces New Standardised Approach for Operational Risk, and updates Counterparty Credit Risk (CCR).</li>
+      <li><strong>Minimum Leverage Ratio:</strong> Formula = (Tier 1 Capital &divide; Total Exposure) &times; 100. Requirements: <strong>4.0%</strong> for Domestic Systemically Important Banks (D-SIBs), <strong>3.5%</strong> for other covered banks, and <strong>3.5% + applicable buffer</strong> for Indian branches of Global Systemically Important Banks (G-SIBs).</li>
+    </ul>
+
+    <h3>RBI Doubles Current Account (CA) &amp; Overdraft (OD) Threshold (Effective 1 April 2026)</h3>
+    <ul>
+      <li><strong>Threshold Doubled:</strong> Under RBI (Credit Facilities – Statutory &amp; Other Restrictions) Directions, 2025, the threshold doubled from ₹5 crore to <strong>₹10 crore</strong>.</li>
+      <li><strong>Exposure &lt; ₹10 Crore:</strong> Unrestricted CA/OD operations across banks.</li>
+      <li><strong>Exposure &ge; ₹10 Crore:</strong> Only lenders providing <strong>&ge; 10%</strong> of aggregate banking exposure can operate full CA/OD accounts; banks with &lt; 10% exposure can operate <strong>Collection Accounts only</strong>.</li>
     </ul>
   </section>
 
   <!-- SECTION 3 -->
   <section class="card" id="s3">
-    <h2>3. Priority Sector Lending (PSL) — Complete Granular Ceilings &amp; District Weights <span class="badge badge-upd">Updated Framework</span></h2>
+    <h2>3. Priority Sector Lending (PSL) — Complete Ceilings, Weights &amp; Categories <span class="badge badge-upd">Updated Framework</span></h2>
+    <h3>Sub-Targets &amp; Institution Norms (on ANBC or CEOBSE, whichever is higher)</h3>
+    <p><em>Adjusted Net Bank Credit (ANBC) or Credit Equivalent of Off-Balance Sheet Exposures (CEOBSE).</em></p>
     <ul>
-      <li><strong>Sub-Targets Breakdown (on ANBC or CEOBSE, whichever is higher):</strong> Agriculture <strong>18%</strong> includes Non-Corporate Farmers (NCF) <strong>14%</strong> and Small &amp; Marginal Farmers (SMF) <strong>10%</strong>; Micro Enterprises <strong>7.5%</strong>; Urban Co-operative Banks (UCBs) overall PSL target <strong>60%</strong> (effective FY 2024–25). Foreign Banks (&lt; 20 branches) have a 40% target (with 32% Export Credit option). <em>Note on Small Finance Banks (SFBs):</em> Historically 75%, revised to 60% in RBI's updated PSL directions shown in the marathon.</li>
-      <li><strong>District-Wise Credit Flow Adjustment (Effective FY 2024–25):</strong> Low Credit Flow Districts (&lt; ₹9,000 per capita PSL) receive <strong>125% weight</strong> (incentive); Medium Districts (₹9,000–₹42,000) receive <strong>100% weight</strong>; High Credit Flow Districts (&gt; ₹42,000) receive <strong>90% weight</strong> (disincentive).</li>
-      <li><strong>Agriculture Infrastructure &amp; Corporate Limits:</strong> Agriculture Infrastructure (storage/irrigation) &amp; Food/Agro-processing up to <strong>₹100 crore per borrower</strong>; Agri Startups up to <strong>₹50 crore per borrower</strong>; Corporate Farmers / FPOs / FPCs general limit ₹4 crore, assured marketing &amp; purchase of members' produce <strong>₹10 crore</strong>; NBFC on-lending to agriculture term loans up to ₹10 lakh per borrower; FPOs/FPCs qualify as SMF if 75% members are SMFs.</li>
-      <li><strong>MSME &amp; Export Credit Caps:</strong> MSME Startups up to <strong>₹50 crore</strong>; Non-MFI NBFC on-lending to MSEs up to ₹20 lakh per borrower; SIDBI/MUDRA deposits for PSL shortfall up to 5% of shortfall; Incremental Export Credit (Domestic/SFB/UCB) up to 2% of ANBC/CEOBSE and max <strong>₹50 crore per borrower</strong>.</li>
-      <li><strong>Education, Housing, Social Infra &amp; Renewable Energy (Latest Revised Caps):</strong>
-        <ul>
-          <li>Education Loans (India &amp; abroad, incl. vocational): Up to <strong>₹25 lakh</strong> per individual.</li>
-          <li>Housing Loans (Loan / Max Dwelling Cost): &ge; 50 lakh pop = ₹50L / ₹63L (repairs ₹15L); 10–50 lakh pop = ₹45L / ₹57L (repairs ₹12L); &lt; 10 lakh pop = ₹35L / ₹44L (repairs ₹10L). Slum clearance / Govt construction &le; 60 sq.m. also eligible.</li>
-          <li>Social Infrastructure: Schools/Sanitation/Drinking Water up to <strong>₹8 crore</strong>; Healthcare in Tier II–VI centres up to <strong>₹12 crore</strong>.</li>
-          <li>Renewable Energy: Companies/Public Utilities up to <strong>₹35 crore</strong> per borrower; Individual Households up to ₹10 lakh.</li>
-          <li>Other PSL: Non-Agri SHG/JLG up to ₹2 lakh; Distressed non-farmers up to ₹1 lakh; Non-Agri Startups up to ₹50 crore.</li>
-        </ul>
-      </li>
-      <li><strong>15 Weaker Sections Categories:</strong> Small &amp; Marginal Farmers, Artisans, Scheduled Castes (SC), Scheduled Tribes (ST), Women (loans up to <strong>₹2 lakh</strong> only), PMJDY Overdraft holders, NRLM, NULM, SRMS, DRI beneficiaries, Registered SHGs, JLGs, Persons with Disabilities, Transgender persons, and Notified Minorities.</li>
+      <li><strong>Agriculture Sub-Targets (within 18% total):</strong> Non-Corporate Farmers (NCF) = <strong>14%</strong>; Small and Marginal Farmers (SMF) = <strong>10%</strong>.</li>
+      <li><strong>Micro Enterprises Sub-Target:</strong> <strong>7.5%</strong> across Domestic Commercial Banks, Regional Rural Banks (RRBs), Small Finance Banks (SFBs), and Urban Co-operative Banks (UCBs).</li>
+      <li><strong>UCB &amp; SFB Targets:</strong> UCBs overall PSL target = <strong>60%</strong> (effective FY 2024–25). Foreign Banks (&lt; 20 branches) = 40% (with 32% Export Credit option). <em>Note on SFBs:</em> Historically 75%; updated to <strong>60%</strong> in RBI's revised PSL framework.</li>
+    </ul>
+
+    <h3>District-Wise Credit Flow Adjustment (Effective FY 2024–25)</h3>
+    <ul>
+      <li><strong>Low Credit Flow Districts</strong> (&lt; ₹9,000 per capita PSL): <strong>125% weight</strong> (incentive).</li>
+      <li><strong>Medium Credit Flow Districts</strong> (₹9,000 to ₹42,000 per capita PSL): <strong>100% weight</strong> (normal).</li>
+      <li><strong>High Credit Flow Districts</strong> (&gt; ₹42,000 per capita PSL): <strong>90% weight</strong> (disincentive).</li>
+    </ul>
+
+    <h3>Granular Loan Ceilings Across All Categories</h3>
+    <ul>
+      <li><strong>Agriculture Infrastructure &amp; Food Processing:</strong> Storage/irrigation infrastructure up to <strong>₹100 crore</strong> per borrower; Food &amp; Agro-processing up to <strong>₹100 crore</strong>; Agri Startups up to <strong>₹50 crore</strong>.</li>
+      <li><strong>Corporate Farmers, Farmer Producer Organisations (FPOs) &amp; Companies (FPCs):</strong> General limit ₹4 crore; assured marketing &amp; purchase of members' produce up to <strong>₹10 crore</strong>. Qualify as SMF if 75% of members are SMFs.</li>
+      <li><strong>Non-Banking Financial Company (NBFC) On-Lending:</strong> Up to ₹10 lakh per borrower (agriculture term loans) and up to ₹20 lakh per borrower (micro &amp; small enterprises via non-MFI NBFCs).</li>
+      <li><strong>Micro, Small &amp; Medium Enterprises (MSME) Startups &amp; Shortfall:</strong> MSME Startups up to <strong>₹50 crore</strong>; Small Industries Development Bank of India (SIDBI) / MUDRA deposits for PSL shortfall up to 5% of shortfall.</li>
+      <li><strong>Export Credit:</strong> Domestic Banks/SFBs/UCBs incremental export credit up to 2% of ANBC/CEOBSE and max <strong>₹50 crore</strong> per borrower.</li>
+      <li><strong>Education Loans:</strong> Up to <strong>₹25 lakh</strong> per individual (India and abroad, including vocational courses).</li>
+      <li><strong>Housing Loans (Loan Limit / Max Dwelling Cost):</strong> Centres &ge; 50 lakh population = ₹50 lakh / ₹63 lakh (repairs ₹15 lakh); 10–50 lakh population = ₹45 lakh / ₹57 lakh (repairs ₹12 lakh); &lt; 10 lakh population = ₹35 lakh / ₹44 lakh (repairs ₹10 lakh). Slum clearance / Govt construction &le; 60 sq.m. also eligible.</li>
+      <li><strong>Social Infrastructure:</strong> Schools, sanitation &amp; drinking water up to <strong>₹8 crore</strong>; Healthcare in Tier II–VI centres up to <strong>₹12 crore</strong>.</li>
+      <li><strong>Renewable Energy:</strong> Companies &amp; Public Utilities up to <strong>₹35 crore</strong> per borrower; Individual Households up to ₹10 lakh.</li>
+      <li><strong>Other PSL:</strong> Non-Agri Self-Help Group (SHG) / Joint Liability Group (JLG) up to ₹2 lakh; Distressed non-farmers up to ₹1 lakh; Non-Agri Startups up to ₹50 crore.</li>
+    </ul>
+
+    <h3>15 Eligible Categories Under Weaker Sections</h3>
+    <ul>
+      <li>(1) Small &amp; Marginal Farmers, (2) Artisans, (3) Scheduled Castes (SC), (4) Scheduled Tribes (ST), (5) Women (loans up to <strong>₹2 lakh</strong> only), (6) Pradhan Mantri Jan Dhan Yojana (PMJDY) Overdraft holders, (7) National Rural Livelihoods Mission (NRLM) beneficiaries, (8) National Urban Livelihoods Mission (NULM) beneficiaries, (9) Self Employment Scheme for Rehabilitation of Manual Scavengers (SRMS) beneficiaries, (10) Differential Rate of Interest (DRI) beneficiaries, (11) Registered SHGs, (12) JLGs, (13) Persons with Disabilities (PwD), (14) Transgender persons, and (15) Notified Minority communities.</li>
     </ul>
   </section>
 
@@ -323,113 +392,233 @@
     <h2>4. Stressed Assets, IRACP Provisioning, ECL (2027) &amp; Wilful Defaulters <span class="badge badge-exam">Asset Quality</span></h2>
     <h3>Resolution of Stressed Assets (Updated 1 October 2026)</h3>
     <ul>
-      <li><strong>Special Mention Accounts (SMA):</strong> SMA-0 (overdue up to 30 days), SMA-1 (&gt; 30 to 60 days), SMA-2 (&gt; 60 to 90 days), NPA (&gt; 90 days).</li>
-      <li><strong>Mandatory Resolution Plan (RP) Timelines (&ge; ₹1,500 crore exposure):</strong> 30-day Review Period from default + 180 days to implement RP. Delayed implementation attracts <strong>+20%</strong> additional provision (after 180 days) and another <strong>+15%</strong> (after 365 days from review start) = <strong>35% total additional</strong> (capped at 100%).</li>
-      <li><strong>Inter-Creditor Agreement (ICA) &amp; Independent Credit Evaluation (ICE):</strong> ICA binding upon approval by <strong>75% by value</strong> AND <strong>60% by number</strong> of lenders. Exposure ₹100 cr to &lt; ₹500 cr needs <strong>1 ICE</strong>; &ge; ₹500 cr needs <strong>2 ICEs</strong> (residual debt rated RP4 or better).</li>
-      <li><strong>CRILC &amp; Exam Trap:</strong> Central Repository of Information on Large Credits (CRILC) covers exposures <strong>&ge; ₹5 crore</strong> (monthly main report, weekly default report). <em>Exam Trap:</em> A compromise settlement allowing &gt; 3 months to pay is treated as <strong>restructuring</strong>.</li>
+      <li><strong>Special Mention Account (SMA) Buckets:</strong> SMA-0 (overdue up to 30 days), SMA-1 (&gt; 30 to 60 days), SMA-2 (&gt; 60 to 90 days), Non-Performing Asset (NPA) (&gt; 90 days).</li>
+      <li><strong>Resolution Plan (RP) Timelines (&ge; ₹1,500 crore exposure):</strong> 30-day Review Period from default + 180 days to implement RP. Delay adds <strong>+20%</strong> provision (after 180 days) and <strong>+15%</strong> (after 365 days from review start) = <strong>35% total additional</strong> (capped at 100%).</li>
+      <li><strong>Inter-Creditor Agreement (ICA):</strong> Binding once approved by <strong>75% by value</strong> AND <strong>60% by number</strong> of lenders.</li>
+      <li><strong>Independent Credit Evaluation (ICE):</strong> ₹100 crore to &lt; ₹500 crore exposure requires <strong>1 ICE</strong>; &ge; ₹500 crore requires <strong>2 ICEs</strong> (residual debt rated RP4 or better).</li>
+      <li><strong>Central Repository of Information on Large Credits (CRILC):</strong> Covers exposures <strong>&ge; ₹5 crore</strong> (monthly main report, weekly default report).</li>
     </ul>
+    <div class="trap-box">
+      <strong>Exam Trap:</strong> A compromise settlement that allows <strong>more than 3 months</strong> to pay is classified as <strong>restructuring</strong> (not a simple compromise).
+    </div>
 
-    <h3>IRACP Provisioning Rates &amp; Expected Credit Loss (ECL, Effective 1 April 2027)</h3>
+    <h3>Income Recognition, Asset Classification &amp; Provisioning (IRACP) Rates</h3>
     <div class="table-wrap">
       <table>
         <thead>
           <tr><th>Asset / Facility Category</th><th>Provisioning Rate</th><th>Special Rules &amp; Thresholds</th></tr>
         </thead>
         <tbody>
-          <tr><td>Standard Assets</td><td>Farm/MSE 0.25% &bull; Others 0.40% &bull; CRE-RH 0.75% &bull; CRE 1.00%</td><td>Project Finance (Construction / Operational): CRE 1.25%/1.00%, CRE-RH 1.00%/0.75%, Others 1.00%/0.40%</td></tr>
+          <tr><td>Standard Assets</td><td>Farm/MSE 0.25% &bull; Others 0.40% &bull; CRE-RH 0.75% &bull; CRE 1.00%</td><td>Commercial Real Estate (CRE) &amp; CRE–Residential Housing (CRE-RH). Project Finance (Construction/Operational): CRE 1.25%/1.00%, CRE-RH 1.00%/0.75%, Others 1.00%/0.40%</td></tr>
           <tr><td>Substandard Assets (NPA &le; 12 mo)</td><td>Secured 15% &bull; Unsecured 25% &bull; Unsecured Infra 20%</td><td>Limit not renewed &rarr; NPA after 180 days; Stock statement &gt; 3 mo &rarr; irregular drawings (NPA after 90 days)</td></tr>
           <tr><td>Doubtful Assets (Substandard &gt; 12 mo)</td><td>Secured: D1 (&le;1 yr) 25% &bull; D2 (1–3 yrs) 40% &bull; D3 (&gt;3 yrs) 100%</td><td>Unsecured portion &amp; Loss Assets: 100%. Security erosion &lt; 50% &rarr; direct Doubtful; &lt; 10% &rarr; direct Loss</td></tr>
-          <tr><td>Special Cases &amp; Valuations</td><td>Fraud accounts 100% (max 4 quarters) &bull; CGTMSE/NCGTC guaranteed: 0%</td><td>NPA &ge; ₹5 cr: annual external stock audit &amp; 3-yr immovable collateral valuation. SNA/SNFA unrealised income reversal by 30 Sep 2027</td></tr>
+          <tr><td>Special Cases &amp; Valuations</td><td>Fraud accounts 100% (max 4 quarters) &bull; CGTMSE/NCGTC guaranteed: 0%</td><td>NPA &ge; ₹5 cr: annual external stock audit &amp; 3-yr immovable collateral valuation. Non-Banking Assets (SNA/SNFA) unrealised income reversal by 30 Sep 2027</td></tr>
         </tbody>
       </table>
     </div>
+
+    <h3>Expected Credit Loss (ECL) Framework (Effective 1 April 2027)</h3>
     <ul>
-      <li><strong>Expected Credit Loss (ECL) Framework (Issued 27 April 2026, Effective 1 April 2027):</strong> Forward-looking provisioning using Effective Interest Rate (EIR) across 3 stages ("1 Year, Then a Lifetime"): <strong>Stage 1</strong> (12-month ECL, no Significant Increase in Credit Risk — SICR), <strong>Stage 2</strong> (Lifetime ECL, SICR triggered), <strong>Stage 3</strong> (Lifetime ECL, credit-impaired).</li>
-      <li><strong>Wilful Defaulters (Current vs. 2 Dec 2026 Draft):</strong> Current threshold ₹25 lakh (Large Defaulter ₹1 crore+); identify within 6 months of NPA; show-cause reply 21 days; Review Committee representation 15 days; mandatory personal hearing; post-removal bans = 1 year (no additional credit) and 5 years (no new ventures). Draft proposes raising threshold to <strong>₹50 lakh</strong> (effective 1 April 2027) and single-stage identification.</li>
+      <li><strong>Shift from Incurred to Expected Loss:</strong> Issued 27 April 2026, effective 1 April 2027; uses Effective Interest Rate (EIR) while retaining NPA identification norms.</li>
+      <li><strong>Three Stages ("1 Year, Then a Lifetime"):</strong> Stage 1 = 12-month ECL (no Significant Increase in Credit Risk — SICR); Stage 2 = Lifetime ECL (SICR triggered); Stage 3 = Lifetime ECL (credit-impaired).</li>
+    </ul>
+
+    <h3>Wilful Defaulters (Existing vs. 2 December 2026 Draft)</h3>
+    <ul>
+      <li><strong>Existing Rules:</strong> Threshold <strong>₹25 lakh+</strong> (Large Defaulter ₹1 crore+); examine &amp; identify within 6 months of NPA; show-cause reply <strong>21 days</strong>; Review Committee representation <strong>15 days</strong>; personal hearing mandatory.</li>
+      <li><strong>Post-Removal Bans ("1 for credit, 5 for ventures"):</strong> No additional credit for <strong>1 year</strong>; no finance for new ventures for <strong>5 years</strong>.</li>
+      <li><strong>2 December 2026 Draft (Proposed Effective 1 April 2027):</strong> Raises threshold from ₹25 lakh to <strong>₹50 lakh</strong> and shifts to single-stage identification by a Designated Competent Authority.</li>
     </ul>
   </section>
 
   <!-- SECTION 5 -->
   <section class="card" id="s5">
     <h2>5. Customer Protection — Conduct, Mis-Selling &amp; Internal Ombudsman 2026 <span class="badge badge-upd">Effective 2026–27</span></h2>
+    <h3>Responsible Business Conduct &amp; Property Documents</h3>
     <ul>
-      <li><strong>Responsible Business Conduct Charter ("F-T-S-P-G"):</strong> Fair treatment, Transparency, Suitability, Privacy, Grievance redress. Key Facts Statement (KFS, effective 1 Oct 2024) for retail &amp; MSME term loans must have validity of min 3 working days (loans &ge; 7 days) or 1 working day (&lt; 7 days).</li>
-      <li><strong>Release of Property Documents (Personal Loans):</strong> Return originals and remove charges within <strong>30 days</strong> of repayment; delay compensation <strong>₹5,000/day</strong>; if lost, +30 days (60 total) and lender bears duplicate cost.</li>
-      <li><strong>Unauthorised Electronic Banking Transactions (Customer Liability):</strong> Reported within <strong>3 working days</strong> = Zero liability (also zero if bank at fault). Reported in <strong>4–7 working days</strong> = lower of transaction amount or cap: Basic Savings Bank Deposit Account (BSBDA) <strong>₹5,000</strong>; Other Savings / Credit Card &le; ₹5 lakh = <strong>₹10,000</strong>; Credit Card &gt; ₹5 lakh = <strong>₹25,000</strong>. Beyond 7 working days = per Board policy.</li>
-      <li><strong>Prevention of Mis-Selling (Effective 1 January 2027):</strong> Prohibits compulsory bundling (e.g., forcing insurance for loan sanction) and deceptive Dark Patterns; regulates Direct Selling Agents (DSAs) / Direct Marketing Agents (DMAs); mandates <strong>10 working days</strong> shadow reversal and <strong>90 days</strong> max resolution.</li>
-      <li><strong>Internal Ombudsman (IO) Master Directions, 2026 (Effective 14 January 2026):</strong> Mandatory for commercial banks with &ge; 10 outlets (auto-referral of wholly/partly rejected complaints; customers cannot approach IO directly). Minimum rank: IO = GM (7 yrs exp), Deputy IO = DGM (5 yrs exp); max age 70; tenure 3–5 yrs (reappointment/extension allowed within total 5 yrs); unexpected vacancy reported to RBI within 10 working days; premature removal requires Board Customer Service Committee approval.</li>
-      <li><strong>RB-IOS 2026 Note:</strong> Maximum total relief = <strong>₹33 lakh</strong> (₹30 lakh financial loss + ₹3 lakh harassment/expenses); bank response to RBI within 15 days.</li>
+      <li><strong>Charter of Customer Rights ("F-T-S-P-G"):</strong> Fair treatment, Transparency, Suitability, Privacy, Grievance redress &amp; compensation.</li>
+      <li><strong>Key Facts Statement (KFS, Effective 1 October 2024):</strong> Mandatory for retail &amp; MSME term loans; shows Annual Percentage Rate (APR = interest + all associated charges); validity min 3 working days (loans &ge; 7 days) or 1 working day (&lt; 7 days).</li>
+      <li><strong>Penal Charges vs. Penal Interest:</strong> Penal charges are permitted (not capitalised, no compounding), whereas penal interest is prohibited.</li>
+      <li><strong>Release of Property Documents (Personal Loans):</strong> Return originals and remove charges within <strong>30 days</strong> of full repayment; delay penalty <strong>₹5,000/day</strong>; if lost, +30 days (60 total) and lender bears duplicate cost.</li>
+    </ul>
+
+    <h3>Unauthorised Electronic Transactions (Third-Party Fraud Liability)</h3>
+    <ul>
+      <li><strong>Zero Liability:</strong> Reported within <strong>3 working days</strong> (or anytime if the bank is at fault).</li>
+      <li><strong>Limited Liability (Reported in 4–7 working days):</strong> Lower of transaction amount or cap: Basic Savings Bank Deposit Account (BSBDA) = <strong>₹5,000</strong>; Other Savings / Credit Card &le; ₹5 lakh = <strong>₹10,000</strong>; Credit Card &gt; ₹5 lakh = <strong>₹25,000</strong>.</li>
+      <li><strong>Beyond 7 Working Days:</strong> Determined as per the bank's Board-approved policy.</li>
+    </ul>
+
+    <h3>Prevention of Mis-Selling (Effective 1 January 2027)</h3>
+    <ul>
+      <li><strong>Prohibited Practices:</strong> Bans compulsory bundling (forcing insurance/add-ons as a loan condition) and deceptive Dark Patterns in digital interfaces; regulates Direct Selling Agents (DSAs) and Direct Marketing Agents (DMAs).</li>
+      <li><strong>Timelines:</strong> <strong>10 working days</strong> shadow reversal; <strong>90 days</strong> maximum resolution.</li>
+    </ul>
+
+    <h3>Internal Ombudsman (IO) Master Directions, 2026 (Effective 14 January 2026)</h3>
+    <ul>
+      <li><strong>Applicability:</strong> Mandatory for Commercial Banks with <strong>10 or more banking outlets</strong>; reviews complaints wholly/partly rejected by the bank via auto-referral (customers cannot approach IO directly).</li>
+      <li><strong>Eligibility ("GM-7, DGM-5, All 70, 3 to 5"):</strong> Minimum rank: IO = General Manager (GM, 7 yrs experience), Deputy IO = Deputy General Manager (DGM, 5 yrs experience); max age <strong>70</strong>; tenure <strong>3–5 years</strong> (reappointment/extension allowed within total 5 yrs).</li>
+      <li><strong>Reporting &amp; Removal:</strong> Report unexpected vacancy to RBI within <strong>10 working days</strong>; premature removal requires approval of the Board's Customer Service Committee.</li>
+      <li><strong>Reserve Bank – Integrated Ombudsman Scheme (RB-IOS) 2026 Note:</strong> Maximum total relief = <strong>₹33 lakh</strong> (₹30 lakh financial loss + ₹3 lakh harassment/expenses); bank response to RBI within 15 days.</li>
     </ul>
   </section>
   <!-- SECTION 6 -->
   <section class="card" id="s6">
     <h2>6. Currency Exchange, Polymer Notes, Printing Presses &amp; Counterfeit Workflow <span class="badge badge-upd">Oct 2026</span></h2>
+    <h3>RBI Polymer Currency Update (4 December 2026)</h3>
     <ul>
-      <li><strong>RBI Polymer Currency Update (4 December 2026):</strong> Targeted introduction in <strong>April 2027 (FY 2027–28)</strong> for initial denominations <strong>₹10 and ₹20</strong> (200 crore pieces, total face value ₹3,000 crore; Govt approval for field trials granted; paper currency continues alongside). Material: Biaxially Oriented Polypropylene (BOPP); first issued by Australia in 1988 (10 AUD); existing Indian notes use cotton-based paper.</li>
-      <li><strong>RBI Act Currency Sections &amp; Minimum Reserve System (1956):</strong> Section 22 (right to issue banknotes), Section 23 (Issue Department), Section 24 (denominations), Section 26 (legal tender), Section 33 (Issue Dept assets). Minimum Reserve = <strong>₹200 crore</strong> (minimum gold reserve <strong>₹115 crore</strong>). ₹1 note signed by Finance Secretary; RBI notes by RBI Governor.</li>
-      <li><strong>Banknote Printing Presses (4 Total):</strong> SPMCIL (est. 13 Jan 2006, GoI, HQ New Delhi) runs <strong>Nashik (MH)</strong> and <strong>Dewas (MP)</strong>; BRBNMPL (est. 3 Feb 1995, RBI subsidiary, HQ Bengaluru) runs <strong>Mysuru (KA)</strong> and <strong>Salboni (WB)</strong>.</li>
-      <li><strong>Clean Note &amp; Exchange Limits ("20-7 vs. 10-30", Updated 16 October 2026):</strong> All branches must exchange for customers and non-customers. Soiled notes (dirty / 2-piece pasted): up to <strong>20 notes or ₹5,000/day</strong> free immediately; bulk paid within <strong>7 days</strong>. Mutilated/Imperfect notes: up to <strong>10 notes</strong> immediately; bulk (&gt;10 notes or &gt;₹5,000/day) paid within <strong>30 calendar days</strong> via currency chest. Extremely burnt/brittle/stuck notes &rarr; RBI Issue Office; political/religious slogans or deliberately cut &rarr; rejected; scribbled/oil-stained &rarr; still legal tender. Coins: 50 paise to ₹20 legal tender; 25 paise &amp; below withdrawn.</li>
-      <li><strong>Note Refund Rules (Area of Largest Undivided Piece):</strong> ₹20 &amp; below (&gt;50% full, &le;50% nil); ₹50 &amp; above (&gt;80% full, 40%–80% half, &lt;40% nil).</li>
-      <li><strong>Counterfeit Note Reporting ("4-5, 7-15", Updated 1 September 2026):</strong> Impound immediately (never return or destroy at branch; DPDP Act 2023 applies to data). <strong>&le; 4 notes/txn</strong> &rarr; consolidated monthly police report; <strong>&ge; 5 notes/txn</strong> &rarr; immediate police FIR (by count, not value); RBI Issue Office by <strong>7th</strong> of next month (NIL report if none); FIU-IND via FINnet by <strong>15th</strong>; Forged Notes Vigilance Cell (FNVC) at Head Office.</li>
+      <li><strong>Target Timeline &amp; Denominations:</strong> Targeted introduction in <strong>April 2027 (FY 2027–28)</strong> for initial denominations <strong>₹10 and ₹20</strong> (200 crore pieces, total face value ₹3,000 crore; Government approval for field trials granted; paper currency continues alongside).</li>
+      <li><strong>Material &amp; Global First:</strong> Made of Biaxially Oriented Polypropylene (BOPP); Australia was the first country to issue modern polymer banknotes in 1988 (10 Australian Dollars); existing Indian notes use cotton-based paper.</li>
+    </ul>
+
+    <h3>RBI Act Currency Sections, Printing Presses &amp; Minimum Reserve System</h3>
+    <ul>
+      <li><strong>RBI Act, 1934 Currency Sections:</strong> Section 22 (right to issue banknotes), Section 23 (Issue Department), Section 24 (denominations), Section 26 (legal tender status), Section 33 (assets of Issue Department).</li>
+      <li><strong>Minimum Reserve System (1956):</strong> Minimum reserve = <strong>₹200 crore</strong>, including at least <strong>₹115 crore in gold</strong>. ₹1 note is issued by the Government of India and signed by the Finance Secretary; all higher banknotes are signed by the RBI Governor.</li>
+      <li><strong>Four Banknote Printing Presses:</strong> Security Printing and Minting Corporation of India Limited (SPMCIL, est. 13 Jan 2006, Govt of India, HQ New Delhi) operates <strong>Nashik (Maharashtra)</strong> and <strong>Dewas (Madhya Pradesh)</strong>; Bharatiya Reserve Bank Note Mudran Private Limited (BRBNMPL, est. 3 Feb 1995, RBI subsidiary, HQ Bengaluru) operates <strong>Mysuru (Karnataka)</strong> and <strong>Salboni (West Bengal)</strong>.</li>
+    </ul>
+
+    <h3>Clean Note Policy, Exchange Limits &amp; Note Refund Rules (Updated 16 October 2026)</h3>
+    <ul>
+      <li><strong>Public Mandate:</strong> All bank branches must exchange notes/coins for both customers and non-customers on all working days.</li>
+      <li><strong>Soiled Notes (Dirty / 2-Piece Pasted):</strong> Up to <strong>20 notes or ₹5,000/day</strong> exchanged free immediately; bulk lots paid within <strong>7 days</strong>.</li>
+      <li><strong>Mutilated / Imperfect Notes:</strong> Up to <strong>10 notes</strong> exchanged immediately; bulk lots (&gt; 10 notes or &gt; ₹5,000/day) paid within <strong>30 calendar days</strong> via currency chest.</li>
+      <li><strong>Special Handling:</strong> Extremely burnt, brittle, or stuck notes &rarr; RBI Issue Office; notes with political/religious slogans or deliberately cut &rarr; rejected; scribbled or oil-stained notes &rarr; remain legal tender.</li>
+      <li><strong>Legal Tender Coins:</strong> 50 paise, ₹1, ₹2, ₹5, ₹10, and ₹20 are legal tender; 25 paise and below are withdrawn.</li>
+      <li><strong>Note Refund Rules (Area of Largest Undivided Piece):</strong> For ₹20 &amp; below (&gt; 50% = full value, &le; 50% = nil); for ₹50 &amp; above (&gt; 80% = full value, 40%–80% = half value, &lt; 40% = nil).</li>
+    </ul>
+
+    <h3>Counterfeit Note Reporting Workflow ("4-5, 7-15", Updated 1 September 2026)</h3>
+    <ul>
+      <li><strong>Immediate Impounding:</strong> Detect and impound immediately (never return to customer or destroy at branch; Digital Personal Data Protection (DPDP) Act, 2023 governs personal data).</li>
+      <li><strong>Police Reporting (By Count, Not Value):</strong> Up to <strong>4 notes per transaction</strong> &rarr; consolidated monthly police report; <strong>5 or more notes per transaction</strong> &rarr; immediate First Information Report (FIR) to police.</li>
+      <li><strong>Regulatory Reporting:</strong> Report to RBI Issue Office by the <strong>7th</strong> of next month (NIL report if none), and to Financial Intelligence Unit – India (FIU-IND) via FINnet by the <strong>15th</strong>; Forged Notes Vigilance Cell (FNVC) monitors at Head Office.</li>
     </ul>
   </section>
 
   <!-- SECTION 7 -->
   <section class="card" id="s7">
     <h2>7. MSME, Credit Guarantee &amp; Rural Livelihood Schemes (PIB Nov 2026) <span class="badge badge-upd">PIB Nov 2026</span></h2>
+
+    <h3>PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)</h3>
     <ul>
-      <li><strong>PM SVANidhi (PIB Nov 2026):</strong> Restructured 27 Aug 2025 (outlay ₹7,332 cr, extended to 31 Mar 2030, target 1.15 cr vendors); 80.7 lakh+ beneficiaries and ₹20,400 crore+ sanctioned by Nov 2026; RuPay card ₹30,000 with digital cashback up to ₹1,600; <em>SVANidhi se Samriddhi</em> links to 8 Central schemes; Letter of Recommendation (LoR) accepted.</li>
-      <li><strong>CGTMSE (Credit Guarantee Fund Trust for Micro &amp; Small Enterprises):</strong> Est. Aug 2000 (GoI + SIDBI, HQ Mumbai, Min. of MSME). Ceiling ₹10 cr (1 Apr 2025). Coverage: Micro &le;₹5L (85%), Micro &gt;₹5L (75%), Women &amp; Agniveer MSEs (90%), SC/ST/PwD/Transgender/ZED/Aspirational Districts (85%), General (75%). Standard AGF slabs (1 Apr 2025): &le;₹10L 0.37%, ₹10–50L 0.55%, ₹50L–1cr 0.60%, ₹1–2cr 0.85%, ₹2–5cr 1.00%, ₹5–8cr 1.10%, ₹8–10cr 1.20%. Live on TReDS (75% default, ₹10 cr buyer / ₹2 cr seller).</li>
-      <li><strong>TReDS (Trade Receivables Discounting System — 23 June 2026 RBI Directions):</strong> PSS Act 2007 &amp; Factoring Regulation Act 2011; live since 2017. Min ongoing net worth of operators <strong>₹25 crore</strong> (existing operators comply by 31 Mar 2028). Budget 2026–27: volume grew from ₹40,000 cr (FY22) to ₹3.5 lakh cr (FY26). 4 Platforms: RXIL (SIDBI+NSE), M1xchange (Mynd), Invoicemart (Axis+mjunction), DTX (KredX). Mandatory onboarding threshold: turnover &gt; ₹250 cr (since 31 Mar 2025) &amp; CPSEs. MSMED Act 2006 ("45-15-3x"): 45d agreed / 15d no written agreement, 3&times; RBI Bank Rate monthly compound interest, MSEFC disputes.</li>
-      <li><strong>CGFMU (Credit Guarantee Fund for Micro Units — PIB Nov 2026):</strong> Est. 2016 (DFS, NCGTC [est. 28 Mar 2014, HQ Mumbai]). Extended to <strong>31 March 2031</strong> (corpus ₹5,000 cr, expected support ₹12.6 lakh cr). Standard AGF cut 1% &rarr; <strong>0.75%</strong>; SHG fee unchanged (0.25% yr 1 / 0.50% later). Covers MUDRA &le;₹20L, PMJDY OD &le;₹10,000, SHG &gt;₹10L–₹20L.</li>
-      <li><strong>Stand-Up India (PIB Nov 2026):</strong> Launched 5 Apr 2016 (DFS, SIDBI, CGFSI); extended to <strong>31 March 2031</strong> (corpus ₹4,111 cr, 2.75 lakh+ supported, 85% guarantee cover, 0.50% fee). Composite greenfield loan ₹10 lakh–₹1 crore for SC/ST &amp; women (&ge;18 yrs, &ge;51% control); max 85% bank finance, 10% own contribution, 7 yrs tenure (18-mo moratorium).</li>
-      <li><strong>PMMY &amp; SIDBI (PIB Nov 2026):</strong> 60.36 cr loans / ₹43.34 lakh cr sanctioned (Sep 2026). Tarun Plus (&gt;₹10L–₹20L) effective 24 Oct 2024. MUDRA Ltd (NBFC subsidiary of SIDBI) refinances lenders ("Funding the Unfunded"). SIDBI est. 2 Apr 1990 (SIDBI Act 1989), HQ Lucknow.</li>
-      <li><strong>Self-Reliant India (SRI) Fund &amp; SME Growth Fund:</strong> SRI Fund (2020, Cat-II AIF, NVCFL/NSIC [est. 1955]): ₹50,000 cr target (₹10,000 cr Govt + ₹2,000 cr Budget 2026–27); Yashashvini Campaign (4 Nov 2026): 72 daughter funds, 824 MSMEs, ₹21,330 cr invested (74% micro). SME Growth Fund (Budget 2026–27, Cabinet 6 Oct 2026): ₹10,000 cr direct equity AIF for manufacturing SMEs.</li>
-      <li><strong>PMEGP (PIB 28 Oct 2026):</strong> Launched 2008 (merged PMRY + REGP), KVIC (est. 1957, Mumbai). Max cost ₹50L mfg / ₹20L services (8th pass for &gt;₹10L mfg / &gt;₹5L svc). Subsidy ("15-25 / 25-35"): General 15% urban / 25% rural (10% own); Special 25% urban / 35% rural (5% own); 3-yr lock-in; 2nd loan up to ₹1 cr mfg / ₹25L svc (15% general / 20% NE-Hill).</li>
-      <li><strong>Lakhpati Didi, DAY-NRLM &amp; SHG-Bank Linkage:</strong> Lakhpati Didi (15 Aug 2023): 3.76 cr by Jun 2026, target raised 2&rarr;3&rarr;<strong>6 cr by Mar 2029</strong>; IIM Ahmedabad study (6,531 respondents, 17 states). DAY-NRLM (94.40L SHGs, 10.13 cr members by 12 Nov 2026): 60:40 / 90:10 / 100% funding; SVEP, MKSP, Bank Sakhi, BC Sakhi, DDU-GKY. SHG-Bank Linkage (PIB 3 Sep 2026): 5-yr ₹10L cr (SHGs) + ₹1L cr (women) roadmap; collateral-free up to ₹20L; 3 term-loan doses (6x/₹1.5L, 8x/₹3L, ₹6L MCP); Cash Credit min ₹6L (3 yrs); Panchasutras &amp; 3 Models.</li>
+      <li><strong>Restructuring (27 August 2025) &amp; PIB Nov 2026:</strong> Ministry of Housing and Urban Affairs (MoHUA) + Department of Financial Services (DFS); outlay ₹7,332 crore; extended to <strong>31 March 2030</strong> (target 1.15 crore vendors); 80.7 lakh+ beneficiaries and ₹20,400 crore+ sanctioned by Nov 2026.</li>
+      <li><strong>Tranches &amp; Card:</strong> Loan tranches ₹15,000 / ₹25,000 / ₹50,000 at 7% interest subsidy; Unified Payments Interface (UPI)-linked RuPay credit card up to ₹30,000 with digital cashback up to ₹1,600; <em>SVANidhi se Samriddhi</em> links to 8 Central schemes; Letter of Recommendation (LoR) accepted.</li>
+    </ul>
+
+    <h3>Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)</h3>
+    <ul>
+      <li><strong>Setup &amp; Ceiling:</strong> Established August 2000 by Govt of India and Small Industries Development Bank of India (SIDBI), HQ Mumbai, Ministry of MSME; guarantee ceiling <strong>₹10 crore</strong> (since 1 April 2025).</li>
+      <li><strong>Guarantee Coverage:</strong> Micro up to ₹5 lakh (<strong>85%</strong>), Micro &gt; ₹5 lakh (<strong>75%</strong>), Women &amp; Agniveer Micro &amp; Small Enterprises (MSEs) (<strong>90%</strong>), SC/ST/PwD/Transgender/Zero Defect Zero Effect (ZED)/Aspirational Districts (<strong>85%</strong>), General (<strong>75%</strong>).</li>
+      <li><strong>Standard Annual Guarantee Fee (AGF) Slabs (1 April 2025):</strong> &le;₹10L: 0.37% | &gt;₹10L–₹50L: 0.55% | &gt;₹50L–₹1 cr: 0.60% | &gt;₹1–₹2 cr: 0.85% | &gt;₹2–₹5 cr: 1.00% | &gt;₹5–₹8 cr: 1.10% | &gt;₹8–₹10 cr: 1.20%. Live on TReDS (75% of default; ₹10 cr buyer / ₹2 cr seller).</li>
+    </ul>
+
+    <h3>Trade Receivables Discounting System (TReDS — 23 June 2026 RBI Directions)</h3>
+    <ul>
+      <li><strong>Governance &amp; 2026 Update:</strong> Governed by Payment and Settlement Systems (PSS) Act, 2007 and Factoring Regulation Act, 2011 (live 2017). Minimum ongoing net worth of platform operators = <strong>₹25 crore</strong> (existing operators comply by 31 March 2028).</li>
+      <li><strong>Budget 2026–27 Growth &amp; 4 Platforms:</strong> Discounting volume grew from ₹40,000 crore (FY22) to <strong>₹3.5 lakh crore (FY26)</strong>. 4 Platforms: Receivables Exchange of India Limited (RXIL — SIDBI &amp; NSE), M1xchange (Mynd Solutions), Invoicemart (Axis Bank &amp; mjunction), and DTX (KredX).</li>
+      <li><strong>Mandatory Onboarding &amp; MSMED Act, 2006 ("45-15-3x"):</strong> Mandatory onboarding for companies with turnover &gt; <strong>₹250 crore</strong> (since 31 March 2025) and Central Public Sector Enterprises (CPSEs). Max payment period: 45 days (with written agreement) or 15 days (without); delay interest = 3&times; RBI Bank Rate compounded monthly; disputes handled by Micro and Small Enterprises Facilitation Council (MSEFC).</li>
+    </ul>
+
+    <h3>Credit Guarantee Fund for Micro Units (CGFMU) &amp; Stand-Up India (PIB Nov 2026)</h3>
+    <ul>
+      <li><strong>CGFMU:</strong> Established 2016 under DFS, managed by National Credit Guarantee Trustee Company Limited (NCGTC, est. 28 March 2014, HQ Mumbai). Extended to <strong>31 March 2031</strong> (corpus ₹5,000 crore, expected support ₹12.6 lakh crore). Standard Annual Guarantee Fee (AGF) cut from 1% to <strong>0.75%</strong>; SHG fee unchanged (0.25% yr 1 / 0.50% later). Covers MUDRA &le;₹20 lakh, PMJDY overdraft &le;₹10,000, SHG &gt;₹10L–₹20L.</li>
+      <li><strong>Stand-Up India:</strong> Launched 5 April 2016 (DFS, SIDBI, Credit Guarantee Fund for Stand-Up India — CGFSI); extended to <strong>31 March 2031</strong> (corpus ₹4,111 crore, 2.75 lakh+ supported, 85% guarantee cover, 0.50% fee). Composite greenfield loan ₹10 lakh–₹1 crore for SC/ST &amp; women (&ge;18 yrs, &ge;51% control); max 85% bank finance, 10% own contribution, 7 yrs tenure (18-month moratorium).</li>
+    </ul>
+
+    <h3>PMMY, SRI Fund, SME Growth Fund &amp; PMEGP</h3>
+    <ul>
+      <li><strong>Pradhan Mantri MUDRA Yojana (PMMY) &amp; SIDBI:</strong> 60.36 crore loans / ₹43.34 lakh crore sanctioned (Sep 2026). Tarun Plus (&gt;₹10L–₹20L) effective 24 October 2024. Micro Units Development and Refinance Agency Limited (MUDRA Ltd) is a Non-Banking Financial Company (NBFC) subsidiary of SIDBI that refinances lenders ("Funding the Unfunded"). SIDBI est. 2 April 1990 (SIDBI Act, 1989), HQ Lucknow.</li>
+      <li><strong>Self-Reliant India (SRI) Fund:</strong> Launched 2020 (Category II Alternative Investment Fund — AIF, NSIC Venture Capital Fund Limited — NVCFL / National Small Industries Corporation — NSIC, est. 1955); ₹50,000 crore target (₹10,000 crore Govt + ₹2,000 crore Budget 2026–27). Yashashvini Campaign (4 Nov 2026): 72 daughter funds, 824 MSMEs, ₹21,330 crore invested (74% micro).</li>
+      <li><strong>SME Growth Fund (Budget 2026–27, Cabinet 6 October 2026):</strong> ₹10,000 crore direct equity Alternative Investment Fund (AIF) for manufacturing Small &amp; Medium Enterprises (SMEs).</li>
+      <li><strong>Prime Minister's Employment Generation Programme (PMEGP, PIB 28 October 2026):</strong> Launched 2008 (merged PMRY + REGP), implemented by Khadi and Village Industries Commission (KVIC, est. 1957, Mumbai). Max cost ₹50L manufacturing / ₹20L services (8th pass for &gt;₹10L mfg / &gt;₹5L svc). Subsidy ("15-25 / 25-35"): General 15% urban / 25% rural (10% own); Special 25% urban / 35% rural (5% own); 3-yr lock-in; 2nd loan up to ₹1 cr mfg / ₹25L svc (15% general / 20% NE-Hill).</li>
+    </ul>
+
+    <h3>Lakhpati Didi, DAY-NRLM &amp; SHG-Bank Linkage</h3>
+    <ul>
+      <li><strong>Lakhpati Didi Initiative:</strong> Announced 15 August 2023; 3.76 crore Lakhpati Didis by June 2026; target raised 2 &rarr; 3 &rarr; <strong>6 crore by March 2029</strong>; Indian Institute of Management (IIM) Ahmedabad impact study (6,531 respondents, 17 states).</li>
+      <li><strong>Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM):</strong> 94.40 lakh SHGs, 10.13 crore members (12 Nov 2026); funding 60:40 (General) / 90:10 (NE &amp; Himalayan) / 100% (UTs); includes Start-up Village Entrepreneurship Programme (SVEP), Mahila Kisan Sashaktikaran Pariyojana (MKSP), Bank Sakhi, Business Correspondent (BC) Sakhi, and Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY).</li>
+      <li><strong>SHG-Bank Linkage Programme (PIB 3 September 2026):</strong> 5-year roadmap of ₹10 lakh crore (SHGs) + ₹1 lakh crore (individual women); collateral-free up to ₹20 lakh; 3 term-loan doses (6&times; corpus or ₹1.5L, 8&times; or ₹3L, min ₹6L via Micro Credit Plan — MCP); Cash Credit min ₹6 lakh (3 yrs); eligibility via 5 Panchasutras; 3 Models (bank-formed, NGO-formed, intermediary).</li>
     </ul>
   </section>
 
   <!-- SECTION 8 -->
   <section class="card" id="s8">
-    <h2>8. Gold &amp; Silver Collateral, Climate Finance, Branch Auth, Board Governance &amp; Misc MD <span class="badge badge-exam">2026 Master Directions</span></h2>
+    <h2>8. Gold &amp; Silver Collateral, Green Deposits, Branch Auth, Board Governance &amp; Misc MD <span class="badge badge-exam">2026 Master Directions</span></h2>
+    <h3>Lending Against Gold &amp; Silver Collateral (Effective 1 April 2026)</h3>
     <ul>
-      <li><strong>Lending Against Gold &amp; Silver Collateral (Effective 1 April 2026):</strong> Jewellery, ornaments, and coins accepted (bullion, bars, and Gold ETFs prohibited). Consumption LTV tiers: <strong>&le; ₹2.5L = 85%</strong>, <strong>&gt; ₹2.5L–₹5L = 80%</strong>, <strong>&gt; ₹5L = 75%</strong>. Aggregate borrower caps ("Silver = Gold &times; 10"): Ornaments <strong>1 kg Gold / 10 kg Silver</strong>; Coins <strong>50 g Gold / 500 g Silver</strong>. Valuation: lower of 30-day avg or previous day close (IBJA / SEBI exchanges; stones excluded). Detailed credit assessment &gt; ₹2.5L; bullet loan max 12 months. Auction reserve 90% (85% after 2 failures); surplus &amp; collateral release within <strong>7 working days</strong> (₹5,000/day delay compensation).</li>
-      <li><strong>Climate Finance &amp; Green Deposits (Updated 1 October 2026):</strong> Voluntary INR deposits; Board policy mandatory; no differential interest rate; annual third-party verification; impact assessment mandatory from FY 2024–25; unallocated funds parked in HQLA (&le; 1 yr). Excludes fossil fuels, nuclear, landfills, and <strong>hydropower &gt; 25 MW</strong>. Physical vs. Transition climate risks.</li>
-      <li><strong>Branch Authorisation (Census 2011, Updated 1 October 2026):</strong> 6 Population Tiers (Tier 1 &ge;1L down to Tier 6 &lt;5,000); Part-time outlet &lt; 4 hrs/day or &lt; 5 days/wk; ATMs/CDMs/BNAMs/mobile branches are NOT outlets. <strong>25% URC mandate</strong> (carry forward 2 yrs); RRBs report Tier 5–6 within 7 days; PRAVAAH Form VI valid 1 yr; closure/shift outside revenue centre needs DCC/DLRC approval.</li>
-      <li><strong>Board Governance (Updated 1 October 2026 &amp; 1 April 2027):</strong> Sec 10A BR Act: 51% special knowledge (min 2 in agri/co-op/SSI). Chair = Independent Director; Quorum = 1/3 or 3 (min 50% IDs); min 2 WTDs; NED age 35–75; MD/CEO &amp; WTD max age 70, max tenure 15 yrs (Promoter MD 12 yrs), 3-yr cooling-off; PSB elected director 3+3 = 6 yrs. Committees: ACB &amp; NRC (only NEDs; ACB needs 2/3 IDs), RMCB (majority NEDs, quarterly). 1 Apr 2027: Basel Pillar 3 pay disclosures, Black-Scholes valuation, Clawback vs. Malus.</li>
-      <li><strong>Commercial Banks (Misc) Directions (Updated 19 October 2026):</strong> DEA Fund (Sec 26A, 10-yr unclaimed, <strong>3% p.a.</strong> interest, e-Kuber transfers in last 5 working days / claims in first 10 working days). Donations: 1% of prior-yr profit (profit-making) or ₹5 lakh (loss-making). Mandatory leave: <strong>10 working days/year</strong> in single spell without prior intimation. Forward contracts (gold/silver/platinum): max 6 months; Option &gt; 1 yr quarterly premium. FATCA (GIIN + IGA). Expatriates: 6 (HO) / 4 (branch).</li>
+      <li><strong>Eligible Collateral:</strong> Jewellery, ornaments, and coins accepted; primary gold/silver (bullion, bars) and Gold Exchange-Traded Funds (ETFs) prohibited.</li>
+      <li><strong>Loan-to-Value (LTV) Tiers (Consumption Loans):</strong> Up to ₹2.5 lakh = <strong>85%</strong>; &gt; ₹2.5 lakh to ₹5 lakh = <strong>80%</strong>; Above ₹5 lakh = <strong>75%</strong>.</li>
+      <li><strong>Aggregate Weight Caps ("Silver = Gold &times; 10"):</strong> Ornaments max <strong>1 kg Gold / 10 kg Silver</strong>; Coins max <strong>50 g Gold / 500 g Silver</strong>.</li>
+      <li><strong>Valuation &amp; Protections:</strong> Lower of 30-day average or previous day close via India Bullion and Jewellers Association (IBJA) or SEBI exchanges (stones excluded). Credit assessment required &gt; ₹2.5 lakh; bullet loan max 12 months. Auction reserve 90% (85% after 2 failed auctions); surplus &amp; collateral release within <strong>7 working days</strong> (₹5,000/day delay compensation).</li>
+    </ul>
+
+    <h3>Climate Finance &amp; Green Deposits (Updated 1 October 2026)</h3>
+    <ul>
+      <li><strong>Framework Rules:</strong> Voluntary INR deposits; Board policy mandatory; no differential interest rate; annual third-party verification; impact assessment mandatory from FY 2024–25; unallocated funds parked in High Quality Liquid Assets (HQLA, &le; 1 yr).</li>
+      <li><strong>Exclusions &amp; Risk Types:</strong> Excludes fossil fuels, nuclear power, landfills, and <strong>hydropower plants &gt; 25 Megawatts (MW)</strong>. Recognises Physical Risks (climate disasters) vs. Transition Risks (shift to low-carbon economy).</li>
+    </ul>
+
+    <h3>Branch Authorisation (Census 2011, Updated 1 October 2026)</h3>
+    <ul>
+      <li><strong>Tiers &amp; Outlets:</strong> 6 Population Tiers (Tier 1 &ge; 1 lakh down to Tier 6 &lt; 5,000). Part-time outlet operates &lt; 4 hrs/day or &lt; 5 days/week; Automated Teller Machines (ATMs), Cash Deposit Machines (CDMs), Bunch Note Acceptor Machines (BNAMs), and mobile branches are NOT banking outlets.</li>
+      <li><strong>25% Unbanked Rural Centre (URC) Mandate:</strong> 25% of FY outlets must be in URCs (carry forward 2 yrs); RRBs report Tier 5–6 openings within 7 days; Platform for Regulatory Application, Validation and Authorisation (PRAVAAH) Form VI valid 1 year; closure/shift outside revenue centre needs District Consultative Committee (DCC) / District Level Review Committee (DLRC) approval.</li>
+    </ul>
+
+    <h3>Board Governance (Updated 1 October 2026 &amp; 1 April 2027)</h3>
+    <ul>
+      <li><strong>Structure &amp; Age/Tenure Limits:</strong> Section 10A Banking Regulation (BR) Act requires 51% special knowledge (min 2 in agri/co-op/small-scale industry). Chair = Independent Director (ID); Quorum = 1/3 or 3 (min 50% IDs); min 2 Whole-Time Directors (WTDs); Non-Executive Director (NED) age 35–75; Managing Director (MD) &amp; Chief Executive Officer (CEO) / WTD max age 70, max tenure 15 yrs (Promoter MD 12 yrs), 3-yr cooling-off; Public Sector Bank (PSB) elected director 3+3 = 6 yrs.</li>
+      <li><strong>Committees &amp; Remuneration (1 April 2027):</strong> Audit Committee of the Board (ACB) &amp; Nomination and Remuneration Committee (NRC) = only NEDs (ACB needs 2/3 IDs); Risk Management Committee of the Board (RMCB) = majority NEDs (meets quarterly). Basel Pillar 3 pay disclosures use Black-Scholes valuation; Clawback (recovers vested pay) vs. Malus (stops deferred pay vesting).</li>
+    </ul>
+
+    <h3>Commercial Banks (Miscellaneous) Directions (Updated 19 October 2026)</h3>
+    <ul>
+      <li><strong>Depositor Education and Awareness (DEA) Fund:</strong> Section 26A BR Act (10-yr unclaimed deposits), pays <strong>3% p.a.</strong> interest; e-Kuber transfers in last 5 working days / refund claims in first 10 working days of month.</li>
+      <li><strong>Donations, Leave, Derivatives &amp; Compliance:</strong> Donations capped at 1% of prior-yr profit (profit-making) or ₹5 lakh (loss-making). Mandatory leave: <strong>10 working days/year</strong> in a single spell without prior intimation. Forward contracts (gold/silver/platinum) max 6 months; Option &gt; 1 yr requires quarterly premium. Foreign Account Tax Compliance Act (FATCA) requires Global Intermediary Identification Number (GIIN) &amp; Inter-Governmental Agreement (IGA). Expatriates capped at 6 (Head Office) / 4 (per branch).</li>
     </ul>
   </section>
 
   <!-- SECTION 9 -->
   <section class="card" id="s9">
     <h2>9. Digital Payments, Cards, PPIs, ATMs, WLAO, Vostro/RDA &amp; Deposit Rates <span class="badge badge-upd">Nov 2026</span></h2>
+    <h3>Weekly Credit Information Reporting &amp; Digital Payment Directions (27 November 2026)</h3>
     <ul>
-      <li><strong>Weekly CIC Reporting (Effective 1 July 2026):</strong> 4&times;/month on <strong>9th, 16th, 23rd, and last day</strong>; incremental changes within 4 calendar days; monthly full file by 5th of next month.</li>
-      <li><strong>RBI Digital Payments, Card &amp; ATM Directions (27 November 2026):</strong> Contactless NFC up to <strong>₹5,000/txn</strong> without AFA; Tokenisation free with consent. Debit Card MDR: Small merchants (&le;₹20L turnover) 0.40% PoS / 0.30% QR (max ₹200); Other merchants 0.90% PoS / 0.80% QR (max ₹1,000); RuPay Debit = Zero MDR. Free ATMs: 5 own, 3 metro / 5 non-metro other bank (6 metros: Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad); max ₹23 + tax beyond limit; failed ATM reversal <strong>T+5 calendar days</strong> (₹100/day auto penalty); ATM cash-out &gt; 10 hrs/month = ₹10,000 penalty.</li>
-      <li><strong>White Label ATM Operators (WLAOs):</strong> Min net worth <strong>₹100 crore</strong>; first WLA Indicash (2013); deployment ratio <strong>1 : 2 : 3</strong> (Metro/Urban : Semi-Urban : Rural, reviewed every 6 months); NFS started 2004 (IDRBT), taken over by NPCI 14 Dec 2009.</li>
-      <li><strong>Prepaid Payment Instruments (PPIs, Updated 30 September 2026):</strong> Small PPI (min-KYC) max balance/monthly load ₹10,000, annual ₹1.20 lakh (convert to Full-KYC within 24 months if cash-loadable); Full-KYC PPI max ₹2 lakh (V-CIP allowed, ₹50,000/mo cash load); Gift PPI ₹10,000; PPI-MTS (Mass Transit) ₹3,000; Non-bank PPI issuer net worth <strong>₹5 crore</strong> initial &rarr; <strong>₹15 crore</strong> by end of 3rd FY.</li>
-      <li><strong>Vostro Accounts of Exchange Houses (RDA, Updated 1 October 2026):</strong> Personal remittance no limit; trade remittance up to <strong>₹15 lakh/txn</strong>; RBI approval ladder: 1st prior approval, up to 20 immediate intimation, at 20 external audit; max 300 drawee branches. Nostro ("ours with you"), Vostro ("yours with us"), Loro ("theirs").</li>
-      <li><strong>Deposit Interest Rates (Effective 1 October 2026):</strong> Bulk deposit (single rupee TD): Commercial/SFB <strong>₹3 cr+</strong>, RRB/LAB/Sched UCB Tier 3+ <strong>₹1 cr+</strong>, Other co-ops <strong>₹15L+</strong>; publish bulk rates daily by <strong>10:00 AM</strong> (10:10 AM grace). Mandatory premature withdrawal for individuals up to ₹1 cr; FCNR(B) ceiling: 1 to &lt;3 yrs = ARR + 250 bps, 3–5 yrs = ARR + 350 bps (temporary relaxation ended 30 Sep 2026); inexpensive gifts up to ₹250.</li>
-      <li><strong>Credit &amp; Debit Cards (Updated 1 Oct 2026 / 1 Apr 2027):</strong> Unsolicited card charged = full reversal + <strong>2&times; penalty</strong>; retain excess credit balance &gt; 1% of limit or ₹5,000 needs 7-day consent (refund within 3 working days).</li>
+      <li><strong>Weekly Credit Information Company (CIC) Reporting (Effective 1 July 2026):</strong> Shifted to 4&times;/month on the <strong>9th, 16th, 23rd, and last day</strong>; incremental changes within 4 calendar days; monthly full file by 5th of next month.</li>
+      <li><strong>Card-Based Transactions &amp; Merchant Discount Rate (MDR):</strong> Contactless Near Field Communication (NFC) up to <strong>₹5,000/txn</strong> without Additional Factor of Authentication (AFA); Tokenisation is free with consent. Debit Card MDR: Small merchants (&le;₹20L turnover) 0.40% Point of Sale (PoS) / 0.30% Quick Response (QR) (max ₹200); Other merchants 0.90% PoS / 0.80% QR (max ₹1,000); RuPay Debit = Zero MDR.</li>
+      <li><strong>ATM &amp; Cash-Out Rules:</strong> Free monthly txns = 5 own bank, 3 metro / 5 non-metro other bank (6 metros: Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad); max ₹23 + tax beyond limit; failed ATM reversal <strong>T+5 calendar days</strong> (₹100/day auto penalty); ATM cash-out &gt; 10 hrs/month = ₹10,000 penalty.</li>
+      <li><strong>White Label Automated Teller Machine Operators (WLAOs):</strong> Min net worth <strong>₹100 crore</strong>; first WLA Indicash (2013); deployment ratio <strong>1 : 2 : 3</strong> (Metro/Urban : Semi-Urban : Rural, reviewed every 6 months); National Financial Switch (NFS) started 2004 (Institute for Development and Research in Banking Technology — IDRBT), taken over by National Payments Corporation of India (NPCI) on 14 Dec 2009.</li>
+      <li><strong>Credit Card Penaltes:</strong> Unsolicited card charged = full reversal + <strong>2&times; penalty</strong>; retaining excess credit balance &gt; 1% of limit or ₹5,000 needs 7-day consent (refund within 3 working days).</li>
+    </ul>
+
+    <h3>Prepaid Payment Instruments (PPIs, Updated 30 September 2026)</h3>
+    <ul>
+      <li><strong>PPI Types &amp; Caps:</strong> Small PPI (min-KYC) max balance/monthly load ₹10,000, annual ₹1.20 lakh (convert to Full-KYC within 24 months if cash-loadable); Full-KYC PPI max ₹2 lakh (Video-based Customer Identification Process — V-CIP allowed, ₹50,000/mo cash load); Gift PPI ₹10,000; Mass Transit System (PPI-MTS) ₹3,000.</li>
+      <li><strong>Non-Bank PPI Issuer Capital:</strong> Minimum net worth <strong>₹5 crore</strong> initial &rarr; <strong>₹15 crore</strong> by end of 3rd FY.</li>
+    </ul>
+
+    <h3>Vostro Accounts (RDA) &amp; Deposit Interest Rates (Effective 1 October 2026)</h3>
+    <ul>
+      <li><strong>Rupee Drawing Arrangement (RDA) / Vostro Accounts (Updated 1 October 2026):</strong> Personal remittance no limit; trade remittance up to <strong>₹15 lakh/txn</strong>; RBI approval ladder: 1st prior approval, up to 20 immediate intimation, at 20 external audit; max 300 drawee branches. Nostro ("ours with you"), Vostro ("yours with us"), Loro ("theirs").</li>
+      <li><strong>Deposit Interest Rates (Effective 1 October 2026):</strong> Bulk deposit (single rupee Term Deposit — TD): Commercial/SFB <strong>₹3 crore+</strong>, RRB/Local Area Bank (LAB)/Scheduled UCB Tier 3+ <strong>₹1 crore+</strong>, Other co-ops <strong>₹15 lakh+</strong>; publish bulk rates daily by <strong>10:00 AM</strong> (10:10 AM grace). Mandatory premature withdrawal for individuals up to ₹1 crore; Foreign Currency Non-Resident (Bank) [FCNR(B)] ceiling: 1 to &lt;3 yrs = Alternative Reference Rate (ARR) + 250 bps, 3–5 yrs = ARR + 350 bps (temporary relaxation ended 30 Sep 2026); inexpensive gifts up to ₹250.</li>
     </ul>
   </section>
 
   <!-- SECTION 10 -->
   <section class="card" id="s10">
     <h2>10. Legal &amp; Tax Essentials — Companies Act 2013, HUF, Bankers' Books 2026 &amp; Relationships <span class="badge badge-exam">Static + 2026</span></h2>
+    <h3>Companies Act, 2013 (Sections 1–470)</h3>
     <ul>
-      <li><strong>Companies Act, 2013 (Sections 1–470):</strong>
-        <ul>
-          <li>Three Pillars: Company (Sec 2(20) separate legal entity), Memorandum of Association (MoA — scope/objectives), Articles of Association (AoA — internal rules).</li>
-          <li>Types: Private (Sec 2(68), max 200 members, restricted transfer), Public (Sec 2(71), min 7 members), OPC (Sec 2(62), 1 member + mandatory nominee), Section 8 (charity, no dividend), Producer Company (min 10 individuals or 2 institutions, 1 member = 1 vote, cannot convert to public). No minimum paid-up capital for any company.</li>
-          <li>Key Timelines: Sec 12 Registered Office within 30 days; Sec 16 Name change within 3 months; First Board Meeting within 30 days (&ge;4/yr, gap &le;120 days); First AGM within 9 months of FY end (subsequent gap &le;15 months, max 3-mo extension); Rights Issue offer 15–30 days; Buyback (Sec 68) max 25% of paid-up equity &amp; post-buyback Debt-Equity ratio &le; <strong>2:1</strong>.</li>
-          <li>Directors &amp; CSR: Sec 152 (min 2 Pvt / 3 Pub / 1 OPC, max 15); Sec 165 max directorships = <strong>20 companies (max 10 public)</strong>. CSR (Sec 135): Net Worth &ge; ₹500 cr OR Turnover &ge; ₹1,000 cr OR Net Profit &ge; ₹5 cr; no committee if CSR &le; ₹50L; unspent non-ongoing CSR transferred to Schedule VII fund within <strong>6 months</strong> (ongoing &rarr; Unspent CSR Account within 30 days, spend in 3 yrs).</li>
-          <li>Penalties: Sec 56 (₹50,000), Sec 88 (₹3L), Sec 92 (₹5L), Sec 117 (₹10L), continuing default ₹1,000/day; Sec 147 monetary penalty only (no jail).</li>
-        </ul>
-      </li>
-      <li><strong>Hindu Undivided Family (HUF):</strong> Separate PAN &amp; tax entity for Hindus, Buddhists, Jains, and Sikhs (created automatically on marriage, min 2 members, ancestral/joint property). Roles: <strong>Karta</strong> (eldest member, sole signing authority), <strong>Coparceners</strong> (birth rights — sons &amp; daughters), <strong>Members</strong> (no automatic property rights). No senior-citizen extra FD interest for HUF.</li>
+      <li><strong>Three Pillars:</strong> Company (Section 2(20), separate legal entity), Memorandum of Association (MoA — scope and objectives), Articles of Association (AoA — internal rules).</li>
+      <li><strong>Company Types (No Minimum Paid-Up Capital):</strong> Private (Sec 2(68), max 200 members, restricted transfer), Public (Sec 2(71), min 7 members), One Person Company (OPC, Sec 2(62), 1 member + mandatory nominee), Section 8 (charity, no dividend), Producer Company (min 10 individuals or 2 institutions, 1 member = 1 vote, cannot convert to public).</li>
+      <li><strong>Key Timelines &amp; Buyback:</strong> Sec 12 Registered Office within 30 days; Sec 16 Name change within 3 months; First Board Meeting within 30 days (&ge;4/yr, gap &le;120 days); First Annual General Meeting (AGM) within 9 months of FY end (subsequent gap &le;15 months, max 3-mo extension); Rights Issue offer 15–30 days; Buyback (Sec 68) max 25% of paid-up equity &amp; post-buyback Debt-Equity ratio &le; <strong>2:1</strong>.</li>
+      <li><strong>Directors &amp; Corporate Social Responsibility (CSR):</strong> Sec 152 (min 2 Private / 3 Public / 1 OPC, max 15); Sec 165 max directorships = <strong>20 companies (max 10 public)</strong>. CSR (Sec 135): Net Worth &ge; ₹500 cr OR Turnover &ge; ₹1,000 cr OR Net Profit &ge; ₹5 cr; no committee if CSR &le; ₹50 lakh; unspent non-ongoing CSR transferred to Schedule VII fund within <strong>6 months</strong> (ongoing &rarr; Unspent CSR Account within 30 days, spend in 3 yrs).</li>
+      <li><strong>Penalties:</strong> Sec 56 (₹50,000), Sec 88 (₹3 lakh), Sec 92 (₹5 lakh), Sec 117 (₹10 lakh), continuing default ₹1,000/day; Sec 147 monetary penalty only (no jail).</li>
+    </ul>
+
+    <h3>Hindu Undivided Family (HUF) &amp; Bankers' Books Evidence Act, 2026</h3>
+    <ul>
+      <li><strong>Hindu Undivided Family (HUF):</strong> Separate Permanent Account Number (PAN) &amp; tax entity for Hindus, Buddhists, Jains, and Sikhs (created automatically on marriage, min 2 members, ancestral/joint property). Roles: <strong>Karta</strong> (eldest member, sole signing authority), <strong>Coparceners</strong> (birth rights — sons &amp; daughters), <strong>Members</strong> (no automatic property rights). No senior-citizen extra Fixed Deposit (FD) interest for HUF.</li>
       <li><strong>Bankers' Books Evidence Act, 2026 (Effective 1 October 2026):</strong> Replaces 1891 Act; (1) certified electronic/digital statements admissible in court, (2) bank officers protected from unnecessary summons when bank is not a party, (3) courts retain special power to summon originals/officers for recorded reasons.</li>
     </ul>
 
@@ -440,12 +629,12 @@
           <tr><th>Transaction / Service</th><th>Bank</th><th>Customer</th><th>Transaction / Service</th><th>Bank</th><th>Customer</th></tr>
         </thead>
         <tbody>
-          <tr><td>Deposit of Money / DD / Banker's Cheque</td><td>Debtor</td><td>Creditor</td><td>Loan / Overdraft / Cash Credit</td><td>Creditor</td><td>Debtor</td></tr>
+          <tr><td>Deposit of Money / Demand Draft (DD) / Banker's Cheque</td><td>Debtor</td><td>Creditor</td><td>Loan / Overdraft / Cash Credit</td><td>Creditor</td><td>Debtor</td></tr>
           <tr><td>Locker Facility</td><td>Lessor</td><td>Lessee</td><td>Safe Custody of Valuables</td><td>Bailee</td><td>Bailor</td></tr>
-          <tr><td>Cheque/Bill Collection &amp; Standing Instr.</td><td>Agent</td><td>Principal</td><td>MF / Stock / Forex Transactions</td><td>Agent</td><td>Principal</td></tr>
-          <tr><td>FD Investment / Nominee / Will / Escrow</td><td>Trustee</td><td>Beneficiary</td><td>Pledge of Securities</td><td>Pledgee</td><td>Pledger</td></tr>
+          <tr><td>Cheque/Bill Collection &amp; Standing Instructions</td><td>Agent</td><td>Principal</td><td>Mutual Fund (MF) / Stock / Forex Transactions</td><td>Agent</td><td>Principal</td></tr>
+          <tr><td>Fixed Deposit (FD) / Nominee / Will / Escrow</td><td>Trustee</td><td>Beneficiary</td><td>Pledge of Securities</td><td>Pledgee</td><td>Pledger</td></tr>
           <tr><td>Mortgage Loan (Property)</td><td>Mortgagee</td><td>Mortgagor</td><td>Bank Guarantee for Customer</td><td>Surety</td><td>Principal Debtor</td></tr>
-          <tr><td>Debit/Credit Cards &amp; Net Banking</td><td>Service Provider</td><td>Consumer</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>Debit/Credit Cards &amp; Internet Banking</td><td>Service Provider</td><td>Consumer</td><td>—</td><td>—</td><td>—</td></tr>
         </tbody>
       </table>
     </div>
