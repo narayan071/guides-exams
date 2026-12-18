@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CK &amp; IT Mock Test 02 (53 Questions) — IBPS RRB Scale 2</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>(function(){try{var t=localStorage.getItem('site_theme')||localStorage.getItem('fa_theme')||localStorage.getItem('ck_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="study-tools.css">
+<link rel="stylesheet" href="quiz-tools.css">
+<link rel="stylesheet" href="ai-chat.css">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --green-bg: #dcfce7;
+    --green-text: #166534;
+    --green-border: #86efac;
+    --red-bg: #fee2e2;
+    --red-text: #991b1b;
+    --red-border: #fca5a5;
+    --yellow-bg: #fef9c3;
+    --yellow-text: #854d0e;
+    --yellow-border: #fde047;
+    --code-bg: #f1f5f9;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #273449;
+    --accent: #2dd4bf;
+    --accent-soft: #042f2e;
+    --green-bg: #052e16;
+    --green-text: #86efac;
+    --green-border: #166534;
+    --red-bg: #450a0a;
+    --red-text: #fca5a5;
+    --red-border: #991b1b;
+    --yellow-bg: #422006;
+    --yellow-text: #fde047;
+    --yellow-border: #854d0e;
+    --code-bg: #1e293b;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15px;
+    overflow-x: clip;
+  }
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 8px 16px;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex: 1;
+    padding: 2px 0;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .theme-btn {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main { max-width: 1140px; margin: 0 auto; padding: 20px 18px 64px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 22px; }
+  header.hero p { margin: 0; color: var(--muted); font-size: 14px; }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .stat {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+  }
+  .stat .val { font-size: 18px; font-weight: 700; display: block; color: var(--accent); }
+  .stat .lbl { font-size: 12px; color: var(--muted); }
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  [data-theme="dark"] .btn-primary { color: #042f2e; }
+  .btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .palette-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+  .palette-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .pal-btn {
+    width: 34px;
+    height: 32px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pal-btn.answered { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .pal-btn.flagged { background: var(--yellow-bg); border-color: var(--yellow-border); color: var(--yellow-text); }
+  .pal-btn.correct { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); }
+  .pal-btn.wrong { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
+  .q-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 76px;
+  }
+  .q-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+  .flag-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .flag-btn.flagged {
+    background: var(--yellow-bg);
+    color: var(--yellow-text);
+    border-color: var(--yellow-border);
+  }
+  .q-stem { font-weight: 600; margin-bottom: 12px; font-size: 15.2px; }
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+  }
+  .opts { display: grid; gap: 8px; }
+  .opt-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-2);
+    cursor: pointer;
+    font-size: 14.5px;
+    transition: border-color 0.12s;
+  }
+  .opt-label:hover { border-color: var(--accent); }
+  .opt-label input { margin-top: 4px; accent-color: var(--accent); }
+  .opt-label.is-selected { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-label.is-correct { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); font-weight: 600; }
+  .opt-label.is-wrong { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
+  .q-exp {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    font-size: 14px;
+    display: none;
+  }
+  .q-exp.show { display: block; }
+  .scorecard {
+    display: none;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  .scorecard.show { display: block; }
+</style>
+</head>
+<body data-sidebar-pad="flush">
+<nav class="sticky-nav" aria-label="Mock Test Navigation">
+  <div class="nav-inner">
+    <div class="chips">
+      <a class="chip" href="#q1">Q1–10</a>
+      <a class="chip" href="#q11">Q11–20</a>
+      <a class="chip" href="#q21">Q21–30</a>
+      <a class="chip" href="#q31">Q31–40</a>
+      <a class="chip" href="#q41">Q41–53</a>
+      <a class="chip" href="#scorecard">Scorecard</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">Theme</button>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <h1>CK &amp; IT Mock Test 02: Computer Knowledge &amp; Fundamentals (53 Questions)</h1>
+    <p>5-Option IBPS Pattern (A–E) &bull; Verified Answers &amp; Explanations &bull; Marking: +1.00 Correct, &minus;0.25 Incorrect</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="val" id="statTimer">40:00</span><span class="lbl">Timer</span></div>
+      <div class="stat"><span class="val" id="statAnswered">0 / 53</span><span class="lbl">Answered</span></div>
+      <div class="stat"><span class="val" id="statFlagged">0</span><span class="lbl">Marked for Review</span></div>
+      <div class="stat"><span class="val" id="statScore">&mdash;</span><span class="lbl">Net Score (/53)</span></div>
+    </div>
+    <div class="controls-bar">
+      <button class="btn active" id="modeExam" type="button">Exam Mode (Submit at End)</button>
+      <button class="btn" id="modePractice" type="button">Practice Mode (Instant Answer)</button>
+      <button class="btn btn-primary" id="submitBtn" type="button">Submit Mock Test</button>
+      <button class="btn" id="resetBtn" type="button">Reset Test</button>
+    </div>
+  </header>
+
+  <section class="scorecard" id="scorecard">
+    <h2 style="margin:0 0 8px;font-size:19px;">Mock Test Result</h2>
+    <div class="stats-grid" id="resultStats"></div>
+  </section>
+
+  <section class="palette-card">
+    <strong style="font-size:13.5px;">Question Navigator (1–53)</strong>
+    <div class="palette-grid" id="paletteGrid"></div>
+  </section>
+
+  <div id="quizContainer"></div>
+</main>
+
+<script>
+(function () {
+  var QUESTIONS = [
+    { id: 1, topic: "History", stem: "Which of the following machines developed by Charles Babbage was designed to perform automatic calculations using the method of finite differences?", opts: ["Analytical Engine", "Difference Engine", "Tabulating Machine", "Pascaline", "ENIAC"], ans: 1, exp: "Charles Babbage designed the Difference Engine (1822) to compute polynomial tables using the method of finite differences; the Analytical Engine was his later general-purpose design." },
+    { id: 2, topic: "History", stem: "Which of the following correctly identifies the first general-purpose electronic digital computer?", opts: ["UNIVAC I", "IBM 1401", "ENIAC", "EDSAC", "Mark I"], ans: 2, exp: "ENIAC (Electronic Numerical Integrator and Computer, 1945) is widely recognised as the first programmable, electronic, general-purpose digital computer." },
+    { id: 3, topic: "Generations", stem: "A computer manufacturing company replaces vacuum tubes with transistors to improve reliability, reduce heat generation and decrease power consumption. Which generation does this represent?", opts: ["First Generation", "Second Generation", "Third Generation", "Fourth Generation", "Fifth Generation"], ans: 1, exp: "First Generation used vacuum tubes; Second Generation (late 1950s–mid 1960s) replaced them with transistors." },
+    { id: 4, topic: "Generations", stem: "Which of the following programming languages became particularly prominent during the second generation of computers?", opts: ["Assembly Language and FORTRAN", "Java and Python", "HTML and CSS", "Swift and Kotlin", "JavaScript and TypeScript"], ans: 0, exp: "Second-generation computers transitioned from raw machine code to Assembly Language and early high-level languages like FORTRAN and COBOL." },
+    { id: 5, topic: "Computer Types", stem: "A bank uses a highly powerful centralized computer system to process millions of customer transactions, payroll records and large-scale financial data. Which type of computer is most appropriate?", opts: ["Microcomputer", "Minicomputer", "Mainframe Computer", "Analog Computer", "Embedded Computer"], ans: 2, exp: "Mainframe computers are built for high-throughput, fault-tolerant, centralized transaction processing in banking, insurance, and enterprise payroll." },
+    { id: 6, topic: "COA / CPU", stem: "During instruction execution, which CPU component coordinates and directs the activities of other computer components?", opts: ["ALU", "Cache Memory", "Control Unit", "Register File", "Secondary Storage"], ans: 2, exp: "The Control Unit (CU) fetches and decodes instructions and generates timing/control signals to direct the ALU, registers, memory, and I/O." },
+    { id: 7, topic: "COA / I/O", stem: "A computer system uses DMA (Direct Memory Access) to transfer data from an I/O device to main memory. What is the primary advantage of DMA?", opts: ["It eliminates the need for RAM.", "It allows data transfer with reduced continuous CPU involvement.", "It increases the clock frequency of the CPU.", "It converts secondary memory into cache memory.", "It eliminates the need for an operating system."], ans: 1, exp: "The DMA controller takes over the system bus to transfer blocks directly between I/O and RAM, freeing the CPU from byte-by-byte programmed I/O." },
+    { id: 8, topic: "COA", stem: "A processor supports instructions such as ADD, SUB, LOAD, and STORE. This specification primarily belongs to:", opts: ["Computer Organization", "Computer Architecture", "Operating System", "Compiler Design", "Memory Management"], ans: 1, exp: "Computer Architecture defines programmer-visible attributes such as the instruction set, data types, and addressing modes; Computer Organization covers hardware implementation." },
+    { id: 9, topic: "COA / Registers", stem: "Which register is used to hold the address of a memory location that the CPU wants to access?", opts: ["MAR", "MDR", "IR", "PC", "Accumulator"], ans: 0, exp: "MAR (Memory Address Register) holds the memory address to be read/written; MDR holds the data transferred to/from that address." },
+    { id: 10, topic: "Number Systems", stem: "Which of the following hexadecimal numbers represents the largest decimal value?", opts: ["7F", "8A", "9B", "A0", "9F"], ans: 3, exp: "7F = 127, 8A = 138, 9B = 155, 9F = 159, and A0 = 160 (largest)." },
+    { id: 11, topic: "Web / Browsers", stem: "Which browser feature stores copies of resources such as images and scripts to help pages load faster on subsequent visits?", opts: ["Bookmark", "Cache", "Search index", "Firewall", "Domain registrar"], ans: 1, exp: "Browser cache stores local copies of static web assets (images, CSS, JS) to reduce network fetches on repeat visits." },
+    { id: 12, topic: "Data Representation", stem: "Which of the following correctly represents the relationship between a bit and a byte?", opts: ["1 byte = 2 bits", "1 byte = 4 bits", "1 byte = 8 bits", "1 byte = 16 bits", "1 byte = 32 bits"], ans: 2, exp: "1 byte equals 8 bits (while 1 nibble equals 4 bits)." },
+    { id: 13, topic: "COA / ISA", stem: "The Instruction Set Architecture (ISA) primarily acts as an interface between:", opts: ["RAM and hard disk", "Software and hardware", "Keyboard and monitor", "CPU and printer", "Compiler and database"], ans: 1, exp: "The ISA defines the contract (instructions, registers, memory model) between software (compilers/OS) and the underlying processor hardware." },
+    { id: 14, topic: "MS PowerPoint", stem: "A user wants to insert a recorded narration or background music into a PowerPoint slide so that the audio plays during the presentation. Which tab is generally used to add this content?", opts: ["Review", "Design", "View", "Insert", "Transitions"], ans: 3, exp: "In Microsoft PowerPoint, audio and video media are added via Insert &rarr; Media &rarr; Audio." },
+    { id: 15, topic: "Shortcuts", stem: "Which keyboard shortcut commonly closes the current browser tab in Windows?", opts: ["Ctrl + T", "Ctrl + H", "Ctrl + J", "Ctrl + P", "Ctrl + W"], ans: 4, exp: "Ctrl + W closes the active tab (Ctrl + T opens a new tab, Ctrl + H opens History, Ctrl + J opens Downloads, Ctrl + P prints)." },
+    { id: 16, topic: "Networking", stem: "Which protocol suite serves as the fundamental framework for communication and data exchange over the Internet?", opts: ["OSI/IEEE", "HTTP/HTTPS", "UDP/DNS", "TCP/IP", "Ethernet/ARP"], ans: 3, exp: "The TCP/IP protocol suite (Internet Protocol Suite) is the foundational communication architecture of the Internet." },
+    { id: 17, topic: "Hardware / I/O", stem: "During an online interview, a laptop captures the candidate's live video and transfers the visual information to the communication application. Which device performs this function?", opts: ["Monitor", "Webcam", "Projector", "Plotter", "Speaker"], ans: 1, exp: "A webcam is a video input device that captures live video and feeds it to applications." },
+    { id: 18, topic: "Programming", stem: "Which of the following is a common programming error caused by incorrect spelling or violation of language rules?", opts: ["Hardware error", "Syntax error", "Network error", "Disk error", "Power error"], ans: 1, exp: "Syntax errors occur when code violates the grammar or spelling rules of a programming language and are caught at compile/parse time." },
+    { id: 19, topic: "Internet / Search", stem: "Which sequence best represents the simplified process used by a traditional search engine?", opts: ["Ranking &rarr; Crawling &rarr; Deleting &rarr; Printing", "Crawling &rarr; Indexing &rarr; Serving and ranking results for a query", "Printing &rarr; Encryption &rarr; Crawling &rarr; Indexing", "Indexing &rarr; Manufacturing &rarr; Crawling &rarr; Emailing", "DNS assignment &rarr; Keyboard input &rarr; Website installation"], ans: 1, exp: "Search engines discover pages via Crawling, organize them in an Index, and then rank and serve relevant results when a query arrives." },
+    { id: 20, topic: "Hardware / Printers", stem: "A bank needs a printer capable of producing thousands of pages of text quickly. The printer should use toner and should not require physical impact between the print head and paper. Which printer would be most appropriate?", opts: ["Dot Matrix", "Daisy Wheel", "Laser Printer", "Drum Printer", "Line Printer"], ans: 2, exp: "A Laser Printer is a high-speed non-impact printer that fuses powdered toner onto paper using a laser beam and heated fuser." },
+    { id: 21, topic: "Hardware / Display", stem: "An older computer monitor is large and deep because it uses an electron beam directed toward phosphor-coated material inside a tube. Which display technology does it use?", opts: ["OLED", "AMOLED", "CRT", "TFT", "LCD"], ans: 2, exp: "CRT (Cathode Ray Tube) monitors fire an electron beam inside a vacuum glass tube onto a phosphor-coated screen." },
+    { id: 22, topic: "System Software", stem: "A computer starts by performing hardware initialization and checking essential components before loading the operating system. The instructions responsible for this low-level startup process are stored in non-volatile memory. What type of software is involved?", opts: ["Application Software", "Firmware", "Spreadsheet Software", "Utility Application", "Presentation Software"], ans: 1, exp: "BIOS/UEFI startup routines stored in non-volatile ROM/flash memory are Firmware." },
+    { id: 23, topic: "Software", stem: "A user installs software that scans the computer for malware, removes unwanted malicious programs and provides basic system protection. Under common software classification, this program belongs to which category?", opts: ["Utility Software", "Word Processing Software", "Presentation Software", "Firmware", "Database Software"], ans: 0, exp: "Antivirus and malware-removal tools fall under Utility Software (system maintenance and protection)." },
+    { id: 24, topic: "MS Excel", stem: "An employee wants to combine the first name in cell A2 and the last name in cell B2 into a single cell, with a space between them. Which formula is suitable?", opts: ["<code>=CONCAT(A2,\" \",B2)</code>", "<code>=SUM(A2,B2)</code>", "<code>=JOIN(A2,B2)</code>", "<code>=MERGE(A2,B2)</code>", "<code>=TEXT(A2,B2)</code>"], ans: 0, exp: "<code>=CONCAT(A2,\" \",B2)</code> joins A2, a space string, and B2 into one text string." },
+    { id: 25, topic: "Shortcuts", stem: "While preparing a document, a user wants to move directly to a specific page, section, heading or line instead of scrolling through the entire document. Which shortcut opens the required navigation command?", opts: ["Ctrl + F", "Ctrl + H", "Ctrl + K", "Ctrl + G", "Ctrl + E"], ans: 3, exp: "Ctrl + G opens the Go To dialog in MS Word (Ctrl + F = Find, Ctrl + H = Replace, Ctrl + K = Insert Hyperlink, Ctrl + E = Center Align)." },
+    { id: 26, topic: "Operating Systems", stem: "A software developer prefers an operating system whose source code is available for modification and distribution under open-source licensing. Which of the following operating systems best fits this requirement?", opts: ["Windows", "Linux", "iOS", "MS-DOS", "macOS"], ans: 1, exp: "Linux is open-source software (licensed under GNU GPL), allowing anyone to inspect, modify, and redistribute its source code." },
+    { id: 27, topic: "Hardware / I/O", stem: "An optical mouse tracks movement by using light and an imaging sensor rather than relying on a traditional mechanical ball mechanism. What type of input device is it?", opts: ["Pointing input device", "Audio output device", "Magnetic storage device", "Optical storage device", "Processing device"], ans: 0, exp: "A mouse (optical or mechanical) is a pointing input device." },
+    { id: 28, topic: "Networking", stem: "What is the size of an IPv4 address?", opts: ["16 bits", "32 bits", "64 bits", "128 bits", "256 bits"], ans: 1, exp: "IPv4 addresses are 32 bits (4 octets); IPv6 addresses are 128 bits." },
+    { id: 29, topic: "Number Systems", stem: "A hexadecimal number system uses sixteen distinct symbols, including digits 0–9 and letters A–F. What is the decimal equivalent of hexadecimal <code>2F</code>?", opts: ["45", "46", "47", "48", "49"], ans: 2, exp: "(2 &times; 16<sup>1</sup>) + (15 &times; 16<sup>0</sup>) = 32 + 15 = 47." },
+    { id: 30, topic: "Networking", stem: "Which protocol is generally used to receive emails from a mail server?", opts: ["FTP", "HTTP", "SMTP", "POP3", "SNMP"], ans: 3, exp: "POP3 (and IMAP) retrieve/receive emails from a mail server; SMTP is used for sending/relaying emails." },
+    { id: 31, topic: "MS Excel", stem: "An employee maintains a list of product prices in Excel and wants to round each price to two decimal places, using the nearest value. Which function should be used?", opts: ["<code>INT()</code>", "<code>ROUND()</code>", "<code>TRUNC()</code>", "<code>MOD()</code>", "<code>ABS()</code>"], ans: 1, exp: "<code>ROUND(number, 2)</code> rounds to the nearest value at 2 decimal places (unlike TRUNC/INT which truncate)." },
+    { id: 32, topic: "Number Systems", stem: "The hexadecimal number <code>(3AF)<sub>16</sub></code> is converted into its equivalent binary representation. Which of the following is correct?", opts: ["0011 1010 1111", "0011 1011 1110", "0010 1010 1111", "0011 1110 1011", "0100 1010 1111"], ans: 0, exp: "3 = 0011, A (10) = 1010, F (15) = 1111 &rarr; <code>0011 1010 1111</code>." },
+    { id: 33, topic: "AI / NLP", stem: "A bank deploys chatbots that can understand customer questions and respond using human-like language. Which technology is primarily responsible for understanding and processing the customer's language?", opts: ["Natural Language Processing", "Blockchain", "RPA", "Computer Vision", "Edge Computing"], ans: 0, exp: "Natural Language Processing (NLP) enables machines to parse, understand, and generate human language." },
+    { id: 34, topic: "Digital Logic", stem: "A digital circuit produces an output of 1 when the two input values are different and produces 0 when they are the same. Which logic gate performs this operation?", opts: ["AND", "OR", "XOR", "NAND", "NOR"], ans: 2, exp: "An XOR (Exclusive-OR) gate outputs 1 when inputs differ (0,1 or 1,0) and 0 when inputs are identical (0,0 or 1,1)." },
+    { id: 35, topic: "MS Excel", stem: "In MS Excel, a user wants to calculate the total of values present in cells A1 through A10. Which formula should be used?", opts: ["<code>=COUNT(A1:A10)</code>", "<code>=TOTAL(A1:A10)</code>", "<code>=SUM(A1:A10)</code>", "<code>=ADD(A1:A10)</code>", "<code>=CALC(A1:A10)</code>"], ans: 2, exp: "<code>=SUM(A1:A10)</code> adds all numeric values in the range A1:A10 (<code>COUNT</code> only counts numeric cells)." },
+    { id: 36, topic: "Cybersecurity", stem: "A malicious program can independently replicate itself across a network without requiring a host program. Which type of malware is being described?", opts: ["Trojan Horse", "Worm", "Spyware", "Adware", "Ransomware"], ans: 1, exp: "A Worm is standalone self-replicating malware that spreads across networks without attaching to a host file (unlike a virus)." },
+    { id: 37, topic: "Cloud Storage", stem: "A user wants to store files and documents online so that they can be accessed, synchronized, and managed from multiple devices through the Internet. Which of the following is specifically designed to provide such cloud-based storage functionality?", opts: ["BIOS", "RAM", "CPU", "Google Drive", "CMOS"], ans: 3, exp: "Google Drive is a cloud storage and file-synchronization service; BIOS, RAM, CPU, and CMOS are local hardware/firmware components." },
+    { id: 38, topic: "Operating Systems", stem: "A computer has insufficient RAM and temporarily uses a portion of secondary storage to hold memory pages. Which concept is associated with this mechanism?", opts: ["Spooling", "Virtual Memory", "Cache Mapping", "Booting", "Buffering"], ans: 1, exp: "Virtual Memory uses disk space (swap/pagefile) to extend apparent RAM via paging." },
+    { id: 39, topic: "Networking", stem: "Which system translates a URL/domain name into an IP address before a client communicates with the destination server?", opts: ["DHCP", "DNS", "FTP", "SMTP", "ARP only"], ans: 1, exp: "DNS (Domain Name System) resolves human-readable domain names into IP addresses." },
+    { id: 40, topic: "Networking", stem: "Which IPv4 address class was traditionally associated with multicast?", opts: ["Class A", "Class B", "Class C", "Class D", "Class E"], ans: 3, exp: "Class D (224.0.0.0 – 239.255.255.255) is reserved for IPv4 multicast; Class E is experimental." },
+    { id: 41, topic: "Digital Logic", stem: "A designer wants to implement a NOT gate using only a NAND gate. Which configuration is correct?", opts: ["Connect both NAND inputs to the same signal", "Connect one input to HIGH and the other to LOW", "Connect both inputs to LOW", "Connect the output back to both inputs without an external signal", "Use three NAND gates in parallel"], ans: 0, exp: "Tying both inputs of a NAND gate to A gives (A &middot; A)' = A' (NOT A)." },
+    { id: 42, topic: "History", stem: "Which of the following is generally considered one of the earliest large-scale electronic general-purpose digital computers?", opts: ["ENIAC", "Pascaline", "Abacus", "Difference Engine", "Hollerith Machine"], ans: 0, exp: "ENIAC (1945) was one of the earliest large-scale electronic general-purpose digital computers." },
+    { id: 43, topic: "Networking", stem: "A normal telephone conversation is an example of:", opts: ["Simplex", "Half-duplex", "Full-duplex", "Unidirectional", "Offline transmission"], ans: 2, exp: "In Full-duplex communication, both parties can transmit and receive simultaneously." },
+    { id: 44, topic: "Networking", stem: "Which device broadcasts incoming data to all connected ports without intelligently forwarding based on MAC addresses?", opts: ["Router", "Switch", "Hub", "Gateway", "Firewall"], ans: 2, exp: "A Hub (Physical Layer) repeats incoming frames out of all other ports; a Switch (Data Link Layer) forwards selectively using MAC tables." },
+    { id: 45, topic: "Cyber Law", stem: "Which of the following pairings is correctly matched under India's Information Technology Act, 2000?", opts: ["Section 66C &mdash; Identity Theft", "Section 66D &mdash; Firewall Configuration", "Section 70B &mdash; Digital Signature Algorithm", "Section 43 &mdash; Only Physical Theft of Computers", "Section 72 &mdash; DDoS Traffic Classification"], ans: 0, exp: "Section 66C punishes Identity Theft (fraudulent use of electronic signature/password). Section 66D covers cheating by personation; 70B establishes CERT-In." },
+    { id: 46, topic: "Cybersecurity", stem: "An attacker secretly monitors network communications to obtain information without modifying packets, disrupting communication, or interrupting the service. How is this type of attack classified?", opts: ["Active Attack", "Passive Attack", "Replay Attack", "Denial-of-Service (DoS) Attack", "Masquerading Attack"], ans: 1, exp: "A Passive Attack eavesdrops or monitors traffic without altering data or disrupting system operation." },
+    { id: 47, topic: "Networking / Security", stem: "Which network protocol is primarily used for secure remote command-line administration by encrypting communication between the client and server, unlike Telnet, which transmits data in plaintext by default?", opts: ["File Transfer Protocol (FTP)", "Secure Shell (SSH)", "Simple Mail Transfer Protocol (SMTP)", "Post Office Protocol Version 3 (POP3)", "Simple Network Management Protocol Version 1 (SNMPv1)"], ans: 1, exp: "SSH (port 22) provides encrypted remote shell and command execution, replacing plaintext Telnet (port 23)." },
+    { id: 48, topic: "Cybersecurity", stem: "An email system receives a large volume of unsolicited electronic messages sent in bulk, often containing advertisements, fraudulent links, or misleading content. How are these messages commonly classified?", opts: ["Spam", "Ransomware", "Rootkits", "Botnets", "Worms"], ans: 0, exp: "Unsolicited bulk emails are classified as Spam." },
+    { id: 49, topic: "AI / ML", stem: "A bank develops a model to classify credit card transactions into two categories: fraudulent and legitimate. The model learns from historical transactions with predefined labels. Which Machine Learning task is being performed?", opts: ["Regression", "Classification", "Clustering", "Dimensionality Reduction", "Reinforcement Learning"], ans: 1, exp: "Predicting discrete predefined categories (fraudulent vs. legitimate) from labeled data is supervised Classification." },
+    { id: 50, topic: "AI / ML", stem: "An intelligent banking system learns to make decisions by performing actions and receiving rewards or penalties based on its performance. Which machine learning approach follows this learning mechanism?", opts: ["Supervised Learning", "Unsupervised Learning", "Reinforcement Learning", "Batch Learning", "Transfer Learning"], ans: 2, exp: "Reinforcement Learning trains an agent through trial-and-error interactions with an environment using rewards and penalties." },
+    { id: 51, topic: "Cloud Computing", stem: "A government-owned bank wants to use cloud infrastructure that is exclusively dedicated to its own organization and offers greater control over its IT environment. Which cloud deployment model would be most appropriate?", opts: ["Public Cloud", "Private Cloud", "Community Cloud", "Open Cloud", "Shared Public Cloud"], ans: 1, exp: "A Private Cloud is dedicated exclusively to a single organization, offering maximum control, privacy, and compliance." },
+    { id: 52, topic: "Programming", stem: "Which of the following correctly represents the typical sequence in a compiled programming workflow?", opts: ["Executable Code &rarr; Source Code &rarr; Object Code", "Object Code &rarr; Source Code &rarr; Executable Code", "Source Code &rarr; Object Code &rarr; Executable Code", "Flowchart &rarr; Executable Code &rarr; Source Code", "Algorithm &rarr; Object Code &rarr; Source Code"], ans: 2, exp: "The compiler translates Source Code into Object Code, and the linker combines object files/libraries into Executable Code." },
+    { id: 53, topic: "Networking / Security", stem: "A cloud-based banking application encrypts sensitive data while it is being transferred between a customer's browser and the bank's server. It uses a security protocol that provides encrypted communication over a network. Which protocol is commonly used?", opts: ["FTP", "Telnet", "TLS", "SMTP", "POP3"], ans: 2, exp: "TLS (Transport Layer Security) encrypts data in transit (e.g., HTTPS = HTTP over TLS)." }
+  ];
+
+  var state = { mode: 'exam', submitted: false, answers: {}, flagged: {}, secondsLeft: 40 * 60, timerId: null };
+  var container = document.getElementById('quizContainer');
+  var paletteGrid = document.getElementById('paletteGrid');
+  var letters = ['A', 'B', 'C', 'D', 'E'];
+
+  function render() {
+    container.innerHTML = '';
+    paletteGrid.innerHTML = '';
+    QUESTIONS.forEach(function (q) {
+      var pb = document.createElement('button');
+      pb.type = 'button';
+      pb.className = 'pal-btn';
+      pb.textContent = q.id;
+      pb.id = 'pal_' + q.id;
+      pb.addEventListener('click', function () {
+        document.getElementById('q' + q.id).scrollIntoView({ behavior: 'smooth' });
+      });
+      paletteGrid.appendChild(pb);
+
+      var card = document.createElement('div');
+      card.className = 'q-card';
+      card.id = 'q' + q.id;
+
+      var head = document.createElement('div');
+      head.className = 'q-head';
+      head.innerHTML = '<span class="q-num">Question ' + q.id + ' &middot; ' + q.topic + '</span>';
+
+      var flagBtn = document.createElement('button');
+      flagBtn.type = 'button';
+      flagBtn.className = 'flag-btn';
+      flagBtn.textContent = 'Mark for Review';
+      flagBtn.addEventListener('click', function () {
+        state.flagged[q.id] = !state.flagged[q.id];
+        flagBtn.classList.toggle('flagged', !!state.flagged[q.id]);
+        flagBtn.textContent = state.flagged[q.id] ? 'Marked' : 'Mark for Review';
+        updateStatus();
+      });
+      head.appendChild(flagBtn);
+      card.appendChild(head);
+
+      var stem = document.createElement('div');
+      stem.className = 'q-stem';
+      stem.innerHTML = q.stem;
+      card.appendChild(stem);
+
+      var optsDiv = document.createElement('div');
+      optsDiv.className = 'opts';
+      q.opts.forEach(function (optHtml, oIdx) {
+        var lbl = document.createElement('label');
+        lbl.className = 'opt-label';
+        lbl.dataset.qid = q.id;
+        lbl.dataset.oidx = oIdx;
+        var inp = document.createElement('input');
+        inp.type = 'radio';
+        inp.name = 'q_' + q.id;
+        inp.value = oIdx;
+        inp.addEventListener('change', function () {
+          if (state.submitted) return;
+          state.answers[q.id] = oIdx;
+          refreshQuestion(q.id);
+          updateStatus();
+        });
+        var span = document.createElement('span');
+        span.innerHTML = '<strong>(' + letters[oIdx] + ')</strong> ' + optHtml;
+        lbl.appendChild(inp);
+        lbl.appendChild(span);
+        optsDiv.appendChild(lbl);
+      });
+      card.appendChild(optsDiv);
+
+      var expDiv = document.createElement('div');
+      expDiv.className = 'q-exp';
+      expDiv.id = 'exp_' + q.id;
+      expDiv.innerHTML = '<strong>Answer: (' + letters[q.ans] + ')</strong> &mdash; ' + q.exp;
+      card.appendChild(expDiv);
+
+      container.appendChild(card);
+    });
+    updateStatus();
+  }
+
+  function refreshQuestion(qid) {
+    var q = QUESTIONS[qid - 1];
+    var card = document.getElementById('q' + qid);
+    var labels = card.querySelectorAll('.opt-label');
+    var chosen = state.answers[qid];
+    var showFeedback = state.submitted || (state.mode === 'practice' && chosen !== undefined);
+
+    labels.forEach(function (lbl) {
+      var oIdx = parseInt(lbl.dataset.oidx, 10);
+      lbl.classList.remove('is-selected', 'is-correct', 'is-wrong');
+      if (chosen === oIdx) lbl.classList.add('is-selected');
+      if (showFeedback) {
+        if (oIdx === q.ans) lbl.classList.add('is-correct');
+        else if (chosen === oIdx) lbl.classList.add('is-wrong');
+      }
+    });
+
+    var exp = document.getElementById('exp_' + qid);
+    exp.classList.toggle('show', showFeedback);
+  }
+
+  function updateStatus() {
+    var answeredCount = Object.keys(state.answers).length;
+    var flaggedCount = Object.keys(state.flagged).filter(function (k) { return state.flagged[k]; }).length;
+    document.getElementById('statAnswered').textContent = answeredCount + ' / 53';
+    document.getElementById('statFlagged').textContent = flaggedCount;
+
+    QUESTIONS.forEach(function (q) {
+      var pb = document.getElementById('pal_' + q.id);
+      pb.classList.remove('answered', 'flagged', 'correct', 'wrong');
+      if (state.submitted) {
+        if (state.answers[q.id] === q.ans) pb.classList.add('correct');
+        else if (state.answers[q.id] !== undefined) pb.classList.add('wrong');
+      } else {
+        if (state.flagged[q.id]) pb.classList.add('flagged');
+        else if (state.answers[q.id] !== undefined) pb.classList.add('answered');
+      }
+    });
+  }
+
+  function submitTest() {
+    state.submitted = true;
+    clearInterval(state.timerId);
+    var correct = 0, wrong = 0, unattempted = 0;
+    QUESTIONS.forEach(function (q) {
+      var c = state.answers[q.id];
+      if (c === undefined) unattempted++;
+      else if (c === q.ans) correct++;
+      else wrong++;
+      refreshQuestion(q.id);
+    });
+    var net = (correct - wrong * 0.25).toFixed(2);
+    var acc = (correct + wrong) ? ((correct / (correct + wrong)) * 100).toFixed(1) : '0.0';
+    document.getElementById('statScore').textContent = net;
+    document.getElementById('resultStats').innerHTML =
+      '<div class="stat"><span class="val">' + net + ' / 53</span><span class="lbl">Net Score (+1 / -0.25)</span></div>' +
+      '<div class="stat"><span class="val">' + correct + '</span><span class="lbl">Correct</span></div>' +
+      '<div class="stat"><span class="val">' + wrong + '</span><span class="lbl">Incorrect</span></div>' +
+      '<div class="stat"><span class="val">' + unattempted + '</span><span class="lbl">Unattempted</span></div>' +
+      '<div class="stat"><span class="val">' + acc + '%</span><span class="lbl">Accuracy</span></div>';
+    document.getElementById('scorecard').classList.add('show');
+    updateStatus();
+    document.getElementById('scorecard').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function startTimer() {
+    clearInterval(state.timerId);
+    state.timerId = setInterval(function () {
+      if (state.submitted) return;
+      state.secondsLeft--;
+      if (state.secondsLeft <= 0) {
+        document.getElementById('statTimer').textContent = '00:00';
+        submitTest();
+        return;
+      }
+      var m = Math.floor(state.secondsLeft / 60);
+      var s = state.secondsLeft % 60;
+      document.getElementById('statTimer').textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    }, 1000);
+  }
+
+  document.getElementById('modeExam').addEventListener('click', function () {
+    state.mode = 'exam';
+    this.classList.add('active');
+    document.getElementById('modePractice').classList.remove('active');
+    QUESTIONS.forEach(function (q) { refreshQuestion(q.id); });
+  });
+  document.getElementById('modePractice').addEventListener('click', function () {
+    state.mode = 'practice';
+    this.classList.add('active');
+    document.getElementById('modeExam').classList.remove('active');
+    QUESTIONS.forEach(function (q) { refreshQuestion(q.id); });
+  });
+  document.getElementById('submitBtn').addEventListener('click', submitTest);
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    state.submitted = false;
+    state.answers = {};
+    state.flagged = {};
+    state.secondsLeft = 40 * 60;
+    document.getElementById('statTimer').textContent = '40:00';
+    document.getElementById('statScore').textContent = '\u2014';
+    document.getElementById('scorecard').classList.remove('show');
+    render();
+    startTimer();
+  });
+
+  render();
+  startTimer();
+})();
+</script>
+<script src="study-tools.js" defer></script>
+<script src="quiz-tools.js" defer></script>
+<script src="ai-chat.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>

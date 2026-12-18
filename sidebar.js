@@ -54,6 +54,12 @@
       subtitle: 'IBPS RRB SO IT · Interactive Mock Test',
       group: 'Professional Knowledge (IT)',
     },
+    {
+      href: 'pk_mock_ck_it_53.html',
+      title: 'CK & IT Mock 02 (53 Qs)',
+      subtitle: 'IBPS RRB Scale 2 · 5-Option Mock Test',
+      group: 'Professional Knowledge (IT)',
+    },
   ];
 
   const THEME_KEY = 'site_theme';
