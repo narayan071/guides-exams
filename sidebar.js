@@ -26,6 +26,11 @@
       subtitle: 'IBPS RRB Scale 2 & 3 · 3-Video Set Union',
     },
     {
+      href: 'fa_03_marathon_missing_topics.html',
+      title: 'FA 03 · Marathon Gap & 2026 MDs',
+      subtitle: 'IBPS RRB Scale 2 & 3 · Missing & Expanded',
+    },
+    {
       href: 'computer_knowledge_guide.html',
       title: 'Computer Knowledge',
       subtitle: 'IBPS RRB Scale 2 (IT) · Master Guide',
