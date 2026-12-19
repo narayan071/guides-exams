@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PK: MS Office (Excel, Word &amp; PowerPoint) — IBPS RRB Scale 2 &amp; 3</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>(function(){try{var t=localStorage.getItem('site_theme')||localStorage.getItem('fa_theme')||localStorage.getItem('ck_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="study-tools.css">
+<link rel="stylesheet" href="quiz-tools.css">
+<link rel="stylesheet" href="ai-chat.css">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --green-bg: #dcfce7;
+    --green-text: #166534;
+    --green-border: #86efac;
+    --red-bg: #fee2e2;
+    --red-text: #991b1b;
+    --red-border: #fca5a5;
+    --yellow-bg: #fef9c3;
+    --yellow-text: #854d0e;
+    --yellow-border: #fde047;
+    --trap-bg: #fff7ed;
+    --trap-border: #fb923c;
+    --trap-text: #9a3412;
+    --code-bg: #f1f5f9;
+    --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #273449;
+    --accent: #2dd4bf;
+    --accent-soft: #042f2e;
+    --green-bg: #052e16;
+    --green-text: #86efac;
+    --green-border: #166534;
+    --red-bg: #450a0a;
+    --red-text: #fca5a5;
+    --red-border: #991b1b;
+    --yellow-bg: #422006;
+    --yellow-text: #fde047;
+    --yellow-border: #854d0e;
+    --trap-bg: #2c1608;
+    --trap-border: #ea580c;
+    --trap-text: #fdba74;
+    --code-bg: #1e293b;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 15px;
+    overflow-x: clip;
+  }
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 8px 16px;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex: 1;
+    padding: 2px 0;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .theme-btn {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main { max-width: 1140px; margin: 0 auto; padding: 20px 18px 60px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 22px; }
+  header.hero p { margin: 0; color: var(--muted); font-size: 14px; }
+  .search-box {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 14px;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .stat {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+  }
+  .stat .val { font-size: 18px; font-weight: 700; display: block; color: var(--accent); }
+  .stat .lbl { font-size: 12px; color: var(--muted); }
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+  section.card h2 {
+    margin: 0 0 12px;
+    font-size: 18.5px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  section.card h3 {
+    margin: 20px 0 8px;
+    font-size: 15.5px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+  }
+  p { margin: 0 0 10px; }
+  ul, ol { margin: 6px 0 14px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .badge-exam { background: var(--green-bg); color: var(--green-text); border-color: var(--green-border); }
+  .badge-upd { background: var(--yellow-bg); color: var(--yellow-text); border-color: var(--yellow-border); }
+  .hidden-card { display: none; }
+  .trap-box {
+    border-left: 4px solid var(--trap-border);
+    background: var(--trap-bg);
+    color: var(--trap-text);
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 12px 0;
+    font-size: 13.8px;
+  }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 10px 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 480px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--surface-2); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  details.mcq {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 7px;
+    background: var(--surface-2);
+  }
+  details.mcq summary { cursor: pointer; font-weight: 600; font-size: 13.8px; }
+  details.mcq[open] summary { margin-bottom: 6px; color: var(--accent); }
+  .mcq-opts {
+    margin: 6px 0 4px;
+    padding-left: 18px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .mcq-ans {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    font-size: 13.8px;
+  }
+  .ans-tag {
+    display: inline-block;
+    background: var(--green-bg);
+    color: var(--green-text);
+    border: 1px solid var(--green-border);
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+  }
+  .btn-sm {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+</style>
+</head>
+<body data-sidebar-pad="flush">
+<nav class="sticky-nav" aria-label="Chapter Navigation">
+  <div class="nav-inner">
+    <div class="chips">
+      <a class="chip" href="#excel-ref">Excel Reference</a>
+      <a class="chip" href="#excel-mcqs">Excel MCQs (35)</a>
+      <a class="chip" href="#word-ref">Word Reference</a>
+      <a class="chip" href="#word-mcqs">Word MCQs (35)</a>
+      <a class="chip" href="#ppt-mcqs">PowerPoint MCQs (6)</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">Theme</button>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <h1>PK: MS Office (Microsoft Excel, Word &amp; PowerPoint) — IBPS RRB Scale 2 &amp; 3</h1>
+    <p>Deduplicated, exam-verified question bank and quick-revision reference compiled from the 5 YouTube MS Office sessions (Vivek Sir Adda247 Excel Scale 1/2/3, Khan Sir Oliveboard MS Office, and MS Word Complete Preparation). All abbreviations expanded in brackets.</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="val">76</span><span class="lbl">Unique MCQs</span></div>
+      <div class="stat"><span class="val">35</span><span class="lbl">MS Excel MCQs</span></div>
+      <div class="stat"><span class="val">35</span><span class="lbl">MS Word MCQs</span></div>
+      <div class="stat"><span class="val">6</span><span class="lbl">MS PowerPoint MCQs</span></div>
+      <div class="stat"><span class="val">Scale 2 &amp; 3</span><span class="lbl">Formula &amp; Shortcut Focus</span></div>
+    </div>
+    <input class="search-box" id="quickSearch" type="search" placeholder="Filter questions, formulas, shortcuts, or keywords (e.g. SUBTOTAL, #SPILL!, Mail Merge, Gutter, Ctrl + K)...">
+    <div class="trap-box" style="margin-bottom:0;">
+      <strong>Source Coverage Note:</strong> Of the 5 source videos, <code>v2</code> and <code>v3</code> (Vivek Sir, Adda247) contributed <strong>29 unique MS Excel MCQs</strong>, <code>v4</code> (Khan Sir, Oliveboard) contributed <strong>17 unique MS Office MCQs</strong> (6 Excel, 5 Word, 6 PowerPoint), and <code>v5</code> (MS Word Complete) contributed <strong>30 unique MS Word MCQs</strong>. Video <code>v1</code> (<code>xOGj2o23_hE</code>) actually streamed a Number System &amp; Computer Memory Units lecture despite its YouTube title, so it had 0 MS Office MCQs.
+    </div>
+  </header>
+
+  <section class="card" id="excel-ref">
+    <h2>1. MS (Microsoft) Excel Quick-Revision Reference <span class="badge badge-exam">Scale 2 &amp; 3 High Yield</span></h2>
+
+    <h3>Worksheet Limits, Formula Caps &amp; Specifications (Excel 2007+)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Specification</th><th>Limit / Value</th><th>Exam Trap / Note</th></tr></thead>
+        <tbody>
+          <tr><td>Total Rows per Worksheet</td><td><code>1,048,576</code></td><td>2<sup>20</sup> rows</td></tr>
+          <tr><td>Total Columns per Worksheet</td><td><code>16,384</code> (<code>A</code> to <code>XFD</code>)</td><td>2<sup>14</sup> columns</td></tr>
+          <tr><td>Maximum Formula Length</td><td><code>8,192</code> characters</td><td>Do not confuse with 32,767 cell content limit</td></tr>
+          <tr><td>Maximum Cell Content Length</td><td><code>32,767</code> characters</td><td>Total characters a single cell can hold</td></tr>
+          <tr><td>Maximum Column Width</td><td><code>255</code> characters</td><td>Default is 8.43 characters</td></tr>
+          <tr><td>Maximum Row Height</td><td><code>409</code> points</td><td>Maximum vertical height per row</td></tr>
+          <tr><td>Nested <code>IF</code> Functions Limit</td><td><code>64</code> levels (Excel 2007+)</td><td>Was only <code>7</code> in Excel 2003 and earlier</td></tr>
+          <tr><td>Zoom Range</td><td><code>10%</code> to <code>400%</code></td><td>MS Word supports up to <code>500%</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>What-If Analysis Tools &amp; Data Modeling Languages</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tool / Language</th><th>Purpose &amp; Exam Distinction</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Goal Seek</strong></td><td>Adjusts <strong>only one</strong> input cell to reach a specific target value without constraints.</td></tr>
+          <tr><td><strong>Solver</strong></td><td>Optimizes a target cell by changing <strong>multiple</strong> variable cells simultaneously subject to defined constraints.</td></tr>
+          <tr><td><strong>Scenario Manager</strong></td><td>Compares results across multiple named sets of predefined input values.</td></tr>
+          <tr><td><strong>Data Table</strong></td><td>Shows how changing 1 or 2 input variables affects formula results across a grid of values.</td></tr>
+          <tr><td><strong>Forecast Sheet</strong></td><td>Predicts future trends/values from historical time-series data.</td></tr>
+          <tr><td><strong>DAX (Data Analysis Expressions)</strong></td><td>Formula language used in <strong>Power Pivot / Excel Data Models</strong> for calculated columns and measures.</td></tr>
+          <tr><td><strong>M Language</strong></td><td>Data transformation language used inside <strong>Power Query</strong>.</td></tr>
+          <tr><td><strong>VBA (Visual Basic for Applications)</strong></td><td>Automation and macro programming language in MS Office (<code>Alt + F11</code> opens editor).</td></tr>
+          <tr><td><strong>MDX (Multidimensional Expressions)</strong></td><td>Query language for multidimensional OLAP (Online Analytical Processing) cubes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Excel Error Codes, <code>SUBTOTAL</code> Codes, Volatile Functions &amp; Wildcards</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Item / Code</th><th>Meaning &amp; Behaviour</th></tr></thead>
+        <tbody>
+          <tr><td><code>#SPILL!</code></td><td>Dynamic array formula output range is blocked by non-empty cells or merged cells.</td></tr>
+          <tr><td><code>#NULL!</code></td><td>Space intersection operator used between two ranges that do <strong>not</strong> intersect (e.g., <code>=SUM(A1:A5 C1:C5)</code>).</td></tr>
+          <tr><td><code>#REF!</code></td><td>Invalid cell reference (e.g., referenced row/column was deleted).</td></tr>
+          <tr><td><code>#NAME?</code></td><td>Unrecognized function name, undefined named range, or missing quotes around text.</td></tr>
+          <tr><td><code>#VALUE!</code></td><td>Wrong argument or operand data type (e.g., multiplying text).</td></tr>
+          <tr><td><code>#DIV/0!</code></td><td>Formula divides a number by zero or an empty cell.</td></tr>
+          <tr><td><code>#N/A</code></td><td>Lookup function (<code>VLOOKUP</code>, <code>MATCH</code>) cannot find the requested value.</td></tr>
+          <tr><td><code>SUBTOTAL(9, range)</code> vs <code>109</code></td><td>Codes <code>1–11</code> (e.g., <code>9</code> = SUM, <code>2</code> = COUNT) ignore <strong>filtered-out</strong> rows only; codes <code>101–111</code> (e.g., <code>109</code> = SUM, <code>102</code> = COUNT) ignore <strong>both filtered-out and manually hidden</strong> rows.</td></tr>
+          <tr><td><strong>Volatile Functions</strong></td><td>Recalculate on every workbook change: <code>NOW()</code>, <code>TODAY()</code>, <code>RAND()</code>, <code>RANDBETWEEN()</code>, <code>OFFSET()</code>, <code>INDIRECT()</code>.</td></tr>
+          <tr><td><strong>Wildcards &amp; Escape</strong></td><td><code>*</code> = zero or more characters; <code>?</code> = exactly one character; <code>~</code> (tilde) = escape character to match literal <code>~*</code>, <code>~?</code>, or <code>~~</code>.</td></tr>
+          <tr><td><code>TEXT</code> Date Format Codes</td><td>For 2 Dec 2026 (Wed): <code>d</code>=2, <code>dd</code>=02, <code>ddd</code>=Wed, <code>dddd</code>=Wednesday; <code>m</code>=12, <code>mmm</code>=Dec, <code>mmmm</code>=December; <code>yy</code>=26, <code>yyyy</code>=2026.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="excel-mcqs">
+    <h2>2. MS Excel Practice MCQs (35 Questions) <span class="badge badge-upd">Verified Answers</span></h2>
+    <div class="btn-row">
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('excel-mcqs', true)">Expand All Excel Answers</button>
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('excel-mcqs', false)">Collapse All</button>
+    </div>
+
+    <details class="mcq"><summary>Q1. Which shortcut key in MS Excel copies the content (value) of the cell directly above and pastes it into the current cell below it?</summary><ul class="mcq-opts"><li>A. Ctrl + Shift + &quot;</li><li>B. Ctrl + Shift + $</li><li>C. Ctrl + Shift + !</li><li>D. Ctrl + Shift + %</li><li>E. Ctrl + Space</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Ctrl + Shift + &quot;</span><br><code>Ctrl + Shift + &quot;</code> (i.e., <code>Ctrl + &quot;</code>) copies the value from the cell above (<code>Ctrl + '</code> copies the formula from above). Meanwhile, <code>Ctrl + Shift + $</code>, <code>!</code>, and <code>%</code> apply Currency, Number, and Percentage formats, and <code>Ctrl + Space</code> selects the entire column.</div></details>
+
+    <details class="mcq"><summary>Q2. In MS Excel, if cell A1 contains the formula =$B1+C$1 and it is copied from A1 to D4, what will the formula in cell D4 become?</summary><ul class="mcq-opts"><li>A. =$B4+F$1</li><li>B. =$E4+F$4</li><li>C. =$B4+C$1</li><li>D. =$E1+F$4</li><li>E. =$B1+F$1</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. =$B4+F$1</span><br>Moving from <code>A1</code> to <code>D4</code> shifts +3 columns (A &rarr; D) and +3 rows (1 &rarr; 4). In <code>$B1</code>, column B is locked (<code>$</code>) and row 1 becomes 4 (<code>$B4</code>); in <code>C$1</code>, column C shifts +3 to F and row 1 is locked (<code>F$1</code>).</div></details>
+
+    <details class="mcq"><summary>Q3. What will be the output of =DATEDIF(&quot;2020-01-15&quot;, &quot;2023-04-20&quot;, &quot;YM&quot;) in MS Excel?</summary><ul class="mcq-opts"><li>A. 3</li><li>B. 39</li><li>C. 1191</li><li>D. 5</li><li>E. 4</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. 3</span><br>The <code>&quot;YM&quot;</code> unit in <code>DATEDIF</code> returns complete months remaining after subtracting full years, ignoring years and days (Jan 15 to Apr 20 = 3 complete months). Note: <code>&quot;M&quot;</code> returns 39 total months; <code>&quot;D&quot;</code> returns 1191 total days.</div></details>
+
+    <details class="mcq"><summary>Q4. Which MS Excel tool allows you to find an optimal value for a target cell by changing multiple variable cells simultaneously subject to defined constraints?</summary><ul class="mcq-opts"><li>A. Goal Seek</li><li>B. Scenario Manager</li><li>C. Solver</li><li>D. Data Table</li><li>E. Forecast Sheet</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Solver</span><br>Solver optimizes a target cell by adjusting multiple decision variable cells simultaneously under constraints, whereas Goal Seek adjusts only a single input cell without constraints.</div></details>
+
+    <details class="mcq"><summary>Q5. In MS Excel, what does the formula =SUBTOTAL(109, B2:B20) calculate?</summary><ul class="mcq-opts"><li>A. Average of all cells in B2:B20 including hidden rows</li><li>B. Sum of visible cells in B2:B20, ignoring both filtered-out and manually hidden rows</li><li>C. Sum of all cells in B2:B20 including manually hidden rows, ignoring only filtered rows</li><li>D. Count of numeric cells in B2:B20</li><li>E. Standard deviation of visible cells in B2:B20</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Sum of visible cells in B2:B20, ignoring both filtered-out and manually hidden rows</span><br>In <code>SUBTOTAL</code>, codes <code>101–111</code> (<code>109</code> = SUM) ignore both filtered-out and manually hidden rows, whereas codes <code>1–11</code> (<code>9</code> = SUM) ignore only filtered-out rows.</div></details>
+
+    <details class="mcq"><summary>Q6. What is the primary functional difference between the FIND and SEARCH functions in MS Excel?</summary><ul class="mcq-opts"><li>A. FIND supports wildcards, while SEARCH does not</li><li>B. FIND is case-sensitive, whereas SEARCH is case-insensitive</li><li>C. SEARCH only works on numeric strings, while FIND works on text</li><li>D. FIND searches from right to left, while SEARCH searches from left to right</li><li>E. SEARCH returns a boolean value, while FIND returns a position number</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. FIND is case-sensitive, whereas SEARCH is case-insensitive</span><br>Both scan left-to-right and return a 1-based starting character position, but <code>FIND</code> is case-sensitive without wildcard support, while <code>SEARCH</code> is case-insensitive and supports wildcards (<code>*</code>, <code>?</code>).</div></details>
+
+    <details class="mcq"><summary>Q7. What does a &quot;Circular Reference&quot; warning in MS Excel mean?</summary><ul class="mcq-opts"><li>A. A formula refers to a cell on a different closed workbook</li><li>B. A formula directly or indirectly refers back to its own cell</li><li>C. A chart axis forms a closed loop</li><li>D. A macro runs in an infinite loop</li><li>E. Two worksheets reference each other simultaneously</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. A formula directly or indirectly refers back to its own cell</span><br>A circular reference occurs when a formula depends on its own value directly (e.g., <code>=A1+1</code> inside <code>A1</code>) or indirectly through a chain of dependent formulas.</div></details>
+
+    <details class="mcq"><summary>Q8. What is the maximum number of characters allowed in a single MS Excel formula (Excel 2007 and later)?</summary><ul class="mcq-opts"><li>A. 255</li><li>B. 1,024</li><li>C. 8,192</li><li>D. 32,767</li><li>E. 65,536</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 8,192</span><br>In Excel 2007+, a formula can have up to 8,192 characters, while a single cell can hold up to 32,767 characters.</div></details>
+
+    <details class="mcq"><summary>Q9. In MS Excel, what does the error #SPILL! indicate?</summary><ul class="mcq-opts"><li>A. A formula exceeds the 8,192-character limit</li><li>B. A dynamic array formula is blocked because the output range contains non-empty cells</li><li>C. Circular reference loop has exceeded maximum iterations</li><li>D. PivotTable cache memory is full</li><li>E. Data imported via Power Query has corrupted headers</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. A dynamic array formula is blocked because the output range contains non-empty cells</span><br>Dynamic array formulas spill results across adjacent cells automatically; if any cell in the spill range is occupied or merged, Excel returns <code>#SPILL!</code>.</div></details>
+
+    <details class="mcq"><summary>Q10. Which shortcut key in MS Excel is used to enter a legacy CSE (Control + Shift + Enter) Array Formula?</summary><ul class="mcq-opts"><li>A. Alt + Shift + Enter</li><li>B. Ctrl + Shift + Enter</li><li>C. Ctrl + Alt + Enter</li><li>D. Shift + Enter</li><li>E. Ctrl + Enter</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Ctrl + Shift + Enter</span><br>Pressing <code>Ctrl + Shift + Enter</code> wraps a legacy array formula in curly braces <code>{...}</code> so Excel evaluates it as an array formula.</div></details>
+
+    <details class="mcq"><summary>Q11. What will be the output of =MOD(-17, 5) in MS Excel?</summary><ul class="mcq-opts"><li>A. -2</li><li>B. 2</li><li>C. 3</li><li>D. -3</li><li>E. #NUM!</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 3</span><br>Excel computes <code>MOD(n, d) = n - d * INT(n / d)</code>, so the output always takes the sign of the divisor <code>d</code>: <code>-17 - 5 * INT(-3.4) = -17 - 5 * (-4) = 3</code>. (Similarly, <code>MOD(17, -5) = -3</code> and <code>MOD(-17, -5) = -2</code>.)</div></details>
+
+    <details class="mcq"><summary>Q12. How do you search for a literal asterisk (*) or question mark (?) in an MS Excel formula like COUNTIF without it acting as a wildcard?</summary><ul class="mcq-opts"><li>A. Enclose it in square brackets [*]</li><li>B. Preceding it with a tilde (~*)</li><li>C. Preceding it with a backslash (\*)</li><li>D. Enclosing it in single quotes ('*')</li><li>E. Using double asterisks (**)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Preceding it with a tilde (~*)</span><br>The tilde (<code>~</code>) is Excel's wildcard escape character (<code>~*</code>, <code>~?</code>, <code>~~</code>) in functions such as <code>COUNTIF</code>, <code>SUMIF</code>, and <code>SEARCH</code>.</div></details>
+
+    <details class="mcq"><summary>Q13. In MS Excel, which wildcard character represents any single character in functions like COUNTIF, SUMIF, and SEARCH?</summary><ul class="mcq-opts"><li>A. * (Asterisk)</li><li>B. ? (Question mark)</li><li>C. ~ (Tilde)</li><li>D. # (Hash)</li><li>E. @ (At sign)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ? (Question mark)</span><br><code>?</code> matches exactly one single character, whereas <code>*</code> matches zero or more characters and <code>~</code> escapes wildcards.</div></details>
+
+    <details class="mcq"><summary>Q14. What will the formula =TEXT(DATE(2026, 12, 2), &quot;dddd&quot;) return in MS Excel?</summary><ul class="mcq-opts"><li>A. Dec</li><li>B. December</li><li>C. Wed</li><li>D. Wednesday</li><li>E. 02-12-2026</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. Wednesday</span><br>2 December 2026 is a Wednesday, and the <code>&quot;dddd&quot;</code> format code returns the full weekday name (<code>&quot;ddd&quot;</code> returns <code>Wed</code>).</div></details>
+
+    <details class="mcq"><summary>Q15. When using =VLOOKUP(lookup_value, table_array, col_index_num, TRUE), what happens if the first column of table_array is NOT sorted in ascending order?</summary><ul class="mcq-opts"><li>A. Excel automatically sorts the table in the background</li><li>B. It always returns the #N/A error</li><li>C. It may return an incorrect or unexpected approximate match</li><li>D. It switches automatically to an exact match</li><li>E. It returns a #VALUE! error</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. It may return an incorrect or unexpected approximate match</span><br>Approximate match (<code>TRUE</code>, default) uses binary search and requires the first column to be sorted ascending; otherwise it can return a wrong match or <code>#N/A</code>.</div></details>
+
+    <details class="mcq"><summary>Q16. What will be the output of =CHOOSE(3, &quot;SBI&quot;, &quot;PNB&quot;, &quot;BOB&quot;, &quot;IBPS&quot;, &quot;RBI&quot;) in MS Excel?</summary><ul class="mcq-opts"><li>A. PNB</li><li>B. BOB</li><li>C. IBPS</li><li>D. 3</li><li>E. #VALUE!</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. BOB</span><br><code>CHOOSE</code> uses 1-based indexing (<code>index_num = 3</code>), so it returns the 3rd value in the argument list: <code>&quot;BOB&quot;</code>.</div></details>
+
+    <details class="mcq"><summary>Q17. In MS Excel Power Pivot / Data Modeling, which language is used to create calculated columns and measures?</summary><ul class="mcq-opts"><li>A. VBA (Visual Basic for Applications)</li><li>B. SQL (Structured Query Language)</li><li>C. DAX (Data Analysis Expressions)</li><li>D. M Language</li><li>E. MDX (Multidimensional Expressions)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. DAX (Data Analysis Expressions)</span><br>DAX is used in Power Pivot and Excel Data Models for calculated columns and measures (whereas Power Query uses M Language).</div></details>
+
+    <details class="mcq"><summary>Q18. What is the key difference between =COUNTBLANK(range) and =COUNTIF(range, &quot;&quot;) in MS Excel?</summary><ul class="mcq-opts"><li>A. COUNTBLANK counts cells with zero, while COUNTIF does not</li><li>B. COUNTIF counts cells containing spaces (&quot; &quot;), while COUNTBLANK ignores them</li><li>C. Both treat cells returning an empty string (&quot;&quot;) via a formula identically as blank</li><li>D. COUNTBLANK ignores cells containing formulas returning &quot;&quot;, whereas COUNTIF counts them</li><li>E. There is no functional difference between the two</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Both treat cells returning an empty string (&quot;&quot;) via a formula identically as blank</span><br>Both <code>COUNTBLANK(range)</code> and <code>COUNTIF(range, &quot;&quot;)</code> count truly empty cells AND cells whose formulas evaluate to <code>&quot;&quot;</code> (neither counts <code>0</code> or spaces <code>&quot; &quot;</code>). To count only truly empty cells excluding <code>&quot;&quot;</code>, use <code>=COUNTIF(range, &quot;=&quot;)</code>.</div></details>
+
+    <details class="mcq"><summary>Q19. Which of the following Excel functions is considered &quot;Volatile&quot; (recalculates every time any change occurs in the workbook)?</summary><ul class="mcq-opts"><li>A. VLOOKUP</li><li>B. INDEX</li><li>C. OFFSET</li><li>D. SUMIFS</li><li>E. MATCH</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. OFFSET</span><br><code>OFFSET</code> (along with <code>INDIRECT</code>, <code>NOW</code>, <code>TODAY</code>, <code>RAND</code>, and <code>RANDBETWEEN</code>) is volatile and recalculates on every workbook calculation event.</div></details>
+
+    <details class="mcq"><summary>Q20. What will be the output of =ROUND(-14.65, 1) in MS Excel?</summary><ul class="mcq-opts"><li>A. -14.6</li><li>B. -14.7</li><li>C. -15.0</li><li>D. -14.0</li><li>E. #NUM!</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. -14.7</span><br>Excel's <code>ROUND</code> rounds half away from zero, so <code>-14.65</code> rounded to 1 decimal place becomes <code>-14.7</code>.</div></details>
+
+    <details class="mcq"><summary>Q21. How many nested IF functions are allowed in a single formula in modern MS Excel (Excel 2007 and later)?</summary><ul class="mcq-opts"><li>A. 7</li><li>B. 32</li><li>C. 64</li><li>D. 128</li><li>E. 255</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 64</span><br>Excel 2007 and later support up to 64 levels of nested <code>IF</code> functions (increased from 7 in Excel 2003 and earlier).</div></details>
+
+    <details class="mcq"><summary>Q22. What will the formula =INDIRECT(&quot;B&quot; &amp; ROW(A3) + 2) return in MS Excel?</summary><ul class="mcq-opts"><li>A. The text string &quot;B5&quot;</li><li>B. The value stored in cell B5</li><li>C. The value stored in cell B3</li><li>D. #NAME? error</li><li>E. #REF! error</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. The value stored in cell B5</span><br><code>ROW(A3)</code> returns <code>3</code>, so <code>&quot;B&quot; &amp; (3 + 2)</code> builds <code>&quot;B5&quot;</code>, and <code>INDIRECT(&quot;B5&quot;)</code> resolves that text into a live reference returning the value in cell <code>B5</code>.</div></details>
+
+    <details class="mcq"><summary>Q23. Which combination of functions is traditionally used in MS Excel to perform a &quot;Left Lookup&quot; prior to XLOOKUP?</summary><ul class="mcq-opts"><li>A. VLOOKUP with FALSE parameter</li><li>B. HLOOKUP with TRANSPOSE</li><li>C. INDEX and MATCH</li><li>D. OFFSET and INDIRECT</li><li>E. CHOOSE and LOOKUP</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. INDEX and MATCH</span><br><code>VLOOKUP</code> only searches to the right of the lookup column, whereas <code>INDEX(..., MATCH(...))</code> can return values from any column to the left or right.</div></details>
+
+    <details class="mcq"><summary>Q24. What will be the result of =SUMPRODUCT((A1:A4=&quot;IT&quot;)*(B1:B4&gt;50), C1:C4) in MS Excel?</summary><ul class="mcq-opts"><li>A. Counts rows where column A is &quot;IT&quot; and column B &gt; 50</li><li>B. Sums values in C1:C4 only for rows where column A is &quot;IT&quot; and column B is greater than 50</li><li>C. Multiplies all values in columns A, B, and C</li><li>D. Returns #VALUE! because text strings cannot be multiplied</li><li>E. Averages the values in C1:C4 meeting both criteria</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Sums values in C1:C4 only for rows where column A is &quot;IT&quot; and column B is greater than 50</span><br>Multiplying boolean comparisons coerces <code>TRUE/FALSE</code> into <code>1/0</code>, so <code>SUMPRODUCT</code> multiplies those <code>1/0</code> flags by <code>C1:C4</code> and sums only matching rows.</div></details>
+
+    <details class="mcq"><summary>Q25. In MS Excel, what does the error code #NULL! specifically signify?</summary><ul class="mcq-opts"><li>A. A formula divides a number by zero</li><li>B. An intersection of two cell ranges was specified that do not actually intersect</li><li>C. A lookup function cannot find the referenced value</li><li>D. A numeric value is too large to be represented in Excel</li><li>E. A cell reference was deleted after the formula was created</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. An intersection of two cell ranges was specified that do not actually intersect</span><br><code>#NULL!</code> occurs when the space intersection operator is used between disjoint ranges (e.g., <code>=SUM(A1:A5 C1:C5)</code>).</div></details>
+
+    <details class="mcq"><summary>Q26. What will be the output of =INDEX(B2:D5, MATCH(MAX(C2:C5), C2:C5, 0), 3) if C4 has the unique maximum value in C2:C5?</summary><ul class="mcq-opts"><li>A. Value of cell B4</li><li>B. Value of cell C4</li><li>C. Value of cell D4</li><li>D. Value of cell D3</li><li>E. #REF! error</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Value of cell D4</span><br><code>MATCH</code> finds <code>C4</code> at relative row 3 within <code>C2:C5</code>. In <code>B2:D5</code>, row 3 is row 4 and column 3 is column D (B=1, C=2, D=3), returning <code>D4</code>.</div></details>
+
+    <details class="mcq"><summary>Q27. In MS Excel, what is the maximum column width in characters and the maximum row height in points?</summary><ul class="mcq-opts"><li>A. 255 characters wide and 409 points high</li><li>B. 1,024 characters wide and 255 points high</li><li>C. 256 characters wide and 512 points high</li><li>D. 32,767 characters wide and 409 points high</li><li>E. 128 characters wide and 256 points high</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. 255 characters wide and 409 points high</span><br>Per Microsoft Excel specifications, maximum column width is 255 characters and maximum row height is 409 points.</div></details>
+
+    <details class="mcq"><summary>Q28. Which function in MS Excel returns the exact cell reference specified by a text string?</summary><ul class="mcq-opts"><li>A. ADDRESS</li><li>B. OFFSET</li><li>C. INDIRECT</li><li>D. CELL</li><li>E. TYPE</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. INDIRECT</span><br><code>INDIRECT</code> converts a text string like <code>&quot;B5&quot;</code> into a live cell reference (whereas <code>ADDRESS</code> returns a cell address as text).</div></details>
+
+    <details class="mcq"><summary>Q29. Which statement is true regarding the =GETPIVOTDATA function in MS Excel?</summary><ul class="mcq-opts"><li>A. It deletes duplicate records from a PivotTable source</li><li>B. It extracts visible data stored in a PivotTable based on structure rather than cell coordinates</li><li>C. It refreshes all PivotTables in a workbook automatically</li><li>D. It converts a PivotTable into a static range</li><li>E. It creates a calculated field inside a PivotTable</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. It extracts visible data stored in a PivotTable based on structure rather than cell coordinates</span><br><code>GETPIVOTDATA</code> queries visible summary values by field and item names so references stay accurate even if the PivotTable layout shifts.</div></details>
+
+    <details class="mcq"><summary>Q30. An employee wants to combine the first name in cell A2 and the last name in cell B2 into a single cell, with a space between them. Which Excel formula is suitable?</summary><ul class="mcq-opts"><li>A. =CONCAT(A2,&quot; &quot;,B2)</li><li>B. =SUM(A2,B2)</li><li>C. =JOIN(A2,B2)</li><li>D. =MERGE(A2,B2)</li><li>E. =TEXT(A2,B2)</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. =CONCAT(A2,&quot; &quot;,B2)</span><br><code>CONCAT</code> (modern replacement for <code>CONCATENATE</code>) joins text strings and cell values in order, placing a space between A2 and B2.</div></details>
+
+    <details class="mcq"><summary>Q31. Which MS Excel function counts the number of cells in a range that are NOT empty (including numbers, text, dates, and error values)?</summary><ul class="mcq-opts"><li>A. COUNT()</li><li>B. COUNTA()</li><li>C. COUNTBLANK()</li><li>D. COUNTIF()</li><li>E. SUM()</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. COUNTA()</span><br><code>COUNTA()</code> counts all non-empty cells regardless of data type, whereas <code>COUNT()</code> counts only numeric cells.</div></details>
+
+    <details class="mcq"><summary>Q32. Which MS Excel function extracts a specified number of characters from the start (left side) of a text string?</summary><ul class="mcq-opts"><li>A. RIGHT()</li><li>B. MID()</li><li>C. LEFT()</li><li>D. LEN()</li><li>E. TRIM()</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. LEFT()</span><br><code>LEFT(text, num_chars)</code> extracts characters from the beginning of a string (<code>RIGHT</code> extracts from the end; <code>MID</code> extracts from a specified starting position).</div></details>
+
+    <details class="mcq"><summary>Q33. Which MS Excel function returns the current system date AND time?</summary><ul class="mcq-opts"><li>A. TODAY()</li><li>B. NOW()</li><li>C. DATE()</li><li>D. TIME()</li><li>E. CURRENT()</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. NOW()</span><br><code>NOW()</code> returns both the current date and time, whereas <code>TODAY()</code> returns only the current date. Both are volatile.</div></details>
+
+    <details class="mcq"><summary>Q34. If cell A1 contains the value 35, what will the MS Excel formula =IF(A1&gt;=40, &quot;Pass&quot;, &quot;Fail&quot;) return?</summary><ul class="mcq-opts"><li>A. Pass</li><li>B. Fail</li><li>C. 35</li><li>D. TRUE</li><li>E. #VALUE!</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Fail</span><br>Since <code>35 &gt;= 40</code> evaluates to <code>FALSE</code>, the <code>IF</code> function returns the third argument: <code>&quot;Fail&quot;</code>.</div></details>
+
+    <details class="mcq"><summary>Q35. An employee wants to round product prices in MS Excel to two decimal places using the nearest value. Which function should be used?</summary><ul class="mcq-opts"><li>A. INT()</li><li>B. ROUND()</li><li>C. TRUNC()</li><li>D. MOD()</li><li>E. ABS()</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. ROUND()</span><br><code>ROUND(number, 2)</code> rounds to the nearest 2 decimal places, whereas <code>TRUNC()</code> drops digits without rounding and <code>INT()</code> rounds down to the nearest integer.</div></details>
+  </section>
+
+  <section class="card" id="word-ref">
+    <h2>3. MS (Microsoft) Word Quick-Revision Reference <span class="badge badge-exam">Shortcuts &amp; Limits</span></h2>
+
+    <h3>MS Word File Extensions, Defaults &amp; Structural Limits</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature / Extension</th><th>Value / Purpose</th><th>Exam Trap / Note</th></tr></thead>
+        <tbody>
+          <tr><td><code>.docx</code> / <code>.docm</code></td><td>Standard Document / Macro-Enabled Document</td><td><code>m</code> = macro-enabled</td></tr>
+          <tr><td><code>.dotx</code> / <code>.dotm</code></td><td>Standard Template / Macro-Enabled Template</td><td><code>t</code> = template, <code>m</code> = macro-enabled</td></tr>
+          <tr><td>Zoom Range</td><td><code>10%</code> to <code>500%</code></td><td>Higher than Excel &amp; PowerPoint (400% max)</td></tr>
+          <tr><td>Font Size Dropdown Range</td><td><code>8</code> to <code>72</code> points</td><td>Manual entry supports <code>1</code> to <code>1,638</code> points</td></tr>
+          <tr><td>Drop Cap Lines</td><td>Default <code>3</code> lines · Maximum <code>10</code> lines</td><td>Minimum is 1 line</td></tr>
+          <tr><td>Maximum Table Columns</td><td><code>63</code> columns</td><td>Maximum rows = <code>32,767</code></td></tr>
+          <tr><td>Default Line Spacing</td><td><code>1.08</code> (Word 2013/2016/2019/365 Calibri)</td><td><code>1.15</code> in Word 2007/2010 and newer Aptos builds</td></tr>
+          <tr><td>Section Break Types</td><td>Next Page, Continuous, Even Page, Odd Page</td><td>No &quot;Previous Page&quot; section break exists</td></tr>
+          <tr><td>Field Codes: <code>PAGE</code> vs <code>NUMPAGES</code></td><td>Current page number vs Total pages</td><td><code>F9</code> updates selected fields</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Essential MS Word Shortcuts &amp; Function Keys</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Shortcut</th><th>Action in MS Word</th></tr></thead>
+        <tbody>
+          <tr><td><code>F7</code> / <code>Shift + F7</code></td><td>Spelling &amp; Grammar check / Thesaurus</td></tr>
+          <tr><td><code>F9</code> / <code>Alt + F9</code> / <code>Shift + F9</code></td><td>Update selected fields / Toggle all field codes / Toggle selected field code</td></tr>
+          <tr><td><code>Ctrl + F9</code> / <code>Ctrl + Shift + F9</code></td><td>Insert empty field braces <code>{ }</code> / Unlink a field (convert to static text)</td></tr>
+          <tr><td><code>F12</code> / <code>Alt + F8</code> / <code>Alt + F11</code></td><td>Save As dialog / Macros dialog / Visual Basic for Applications (VBA) editor</td></tr>
+          <tr><td><code>Ctrl + F3</code> / <code>Ctrl + Shift + F3</code></td><td>Spike (cut multiple items to Spike) / Paste all Spike items and clear Spike</td></tr>
+          <tr><td><code>Alt + Ctrl + F</code> / <code>Alt + Ctrl + D</code></td><td>Insert Footnote (bottom of page) / Insert Endnote (end of document or section)</td></tr>
+          <tr><td><code>Alt + Ctrl + S</code></td><td>Split document window into two panes</td></tr>
+          <tr><td><code>Ctrl + =</code> / <code>Ctrl + Shift + +</code></td><td>Subscript (e.g., H<sub>2</sub>O) / Superscript (e.g., x<sup>2</sup>)</td></tr>
+          <tr><td><code>Ctrl + Shift + &gt;</code> / <code>Ctrl + ]</code></td><td>Increase font size to next dropdown value / Increase font size by 1 point</td></tr>
+          <tr><td><code>Ctrl + Shift + Spacebar</code> / <code>Ctrl + Spacebar</code></td><td>Insert Non-breaking Space / Clear manual character formatting</td></tr>
+          <tr><td><code>Ctrl + Shift + N</code> / <code>Ctrl + K</code> / <code>Ctrl + G</code></td><td>Apply Normal style / Insert Hyperlink / Go To (page, section, line)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="word-mcqs">
+    <h2>4. MS Word Practice MCQs (35 Questions) <span class="badge badge-upd">Verified Answers</span></h2>
+    <div class="btn-row">
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('word-mcqs', true)">Expand All Word Answers</button>
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('word-mcqs', false)">Collapse All</button>
+    </div>
+
+    <details class="mcq"><summary>Q1. Which shortcut key toggles between displaying field codes and their results for all fields in MS Word?</summary><ul class="mcq-opts"><li>A. Alt + F9</li><li>B. Ctrl + F9</li><li>C. Shift + F9</li><li>D. Alt + F11</li><li>E. Ctrl + Shift + F9</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Alt + F9</span><br><code>Alt + F9</code> toggles all field codes. <code>Ctrl + F9</code> inserts empty field braces <code>{ }</code>; <code>Shift + F9</code> toggles only the selected field; <code>Alt + F11</code> opens the Visual Basic Editor; <code>Ctrl + Shift + F9</code> unlinks a field.</div></details>
+
+    <details class="mcq"><summary>Q2. What is the maximum zoom percentage supported in MS Word?</summary><ul class="mcq-opts"><li>A. 200%</li><li>B. 400%</li><li>C. 500%</li><li>D. 600%</li><li>E. 800%</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 500%</span><br>MS Word supports zooming from 10% up to 500% (whereas MS Excel and MS PowerPoint support 10% to 400%).</div></details>
+
+    <details class="mcq"><summary>Q3. Which tab must be enabled from Word Options to create forms using Content Controls and write Visual Basic (VB) code?</summary><ul class="mcq-opts"><li>A. Design</li><li>B. Add-ins</li><li>C. Developer</li><li>D. References</li><li>E. Layout</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Developer</span><br>The Developer tab is hidden by default and must be enabled via File &rarr; Options &rarr; Customize Ribbon to access Content Controls, Macros, and VBA tools.</div></details>
+
+    <details class="mcq"><summary>Q4. What is the function of the &apos;Spike&apos; feature (Ctrl + F3) in MS Word?</summary><ul class="mcq-opts"><li>A. Deletes a word permanently</li><li>B. Cuts selected items from multiple locations and pastes them together as a group</li><li>C. Highlights grammatical mistakes in red</li><li>D. Locks the document</li><li>E. Inserts a page break</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Cuts selected items from multiple locations and pastes them together as a group</span><br>Pressing <code>Ctrl + F3</code> cuts selected content from different places and appends it to the Spike clipboard; pressing <code>Ctrl + Shift + F3</code> pastes all collected items together and clears the Spike.</div></details>
+
+    <details class="mcq"><summary>Q5. Which key combination creates a &apos;Non-breaking Space&apos; in MS Word so two words stay on the same line?</summary><ul class="mcq-opts"><li>A. Ctrl + Spacebar</li><li>B. Shift + Spacebar</li><li>C. Ctrl + Shift + Spacebar</li><li>D. Alt + Spacebar</li><li>E. Alt + Shift + Spacebar</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Ctrl + Shift + Spacebar</span><br><code>Ctrl + Shift + Spacebar</code> inserts a non-breaking space that prevents line wrapping between two words. (<code>Ctrl + Spacebar</code> clears manual character formatting; <code>Alt + Spacebar</code> opens the window menu.)</div></details>
+
+    <details class="mcq"><summary>Q6. In MS Word, what is a &apos;Cross-reference&apos; primarily used for?</summary><ul class="mcq-opts"><li>A. To link to an external website</li><li>B. To refer to items like headings, figures, and tables within the same document</li><li>C. To translate text into another language</li><li>D. To check spelling across multiple documents</li><li>E. To merge two different tables</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. To refer to items like headings, figures, and tables within the same document</span><br>A Cross-reference dynamically links to headings, numbered items, bookmarks, footnotes, figures, or tables inside the same document and updates automatically when page numbers change.</div></details>
+
+    <details class="mcq"><summary>Q7. Which option in MS Word removes hidden metadata, personal information, and comments before sharing a document?</summary><ul class="mcq-opts"><li>A. Encrypt with Password</li><li>B. Mark as Final</li><li>C. Inspect Document</li><li>D. Check Compatibility</li><li>E. Manage Versions</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Inspect Document</span><br>Under File &rarr; Info &rarr; Check for Issues &rarr; Inspect Document, the Document Inspector finds and strips hidden properties, author metadata, comments, and tracked changes.</div></details>
+
+    <details class="mcq"><summary>Q8. What does Ctrl + Shift + &gt; do to selected text in MS Word?</summary><ul class="mcq-opts"><li>A. Decreases font size to the previous preset size</li><li>B. Increases font size to the next preset size in the list</li><li>C. Converts text to uppercase</li><li>D. Aligns text to the right</li><li>E. Applies bold formatting</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Increases font size to the next preset size in the list</span><br><code>Ctrl + Shift + &gt;</code> steps up to the next size in the Font Size dropdown list (<code>Ctrl + ]</code> increases by 1 point; <code>Ctrl + Shift + &lt;</code> steps down).</div></details>
+
+    <details class="mcq"><summary>Q9. Which shortcut key is used to insert an &apos;Endnote&apos; in MS Word?</summary><ul class="mcq-opts"><li>A. Alt + Ctrl + E</li><li>B. Alt + Ctrl + D</li><li>C. Ctrl + Shift + E</li><li>D. Alt + Shift + E</li><li>E. Ctrl + Alt + N</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Alt + Ctrl + D</span><br><code>Alt + Ctrl + D</code> inserts an Endnote at the end of the document or section (<code>Alt + Ctrl + F</code> inserts a Footnote; <code>Ctrl + Shift + E</code> toggles Track Changes).</div></details>
+
+    <details class="mcq"><summary>Q10. How many maximum lines can be dropped using the &apos;Drop Cap&apos; feature in MS Word?</summary><ul class="mcq-opts"><li>A. 3</li><li>B. 5</li><li>C. 8</li><li>D. 10</li><li>E. 12</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. 10</span><br>Drop Cap drops 3 lines by default and supports a minimum of 1 line up to a maximum of 10 lines.</div></details>
+
+    <details class="mcq"><summary>Q11. Which view in MS Word shows how a document will look when printed, including headers, footers, and margins?</summary><ul class="mcq-opts"><li>A. Web Layout</li><li>B. Outline View</li><li>C. Draft View</li><li>D. Print Layout</li><li>E. Read Mode</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. Print Layout</span><br>Print Layout is the default editing view and displays margins, page breaks, headers, and footers exactly as printed.</div></details>
+
+    <details class="mcq"><summary>Q12. What is the purpose of Ctrl + K in MS Word?</summary><ul class="mcq-opts"><li>A. Insert a Bookmark</li><li>B. Insert Hyperlink</li><li>C. Insert Comment</li><li>D. Insert Page Break</li><li>E. Open Navigation Pane</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Insert Hyperlink</span><br><code>Ctrl + K</code> opens the Insert Hyperlink dialog box across Word, Excel, and PowerPoint.</div></details>
+
+    <details class="mcq"><summary>Q13. Which feature copies formatting from text and applies it elsewhere, and how do you lock it for multiple uses?</summary><ul class="mcq-opts"><li>A. Format Painter; Double-click the Format Painter icon</li><li>B. Style Painter; Single-click</li><li>C. Copy Style; Triple-click</li><li>D. Clone Formatting; Press Shift + Click</li><li>E. Quick Styles; Right-click</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Format Painter; Double-click the Format Painter icon</span><br>Single-clicking Format Painter applies formatting once; double-clicking locks it for repeated application until you press <code>Esc</code> or click it again.</div></details>
+
+    <details class="mcq"><summary>Q14. What is the default line spacing in MS Word 2016 / 2019 / classic Microsoft 365?</summary><ul class="mcq-opts"><li>A. 1.0</li><li>B. 1.08</li><li>C. 1.15</li><li>D. 1.5</li><li>E. 2.0</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. 1.08</span><br>Word 2013, 2016, 2019, and classic Microsoft 365 (Calibri 11 pt) use 1.08 line spacing (with 8 pt space after). Note: 1.15 was the default in Word 2007/2010 and newer Aptos builds.</div></details>
+
+    <details class="mcq"><summary>Q15. Which shortcut key splits the document window into two panes in MS Word?</summary><ul class="mcq-opts"><li>A. Alt + Ctrl + S</li><li>B. Alt + Shift + S</li><li>C. Ctrl + Shift + S</li><li>D. Alt + Ctrl + W</li><li>E. Ctrl + Alt + P</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Alt + Ctrl + S</span><br><code>Alt + Ctrl + S</code> toggles Split Window view so two parts of the same document can be viewed and scrolled independently.</div></details>
+
+    <details class="mcq"><summary>Q16. Which file extension is used for an MS Word Macro-Enabled Template?</summary><ul class="mcq-opts"><li>A. .dotx</li><li>B. .docm</li><li>C. .dotm</li><li>D. .docx</li><li>E. .wrdm</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. .dotm</span><br><code>.dotm</code> is a Macro-Enabled Word Template (<code>.dotx</code> = standard template, <code>.docm</code> = macro-enabled document, <code>.docx</code> = standard document).</div></details>
+
+    <details class="mcq"><summary>Q17. In Mail Merge, what is the document that contains the main text and remains the same for each version of the merged document?</summary><ul class="mcq-opts"><li>A. Data Source</li><li>B. Main Document</li><li>C. Merged Document</li><li>D. Master File</li><li>E. Recipient List</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Main Document</span><br>The Main Document holds fixed text and merge placeholders, while the Data Source (or Recipient List) supplies the variable records.</div></details>
+
+    <details class="mcq"><summary>Q18. Which shortcut key is used to update selected fields in MS Word?</summary><ul class="mcq-opts"><li>A. F5</li><li>B. F7</li><li>C. F9</li><li>D. F11</li><li>E. F12</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. F9</span><br><code>F9</code> updates selected fields (such as TOC [Table of Contents], page numbers, or formulas). <code>F5</code> = Go To; <code>F7</code> = Spell Check; <code>F11</code> = Next Field; <code>F12</code> = Save As.</div></details>
+
+    <details class="mcq"><summary>Q19. What is a &apos;Macro&apos; in MS Word?</summary><ul class="mcq-opts"><li>A. A small add-in program</li><li>B. A series of commands and instructions grouped together as a single command to accomplish a task automatically</li><li>C. A tool to check grammatical errors</li><li>D. A high-resolution image format</li><li>E. A type of watermark</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. A series of commands and instructions grouped together as a single command to accomplish a task automatically</span><br>Macros automate repetitive tasks via recorded steps or VBA (Visual Basic for Applications) code; <code>Alt + F8</code> opens the Macros dialog.</div></details>
+
+    <details class="mcq"><summary>Q20. Which of the following is NOT a valid section break in MS Word?</summary><ul class="mcq-opts"><li>A. Next Page</li><li>B. Continuous</li><li>C. Even Page</li><li>D. Odd Page</li><li>E. Previous Page</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: E. Previous Page</span><br>Under Layout &rarr; Breaks, MS Word provides four section breaks: Next Page, Continuous, Even Page, and Odd Page.</div></details>
+
+    <details class="mcq"><summary>Q21. What happens when you press Ctrl + = in MS Word?</summary><ul class="mcq-opts"><li>A. Superscript is applied</li><li>B. Subscript is applied</li><li>C. All caps is applied</li><li>D. Strikethrough is applied</li><li>E. Double underline is applied</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Subscript is applied</span><br><code>Ctrl + =</code> toggles Subscript (e.g., H<sub>2</sub>O), while <code>Ctrl + Shift + +</code> toggles Superscript (e.g., x<sup>2</sup>).</div></details>
+
+    <details class="mcq"><summary>Q22. Which feature is used to monitor all document changes, including insertions, deletions, and formatting modifications?</summary><ul class="mcq-opts"><li>A. Macro Recorder</li><li>B. Track Changes</li><li>C. Smart Lookup</li><li>D. Inspect Document</li><li>E. Restrict Editing</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Track Changes</span><br>Track Changes (Review tab) records all edits so reviewers can accept or reject each change individually.</div></details>
+
+    <details class="mcq"><summary>Q23. What is the smallest and largest font size available in the Font Size dropdown tool on the formatting toolbar in MS Word?</summary><ul class="mcq-opts"><li>A. 8 and 72</li><li>B. 1 and 1638</li><li>C. 8 and 64</li><li>D. 6 and 72</li><li>E. 10 and 100</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. 8 and 72</span><br>The dropdown menu lists sizes 8 to 72 points, while manual typing supports 1 to 1,638 points.</div></details>
+
+    <details class="mcq"><summary>Q24. Which tab in MS Word contains the &apos;Compare&apos; and &apos;Combine&apos; document features?</summary><ul class="mcq-opts"><li>A. References</li><li>B. Mailings</li><li>C. Review</li><li>D. View</li><li>E. Developer</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Review</span><br>The Compare group inside the Review tab contains Compare and Combine tools to merge or diff document versions.</div></details>
+
+    <details class="mcq"><summary>Q25. What is the function of Ctrl + Shift + N in MS Word?</summary><ul class="mcq-opts"><li>A. Opens a new blank document</li><li>B. Applies the Normal style to the selected text</li><li>C. Creates a new folder</li><li>D. Inserts a numbered list</li><li>E. Opens the Navigation Pane</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Applies the Normal style to the selected text</span><br>Inside an MS Word document, <code>Ctrl + Shift + N</code> applies the built-in Normal style (in File Explorer/Save As dialogs it creates a new folder).</div></details>
+
+    <details class="mcq"><summary>Q26. Which field code is used to display the total number of pages in an MS Word document?</summary><ul class="mcq-opts"><li>A. PAGE</li><li>B. NUMPAGES</li><li>C. TOTALPAGES</li><li>D. COUNTPAGES</li><li>E. DOCPAGES</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. NUMPAGES</span><br><code>NUMPAGES</code> displays total pages in the document, whereas <code>PAGE</code> displays only the current page number.</div></details>
+
+    <details class="mcq"><summary>Q27. In MS Word, what does the &apos;Gutter Margin&apos; refer to?</summary><ul class="mcq-opts"><li>A. Margin added to the left margin when printing</li><li>B. Margin added to the right margin when printing</li><li>C. Margin added to the binding side of a page when printing</li><li>D. Margin added to the outside of the page when printing</li><li>E. Minimum margin required by the printer</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Margin added to the binding side of a page when printing</span><br>Gutter margin reserves extra space on the binding side (left or top) so text is not hidden when bound.</div></details>
+
+    <details class="mcq"><summary>Q28. Which shortcut key is used to insert a &apos;Footnote&apos; in MS Word?</summary><ul class="mcq-opts"><li>A. Alt + Ctrl + F</li><li>B. Alt + Ctrl + D</li><li>C. Ctrl + Shift + F</li><li>D. Alt + Shift + F</li><li>E. Ctrl + F1</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: A. Alt + Ctrl + F</span><br><code>Alt + Ctrl + F</code> inserts a Footnote at the bottom of the page, while <code>Alt + Ctrl + D</code> inserts an Endnote.</div></details>
+
+    <details class="mcq"><summary>Q29. What is the maximum number of columns that can be inserted in a table in MS Word?</summary><ul class="mcq-opts"><li>A. 32</li><li>B. 45</li><li>C. 63</li><li>D. 64</li><li>E. Unlimited</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. 63</span><br>MS Word tables support up to 63 columns and up to 32,767 rows.</div></details>
+
+    <details class="mcq"><summary>Q30. Which feature in MS Word allows you to automatically create a list of sources cited in a document?</summary><ul class="mcq-opts"><li>A. Footnote</li><li>B. Bibliography</li><li>C. Index</li><li>D. Table of Authorities</li><li>E. Cross-reference</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Bibliography</span><br>Under References &rarr; Citations &amp; Bibliography, Bibliography generates a list of cited sources (Table of Authorities is a specialized legal brief citation list).</div></details>
+
+    <details class="mcq"><summary>Q31. While preparing a document in MS Word, which shortcut opens the Go To command to jump directly to a specific page, section, heading, or line?</summary><ul class="mcq-opts"><li>A. Ctrl + F</li><li>B. Ctrl + H</li><li>C. Ctrl + K</li><li>D. Ctrl + G</li><li>E. Ctrl + E</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. Ctrl + G</span><br><code>Ctrl + G</code> (or <code>F5</code>) opens the Go To tab in Find and Replace. (<code>Ctrl + F</code> = Find, <code>Ctrl + H</code> = Replace, <code>Ctrl + K</code> = Hyperlink, <code>Ctrl + E</code> = Center Align.)</div></details>
+
+    <details class="mcq"><summary>Q32. An organization wants its company logo to appear automatically at the top of every page in an MS Word document. Which feature should be used?</summary><ul class="mcq-opts"><li>A. Footnote</li><li>B. Watermark</li><li>C. Header</li><li>D. Endnote</li><li>E. Caption</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Header</span><br>Content placed in the Header repeats automatically at the top of every page (or per section).</div></details>
+
+    <details class="mcq"><summary>Q33. Which MS Word feature adds faint background text such as &quot;CONFIDENTIAL&quot; or &quot;DRAFT&quot; behind the main document text?</summary><ul class="mcq-opts"><li>A. Page Border</li><li>B. Watermark</li><li>C. Drop Cap</li><li>D. Text Box</li><li>E. WordArt</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Watermark</span><br>Design &rarr; Watermark places faint text or an image behind document content across pages.</div></details>
+
+    <details class="mcq"><summary>Q34. Which function key opens the Spelling and Grammar check in MS Word?</summary><ul class="mcq-opts"><li>A. F1</li><li>B. F5</li><li>C. F7</li><li>D. F9</li><li>E. F12</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. F7</span><br><code>F7</code> launches Spelling &amp; Grammar check (<code>Shift + F7</code> opens the Thesaurus).</div></details>
+
+    <details class="mcq"><summary>Q35. To jump from one section of a long MS Word document to another specific named location, which two features work best together?</summary><ul class="mcq-opts"><li>A. Macro and Mail Merge</li><li>B. Bookmark and Hyperlink</li><li>C. Header and Footer</li><li>D. Watermark and Page Color</li><li>E. Track Changes and Comments</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Bookmark and Hyperlink</span><br>A Bookmark marks a specific named location in a document, and a Hyperlink (<code>Ctrl + K</code>) can link directly to that Bookmark.</div></details>
+  </section>
+
+  <section class="card" id="ppt-mcqs">
+    <h2>5. MS (Microsoft) PowerPoint Practice MCQs (6 Questions) <span class="badge badge-upd">From Khan Sir Session</span></h2>
+    <div class="btn-row">
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('ppt-mcqs', true)">Expand All PowerPoint Answers</button>
+      <button class="btn-sm" type="button" onclick="toggleSectionMcqs('ppt-mcqs', false)">Collapse All</button>
+    </div>
+
+    <details class="mcq"><summary>Q1. In MS PowerPoint, which animation category moves an object along a custom path (such as a line, arc, or loop) on a slide?</summary><ul class="mcq-opts"><li>A. Entrance</li><li>B. Emphasis</li><li>C. Exit</li><li>D. Motion Paths</li><li>E. Transition</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. Motion Paths</span><br>Motion Paths animate objects along a drawn or preset trajectory across the slide.</div></details>
+
+    <details class="mcq"><summary>Q2. Which shortcut key duplicates the currently selected slide or object in MS PowerPoint?</summary><ul class="mcq-opts"><li>A. Ctrl + M</li><li>B. Ctrl + N</li><li>C. Ctrl + D</li><li>D. Ctrl + K</li><li>E. Ctrl + P</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Ctrl + D</span><br><code>Ctrl + D</code> duplicates the selected slide or object (<code>Ctrl + M</code> inserts a new blank slide; <code>Ctrl + N</code> creates a new presentation).</div></details>
+
+    <details class="mcq"><summary>Q3. Which animation category controls how an object first appears onto a slide during a slide show?</summary><ul class="mcq-opts"><li>A. Exit</li><li>B. Emphasis</li><li>C. Entrance</li><li>D. Motion Paths</li><li>E. Trigger</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. Entrance</span><br>Entrance animations govern how an element enters the slide, Emphasis highlights an already-visible object, and Exit removes it.</div></details>
+
+    <details class="mcq"><summary>Q4. Which tab in MS PowerPoint is used to insert recorded narration or background audio into a slide?</summary><ul class="mcq-opts"><li>A. Review</li><li>B. Design</li><li>C. View</li><li>D. Insert</li><li>E. Transitions</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: D. Insert</span><br>Insert &rarr; Media &rarr; Audio adds audio files or recorded narration to a presentation.</div></details>
+
+    <details class="mcq"><summary>Q5. Which PowerPoint file format opens directly in Slide Show (full-screen presentation) mode when double-clicked?</summary><ul class="mcq-opts"><li>A. .pptx</li><li>B. .potx</li><li>C. .ppsx</li><li>D. .pptm</li><li>E. .pdf</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: C. .ppsx</span><br><code>.ppsx</code> is a PowerPoint Show file that launches straight into Slide Show mode (<code>.pptx</code> opens in Normal editing view; <code>.potx</code> is a template).</div></details>
+
+    <details class="mcq"><summary>Q6. Where can a presenter write private talking points in MS PowerPoint that are visible in Presenter View without appearing to the audience on the main slide?</summary><ul class="mcq-opts"><li>A. Slide Master</li><li>B. Speaker Notes</li><li>C. Slide Sorter</li><li>D. Handout Master</li><li>E. Footer</li></ul><div class="mcq-ans"><span class="ans-tag">Answer: B. Speaker Notes</span><br>Speaker Notes (Notes Pane) store presenter cues visible on the presenter's screen in Presenter View while remaining hidden from the audience display.</div></details>
+  </section>
+</main>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', cur);
+      try { localStorage.setItem('site_theme', cur); } catch(e){}
+    });
+  }
+  var search = document.getElementById('quickSearch');
+  if (search) {
+    search.addEventListener('input', function(){
+      var q = this.value.trim().toLowerCase();
+      document.querySelectorAll('details.mcq').forEach(function(d){
+        var match = !q || d.textContent.toLowerCase().indexOf(q) !== -1;
+        d.style.display = match ? '' : 'none';
+      });
+      document.querySelectorAll('section.card').forEach(function(sec){
+        if (!q) { sec.classList.remove('hidden-card'); return; }
+        var hasText = sec.textContent.toLowerCase().indexOf(q) !== -1;
+        sec.classList.toggle('hidden-card', !hasText);
+      });
+    });
+  }
+})();
+function toggleSectionMcqs(secId, open) {
+  var sec = document.getElementById(secId);
+  if (!sec) return;
+  sec.querySelectorAll('details.mcq').forEach(function(d){ d.open = open; });
+}
+</script>
+<script src="study-tools.js" defer></script>
+<script src="quiz-tools.js" defer></script>
+<script src="ai-chat.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>

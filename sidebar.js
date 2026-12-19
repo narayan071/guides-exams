@@ -65,6 +65,12 @@
       subtitle: 'IBPS RRB Scale 2 · 5-Option Mock Test',
       group: 'Professional Knowledge (IT)',
     },
+    {
+      href: 'pk_ms_office_word_excel.html',
+      title: 'PK: MS Office (Excel & Word)',
+      subtitle: '76 MCQs · Formulas, Shortcuts & Traps',
+      group: 'Professional Knowledge (IT)',
+    },
   ];
 
   const THEME_KEY = 'site_theme';
