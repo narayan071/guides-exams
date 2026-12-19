@@ -31,6 +31,11 @@
       subtitle: 'IBPS RRB Scale 2 & 3 · Missing & Expanded',
     },
     {
+      href: 'fa_04_62qs_marathon.html',
+      title: 'FA 04 · 62 Must-Do MCQs',
+      subtitle: 'IBPS RRB Scale 2 & 3 · Detailed Slides',
+    },
+    {
       href: 'computer_knowledge_guide.html',
       title: 'Computer Knowledge',
       subtitle: 'IBPS RRB Scale 2 (IT) · Master Guide',
